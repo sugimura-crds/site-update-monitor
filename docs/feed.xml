@@ -4,91 +4,63 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 28 Nov 2026 21:08:24 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 02:23:29 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Microsoft Copilot Chat の「フェアユース」 公正使用の制限について</title>
-<link>https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>7b988f382ebf3e164242e564addd399aa0a59607a853051047b191d103c30e85</guid>
-<pubDate>2026-11-28T08:06:16+09:00</pubDate>
-<description>はじめに 職場の Copilot Chat ユーザーが、仕事の途中に「利用上限に達した。今までと同じ使い方ができるのかな」とちょっとザワつき始めた2026年11月。 この利用上限通知の背景にあるのが、フェアユース（fair use）と言われる制限です。 本記事で扱うのは、...</description>
+<title>【Qiita】 Muse に頼んで変更を「一度に一つ」ずつ進める：Sakupa での小さな頼み方のすすめ</title>
+<link>https://qiita.com/kakusan2022/items/8e18b37330bcc498d8e5</link>
+<guid>3394da8c8f551d9da757fc320e33d07f6c09ace781670b975018976ea673baed</guid>
+<pubDate>2026-11-29T10:56:28+09:00</pubDate>
+<description>私は開発者ではありません。個人でいろいろ調べるのが好きな者として、気になったサービスを整理して紹介しています。 会社のホームページを AI に頼んで直すとき、つい「ここも、あれも」と一度にたくさん頼みたくなります。けれど、頼む変更が増えるほど、公開前の確認は難しくなります。...</description>
 </item>
 <item>
-<title>【Qiita】 高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話</title>
-<link>https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>b74a8709e74e01b7f80c35ab5e392f5d1d0a600e746dfa3622f08a63eee014d0</guid>
-<pubDate>2026-11-28T14:22:51+09:00</pubDate>
-<description>高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話 前回、中学生のときに「型情報で式を区切る」というアイデアで自作言語 Zenith を紹介しました。あれから1年弱。その方式は捨てました。今はレベル宣言という別の仕組みで、括弧な...</description>
+<title>【Qiita】 自宅・クラウドの Linux サーバーで動かす Claude Code を、外出先のスマホから確認・入力する（deeplink-host ベータ）</title>
+<link>https://qiita.com/deeplink_jp/items/77407f6cb4e19f2deca3</link>
+<guid>af3c130a57c05a1df332fec48ee11253e2dae3ea7d8894297dbad2b5d1f80174</guid>
+<pubDate>2026-11-29T10:48:34+09:00</pubDate>
+<description>DeepLink 開発チーム（公式アカウント）です。自社製品のベータ機能の紹介を含みます。 前回は Windows PC の PowerShell をスマホから開く方法を書きました。今回は Linux サーバー（クラウド VM、自宅のミニ PC など） で Claude...</description>
 </item>
 <item>
-<title>【Qiita】 【IBM Bob × ZABBIX接続】OpenTelemetryでOpen Libertyを監視しBobから読む</title>
-<link>https://qiita.com/TSA2019/items/2a5c34dd76c04427582c</link>
-<guid>ad4d6967dd0bacfc6e0c46744fe2e8e93a895b3425606dd4a15957c0e0259664</guid>
-<pubDate>2026-11-28T23:32:32+09:00</pubDate>
-<description>Zabbix 8.0 の OpenTelemetry で Open Liberty を監視し、障害の状況と判断を IBM Bob から確認する 前回の記事では、導入済みの Zabbix 8.0 に公式 MCP サーバーを追加し、IBM Bob からホスト、障害、メンテナ...</description>
+<title>【Qiita】 Antigravity CLI のカスタム agent が利用枠を 4 倍消費など、11/29 の AI ニュース</title>
+<link>https://qiita.com/xdaily/items/0f5a2987a13aa82d9735</link>
+<guid>9aeba929d64cf55f60838fc783ea7bab78c5310f919dc7525f190e75b5dc1192</guid>
+<pubDate>2026-11-29T10:32:35+09:00</pubDate>
+<description>開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年11月29日更新。今日は 3 本です。 開発ツール・API Antigravity CLI、カスタム agent の Gemini 利用枠を 4 倍に設定...</description>
 </item>
 <item>
-<title>【Qiita】 Environment 1 と 2 を129サイトで比べた Muse クラウドブラウザ検証</title>
-<link>https://qiita.com/satouyoshiaki/items/532a209cbf5c51e9cfa1</link>
-<guid>88fead4b9879db7a0d521dddb86a2de4699e808151c95854834c43447c8db8c8</guid>
-<pubDate>2026-11-29T03:13:10+09:00</pubDate>
-<description>はじめに Muse のクラウドブラウザには Environment 1 と Environment 2 の2つの環境があります。普段の作業では意識しませんが、サイトによっては片方の環境でしか開けないことがありました。X では「Environment 2 の出口は KDDI...</description>
+<title>【Qiita】 「エンジニアはマネージャーになる」の逆を考える —— 段取りを AI に渡す Inversion Coding</title>
+<link>https://qiita.com/tanghao/items/c9cbc3366b0a0c40d3e2</link>
+<guid>2593aad035911c0861c567a8c77bcad7e27b7ee6cf90caaa8374de68d4dc0a5d</guid>
+<pubDate>2026-11-29T09:56:47+09:00</pubDate>
+<description>はじめに 前回の記事では、AI 開発の「段」を OAL という分け方で整理しました。境目は「次に何をやるかを誰が決めているか」でした。 今回は、その境目を越えるとはどういうことかを書きます。 最近よく聞く言い方があります。 これからのエンジニアは、コードを書く人から、エ...</description>
 </item>
 <item>
-<title>【Qiita】 Muse from Metaのアバター生成を試行錯誤してみた 01 ― 元絵の構図・アスペクト比・衣装で変わる生成結果</title>
-<link>https://qiita.com/kaorun-8109/items/cf29d2774c6571ec1688</link>
-<guid>0d566a72a18ae9039ecdb30406d9204ad05dfbec77233119d0fb49e7a27a1719</guid>
-<pubDate>2026-11-29T03:07:03+09:00</pubDate>
-<description>はじめに MetaのAIエージェントサービス「Muse from Meta」で、アバター画像の生成をいろいろと試してみました。 Museはテキスト生成だけでなく、エージェントに設定するアバター画像や動画も生成できます。 ところが、実際に使ってみると、元になるイラストの構図...</description>
-</item>
-<item>
-<title>【Qiita】 コーディングエージェントが書いたコードを、MCP経由でFirecracker microVMの中で動かす</title>
-<link>https://qiita.com/VakeeshM/items/02019a601974ce89b40a</link>
-<guid>0a4187534a6190c62bf137bb453cfd711ea06bd014f785c50711e8f57efba49c</guid>
-<pubDate>2026-11-29T02:41:52+09:00</pubDate>
-<description>この記事は MCP Advent Calendar 2026 の記事です。 開示: 私(Vakeesh)は Sandscale のファウンディングメンバーです。つまり中立なレビューではありません。事実は公式サイトとドキュメントにあるものだけを書き、できないことも最後にまとめ...</description>
-</item>
-<item>
-<title>【Qiita】 【Oracle AI Data Platform】Agent に売上目標と出荷を突き合わせる Spark SQL ツールを足す：ツールの中の JOIN は時間切れ、Delta 表に集計しておく</title>
-<link>https://qiita.com/engchina/items/11614a6edd9c94d8e26c</link>
-<guid>0a5820b87c862c7983f269afae5852b1d0b5e467abcaabdfaefc10f1f83607b2</guid>
-<pubDate>2026-11-29T01:09:39+09:00</pubDate>
-<description>初めに 前回の記事では、Object Storage の CSV を Auto-populate catalog で external table にしました。これで Oracle AI Data Platform（以下 AIDP）に、受注（External Catalo...</description>
-</item>
-<item>
-<title>【Qiita】 AWS全冠保持者がFDE Advancedを取得するまで ～初日の挫折と25日間のクールダウン～</title>
-<link>https://qiita.com/taro-yamada/items/41fb3ca4d74d1e43aea2</link>
-<guid>32e49140744b379ccdbf6bfef4b793a80278423b56409cd69848ea57a70172bb</guid>
-<pubDate>2026-11-28T22:53:33+09:00</pubDate>
-<description>はじめに AWS Partner: Forward Deployed Engineer（FDE）Advancedを取得しました。 2026年11月26日です。 私はAWSの技術力向上を目的とした認定資格の取得をノルマ（趣味）としており 2023年から4年連続でAWS Al...</description>
+<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>51003d7f92f2fd087c692b55f12758547530ab44b8e4c1db19fcca320ec923d2</guid>
+<pubDate>Sun, 29 Nov 2026 02:22:53 GMT</pubDate>
+<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
-<guid>42aabbcbf512401e617c5db383c00589fb38d716c8ee114d17aeed57aea9e3e0</guid>
-<pubDate>Sat, 28 Nov 2026 21:07:41 GMT</pubDate>
+<link>https://research.google/pubs/hadwigers-covering-conjecture-in-three-dimensions/</link>
+<guid>c541510a0b4e82b392271a3f8aaf2dbaa35924a7bf2781daa00e32409597f2b7</guid>
+<pubDate>Sun, 29 Nov 2026 02:22:55 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78715-2</link>
-<guid>05a46a27565141bb5a9d3c2e9044732c6079708ded9240cf6ffe1c964325441e</guid>
-<pubDate>Sat, 28 Nov 2026 21:07:43 GMT</pubDate>
+<guid>7d93e7ee3e2f2ff88ca84410e07b80b46df7695361fd8c5a2131f81e92d72fb0</guid>
+<pubDate>Sun, 29 Nov 2026 02:22:58 GMT</pubDate>
 <description>Artificial intelligence for combinatorial optimization depends on high-quality, structured training data, yet transforming ambiguous natural-language descriptions into precise, executable formal models remains a major bottleneck, traditionally requiring extensive manual effort and domain expertise. We develop CPAM-LLM, an automated constraint-programming modeling framework based on large language models that converts unstructured problem specifications into validated and executable formal models. The framework integrates retrieval-augmented generation grounded in formal concept analysis for structural validation, chaos-mapping-based data augmentation to enhance cross-domain generalization, and dynamic constraint adaptation to accommodate evolving problem settings. We demonstrate its effectiveness across five scenarios, including DNA sequence design, reconfigurable energy storage systems, and unmanned vehicle logistics. The results show that the framework can automate the data-to-model pipeline while adapting reliably to changing requirements, providing a practical approach to automated data formalization and indicating the importance of accessible, high-quality structured data for </description>
 </item>
 <item>
-<title>【AI agent】 Filter By:</title>
-<link>https://www.nature.com/articles/s41598-026-80974-4</link>
-<guid>69c3680200105e1ad29ea58e1055fa8a3fec99e2b0413f0d82221bec3f99885b</guid>
-<pubDate>Sat, 28 Nov 2026 21:07:46 GMT</pubDate>
-<description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>8382a5d38209b897b2f20c68fdc8a2bd270e21b2d677213aa2ce684478fdd3c6</guid>
-<pubDate>Sat, 28 Nov 2026 21:08:08 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
+<title>【Self-driving laboratories】 Filter By:</title>
+<link>https://www.nature.com/articles/s42256-026-01339-0</link>
+<guid>fc9c250c319ef451765ef9f4028b0d14788b3743dce79cad7a27c20f9985927d</guid>
+<pubDate>Sun, 29 Nov 2026 02:23:05 GMT</pubDate>
+<description>Autonomous scientists enabled by large language models and agentic reasoning have become a compelling narrative for accelerating research. Here we pose that labaoratory autonomy is not primarily a text problem, as experiments have to be run in the world of instrument-addressable actions and constraints, and planned based on costs, latencies and rewards. We argue for a bottom-up foundation for self-driving laboratories that complements language-first planning by introducing frameworks that translate hypotheses into decisions executable on real tools. We propose three operational principles. First, self-driving laboratories should adopt an information-efficiency objective that maximizes decision-relevant information per unit experimental cost. This requires combining comprehensive data acquisition with minimal, decisive experimental design. Second, hypotheses should be compiled into experimental footprints defined by accessible actions, constraints, observables and decision rules. Third, reward design should be treated as a central bottleneck in closed-loop experimentation, especially when high-dimensional measurements must be mapped to utility or extended to sequential decision-maki</description>
 </item>
 
 </channel>
