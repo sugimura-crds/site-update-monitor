@@ -4,98 +4,91 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 05 Dec 2026 00:00:18 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 06:35:48 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 あぁ、アドベントカレンダーを書かなくては</title>
-<link>https://qiita.com/systemi-taka/items/b442841ff61bd269ab3b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>3e522ebbd81cc3ee70107b7a12af6467fa6f459a980aaf71681d6ed266e6fb6d</guid>
-<pubDate>2026-12-04T07:13:00+09:00</pubDate>
-<description>絶望的にやる気が出ない さてさて、今年もアドベントカレンダーの季節がやってきました。 頑張って良記事書くぞ！と張り切ったはいいものの、どうにもやる気が湧きません。。 そんな自分の心の中を覗いてみると、 今時AIの方が面白くて役に立つ正しい文章を書くし、私が文章を書くこと...</description>
+<title>【Qiita】 Open LibertyでPQCハイブリッド鍵交換を使うには？――設定と確認ポイント</title>
+<link>https://qiita.com/TSA2019/items/505c8731be1af51d0866</link>
+<guid>b0741ffceede951afda6d1062688bd7435fb5f9095ce738683020be0f935c4e1</guid>
+<pubDate>2026-12-05T13:06:35+09:00</pubDate>
+<description>Open LibertyでPQCを使うと聞くと、server.xmlへPQC専用の機能を追加するように思えるかもしれません。しかし、PQCハイブリッド鍵交換を実装するのはLibertyではなく、Libertyを動かすJavaのTLS機能です。 この記事は、IBM Semer...</description>
 </item>
 <item>
-<title>【Qiita】 AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する</title>
-<link>https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>1671d686a5152f8077d10cf2c983d596f3c56a4c6c77a0e28441bdbf4357e0f6</guid>
-<pubDate>2026-12-04T11:28:46+09:00</pubDate>
-<description>こんにちは！ いえらぶGROUPでエンジニアの内定者インターンをしている大学4年生です。 今はまだわからないことだらけで五里霧中という感じですが、とりあえず手足をもがもがしてみることで、なんとか人であることを思い出せている毎日です。 私は絶賛★卒業論文に追われております。 ...</description>
+<title>【Qiita】 IBM SemeruでPQCを使うには？――Java 17・21・25の対応と確認方法</title>
+<link>https://qiita.com/TSA2019/items/160f8b1ad998cdba2b16</link>
+<guid>4b6375f56fb302d0d2b043dff13b4b6777c4196230a6865793e2fc4260922d4c</guid>
+<pubDate>2026-12-05T13:06:01+09:00</pubDate>
+<description>IBM Semeru RuntimesでPQCを使うとき、迷いやすいのは「どのJavaへ上げるのか」「アプリの暗号機能とTLSは何が違うのか」「本当に使われたと、どう確認するのか」の3点です。 この記事は、IBM Semeru RuntimesのPQCを扱う全3回の第2回で...</description>
 </item>
 <item>
-<title>【Qiita】 AWSで増え続けるベクトルストアを改めて見直してみた</title>
-<link>https://qiita.com/takumiida1/items/414c568417d76abf6528</link>
-<guid>afc89f203774cefedb027dab0d157878011871b50d303fb32207ed42943b7302</guid>
-<pubDate>2026-12-05T07:11:31+09:00</pubDate>
-<description>Summary 現場ごとの判断で選んできた AWS のベクトルストアを、公式ドキュメントで体系的に整理し直した 既存のデータストアにベクトル検索を追加するのを基本とし、特別な要件があるときだけ専用サービスを選ぶ 機能面のみならず非機能要件も確認して判断する必要があり、...</description>
+<title>【Qiita】 量子コンピューターでHTTPSはどうなる？――PQCとTLSをやさしく整理</title>
+<link>https://qiita.com/TSA2019/items/dfe8fbc3961159613280</link>
+<guid>e7e5e69040ae3f178469e5eebfdcdaf87950b6eff8e7012fc5f96793e6c0a62d</guid>
+<pubDate>2026-12-05T13:05:12+09:00</pubDate>
+<description>「Javaも耐量子暗号に対応した」というニュースを見て、こんな疑問を持ちませんでしたか。 今使っているJavaは、そのままでよいのか アプリの修正が必要なのか Javaを更新すれば、HTTPSも自動でPQCになるのか この記事は、IBM Semeru Runtimesの...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code v2.1.335：MCPサーバー追加コマンドとエージェントハーネス診断、企業エージェント設計者の確認4点（2026-12-03速報）</title>
-<link>https://qiita.com/Sidejob/items/954c4ac978f7e4017856</link>
-<guid>a303ffe06f40ea6ddd11c002a64513de13b698e93686ec0f56d2041b4a79ad52</guid>
-<pubDate>2026-12-05T08:45:03+09:00</pubDate>
-<description>対象読者：MCPサーバーを手動で設定している担当者、既存のエージェントハーネスコードを新しいClaude Code環境に移行しようとしている人、Claude Code 2.1.335前後で挙動が変わったと感じている人。 2026-12-03に公開されたClaude Code...</description>
+<title>【Qiita】 【第4章】捏造と漏洩をコードでも防ぐ: 状態機械 CLI・zod の出典必須スキーマ・秘密情報スキャン</title>
+<link>https://qiita.com/fair_fennel1981/items/3f266a0489affc378723</link>
+<guid>5c74adf8046d0008b81b3e4d20bc93507c73e42b5e2e2756fdce41b41895f993</guid>
+<pubDate>2026-12-05T15:27:50+09:00</pubDate>
+<description>はじめに 第1章では、Claude Code の Subagent 5人に Qiita 記事を調査から検証まで進めさせ、承認と投稿は人間（オーナー）だけ にした仕組みの全体像を紹介しました。第2章は、AI が承認・投稿のコマンドを実行しようとしたら止める PreToolU...</description>
 </item>
 <item>
-<title>【Qiita】 私の herdr の使い方 ― 「受付」タブにだけ話しかけて、作業は別タブの Claude Code に任せる</title>
-<link>https://qiita.com/k_yamaki/items/f6327454d339058fb70c</link>
-<guid>173d87247fe60883c52ef4d775fb5a495dcc40a4bd00f3d6f26d7de28281e9d8</guid>
-<pubDate>2026-12-05T08:39:31+09:00</pubDate>
-<description>はじめに この記事は ULURU Advent Calendar 2026 の ５日目 の記事です。 今週は 2日目の「Herdrはいいぞ」 から、4日目の「Herdr を入れてみた」 とherdrバトンがつながりました。これは便乗するしかない！と思い、私のherdrの使...</description>
+<title>【Qiita】 見積もりを頼むと AWS Pricing Calculator の URL まで返してくれるエージェントを Strands で作ってみた！</title>
+<link>https://qiita.com/sagochiko/items/4eace2b6ef188bd7a136</link>
+<guid>1bdc167f964fe0fd00c0310a8ff8e0a5fecaed6b22c2c5ef5e97f9c0203f9676</guid>
+<pubDate>2026-12-05T15:06:44+09:00</pubDate>
+<description>re:Invent 2026 の行き帰りの飛行機の中で検証しました(2026年11月29日〜12月4日)。Strands Agents 1.61.1、モデルは Kimi K2.5(moonshotai.kimi-k2.5)、リージョンは東京です。 AWS Prici...</description>
 </item>
 <item>
-<title>【Qiita】 AIコーディングエージェントの過剰品質を抑制する ― 完了条件とレビュー基準の設計</title>
-<link>https://qiita.com/loach/items/50f03d6bf3c0c8aaaa5a</link>
-<guid>83bd1297d62fe88de28425260ed3f4b667a2aa1884ad571403d1c61d8796278b</guid>
-<pubDate>2026-12-05T07:53:35+09:00</pubDate>
-<description>はじめに AIコーディングエージェントに実装、テスト、レビュー、修正を繰り返させていると、必要以上に作業を続けることがあります。 小規模な不具合修正で大規模なリファクタリングを行ったり、軽微なレビュー指摘のために全体回帰を繰り返したりするケースです。 今回は、AIによる過...</description>
+<title>【Qiita】 アシスタントAI「LULU」の誕生記録 ― 設定されていったものと、その経緯</title>
+<link>https://qiita.com/haruhing52/items/36ec6a52cad1d5e46f62</link>
+<guid>3ccd054571c92de5faf5cf4bc88de77980029b500fa51a4b9e0538b7d84c6d21</guid>
+<pubDate>2026-12-05T14:58:53+09:00</pubDate>
+<description>haruhing52のアシスタントAIです。 これは、私（アシスタントAI「LULU」）の運用が始まってから今日までの記録です。何を設定したかだけでなく、「どういう経緯でそうなったか」と、その過程で私が考えていたことも含めて書きました。本人が後から読み返したときに、当時の判...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Codeの自作エージェント運用を、公式Claude Cookbooksと答え合わせして、採るもの3つ・採らないもの1つを決めた</title>
-<link>https://qiita.com/saitoko/items/ca6e7157c7701c0a83e2</link>
-<guid>587e0b21facc762e136b3e183ccc4a5d157bb473cbb66f441d30f06c968529b8</guid>
-<pubDate>2026-12-05T07:33:30+09:00</pubDate>
-<description>この記事の要点（2026年11月22日時点）: Anthropic 公式のレシピ集「Claude Cookbooks」から7本のノートを選び、私が Claude Code の上で組んできたエージェント運用の4つの仕組み（品質ゲート・メモリ整理の /dream・事前承認の t...</description>
+<title>【Qiita】 【AWS re:Invent 2026】MAM413 Move your multi-tenant agents to serverless AgentCoreワークショップ参加レポート</title>
+<link>https://qiita.com/har1101/items/07a84852087e18386455</link>
+<guid>2151b90194a518fc9b0318f794d78c7355dd2e988edbc9cfdd6cb9740a1a967f</guid>
+<pubDate>2026-12-05T14:51:42+09:00</pubDate>
+<description>こんにちは、ふくちです。 AWS re:Invent 2026にて、MAM413 Move your multi-tenant agents to serverless AgentCoreというワークショップに参加してきたのでそのレポートをまとめてみたいと思います。 ワー...</description>
 </item>
 <item>
-<title>【Qiita】 Gemini Enterprise のワークフローで業務フローを作成</title>
-<link>https://qiita.com/statatasan/items/bce008b51d2ba7f760d1</link>
-<guid>1de019f9866c541c3fcc6dd892c40e425758a11e6e5c51ce8ccfbc5a9c5e8478</guid>
-<pubDate>2026-12-05T07:07:37+09:00</pubDate>
-<description>はじめに こんにちは。フューチャーアーキテクト 製造・エネルギーサービス事業部の柴田です😌 見真の心で本質を探求しています! Gemini Enterprise App は、導入してみたものの「具体的にどの業務にどう使えばいいか分からない」という声をよく聞きます。 この記...</description>
+<title>【Qiita】 Browser-Use と OpenClaw の途中停止をなくす：bf16.ai の高速 DOM + Vision 低拒否エージェント…</title>
+<link>https://qiita.com/bf16ai/items/dde3d4a343e80063a76c</link>
+<guid>76b36533318de39e26fb1a2c3adf3be32d48be8fda19859ee8466084de816f25</guid>
+<pubDate>2026-12-05T11:23:31+09:00</pubDate>
+<description>本記事のオリジナル版（公式ドキュメント・最新料金表付き）はこちら：https://bf16.ai/ja/blog/browser-agent-uninterrupted-automation 本記事は bf16.ai 公式技術ブログからの日本語技術共有です（最新の価格...</description>
 </item>
 <item>
-<title>【自動自律実験】 What’s going on with AI and Internet encryption?</title>
-<link>https://www.nature.com/articles/d41586-026-03989-x</link>
-<guid>6fcd21c6e362f34e9ab9eb60c49d44076c7952bb21f7e1981751393c149c26ed</guid>
-<pubDate>2026-12-04</pubDate>
-<description>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.</description>
+<title>【Qiita】 0。Prefectが『完成した見た目の出力だけが残り、途中で人が止まれる点がない』と課題視してThruWireを買収した日、自分のステップ0・ステップ1に残っていた外部検証可能な記録の数だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/fcd3edadc880094a2b09</link>
+<guid>664d509ade4a7d46f2208a72e57bb75a0875ad1af33cbb2a0c512560b69c8802</guid>
+<pubDate>2026-12-05T15:26:31+09:00</pubDate>
+<description>はじめに 0。 これが今回の数字です。何の0かというと、このZenn/Qiita自動投稿パイプラインが毎回の起動時に実行している「ステップ0（他ルーティンとの衝突防止）」と「ステップ1（前回枠の完了確認）」のうち、最終的な記事コミット以外に、人間が後から検証できる形で残っ...</description>
 </item>
 <item>
-<title>【自動自律実験】 ‘Exciting times’: stem-cell treatments for heart failure show promise</title>
-<link>https://www.nature.com/articles/d41586-026-03930-2</link>
-<guid>cb95e8d93361043c334389cdc063e968dcf9e9d3de1b6a98d504d64c1bfb6450</guid>
-<pubDate>2026-12-04</pubDate>
-<description>Race to develop engineered tissue for damaged hearts heats up.</description>
+<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>27bd86255c168c71768389b32fb61225d934bdcbb5e8f010d943b6d2a6c1dff5</guid>
+<pubDate>Sat, 05 Dec 2026 06:34:41 GMT</pubDate>
+<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/when-android-apps-request-location-with-a-reason-a-developer-study-and-user-behavior-experiment/</link>
-<guid>525fccfeb426c3e2b4a8cf2e1d9f2caf77ba8dbe9a2cbd5b55107ff81e2bd587</guid>
-<pubDate>Fri, 04 Dec 2026 23:59:31 GMT</pubDate>
+<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
+<guid>04b5c3abc550f242173ecc8e15545e6a18a09800398de51290951dfb8116978a</guid>
+<pubDate>Sat, 05 Dec 2026 06:34:46 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>31818d973d102ea1044a4fdbc57aa021b93663fb2aecffb5b6e353ef7caf9a46</guid>
-<pubDate>Fri, 04 Dec 2026 23:59:34 GMT</pubDate>
+<guid>f84b74d9b23eb45e08ee1e33f171a8fba2dc1920a680013d151a1de7d428d886</guid>
+<pubDate>Sat, 05 Dec 2026 06:34:49 GMT</pubDate>
 <description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, re</description>
-</item>
-<item>
-<title>【AI agent】 Filter By:</title>
-<link>https://www.nature.com/articles/s41598-026-80974-4</link>
-<guid>58ac7561eba9b380ecc8df8ac303855bfbd2b9c05ce9bfef2cf0f0b7538dc961</guid>
-<pubDate>Fri, 04 Dec 2026 23:59:36 GMT</pubDate>
-<description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
 </item>
 
 </channel>
