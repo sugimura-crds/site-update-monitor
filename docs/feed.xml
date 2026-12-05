@@ -4,182 +4,98 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Fri, 04 Dec 2026 17:14:21 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:18 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Open LibertyのログをJSONにしただけでは届かない――Filebeatで再起動・ローテーションを実測</title>
-<link>https://qiita.com/TSA2019/items/3f94cf4c6d98dbae26d8</link>
-<guid>fdd62a8f63e21d613547530e1dbe1d7286a4cac223c71cb71d1040f75414edcb</guid>
-<pubDate>2026-12-04T23:25:04+09:00</pubDate>
-<description>consoleFormat=&quot;json&quot;を設定しても、ログの保存や再送、ローテーション、Pod削除時の回収までは保証されません。JSONは配送保証ではなく、エージェントが読みやすい記録形式です。 最近、Open Liberty自身がOTLPで外部へ送る構成を扱いました。今回...</description>
+<title>【Qiita】 あぁ、アドベントカレンダーを書かなくては</title>
+<link>https://qiita.com/systemi-taka/items/b442841ff61bd269ab3b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>3e522ebbd81cc3ee70107b7a12af6467fa6f459a980aaf71681d6ed266e6fb6d</guid>
+<pubDate>2026-12-04T07:13:00+09:00</pubDate>
+<description>絶望的にやる気が出ない さてさて、今年もアドベントカレンダーの季節がやってきました。 頑張って良記事書くぞ！と張り切ったはいいものの、どうにもやる気が湧きません。。 そんな自分の心の中を覗いてみると、 今時AIの方が面白くて役に立つ正しい文章を書くし、私が文章を書くこと...</description>
 </item>
 <item>
-<title>【Qiita】 Open LibertyからOTLPで外部送信する――Java 25実機でどこまで確認できたか</title>
-<link>https://qiita.com/TSA2019/items/c81567f516017eeca7f2</link>
-<guid>2b12edf7c05d58574f9522d11334f6c28d8554c8554d85f24e16d6066a4cd09a</guid>
-<pubDate>2026-12-04T21:32:49+09:00</pubDate>
-<description>Open Libertyのログを同じサーバーだけに残すと、そのサーバーが侵害・故障したときに調査記録まで失う恐れがあります。そこで、ログを別ホストの受信口へ送ります。 OTLPは、ログ、メトリクス、トレースを運ぶためのOpenTelemetry標準プロトコルです。今回は、O...</description>
+<title>【Qiita】 AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する</title>
+<link>https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>1671d686a5152f8077d10cf2c983d596f3c56a4c6c77a0e28441bdbf4357e0f6</guid>
+<pubDate>2026-12-04T11:28:46+09:00</pubDate>
+<description>こんにちは！ いえらぶGROUPでエンジニアの内定者インターンをしている大学4年生です。 今はまだわからないことだらけで五里霧中という感じですが、とりあえず手足をもがもがしてみることで、なんとか人であることを思い出せている毎日です。 私は絶賛★卒業論文に追われております。 ...</description>
 </item>
 <item>
-<title>【Qiita】 Muse招待コードの入力でつまずくポイント全部まとめ｜48時間ルールと「使えない」ときのチェックリスト</title>
-<link>https://qiita.com/retro777/items/20d0a3a5283f10b7e716</link>
-<guid>833c18f323cb22c8c440a39916ea590e4f4e74a68268b0d0421f1d936b9ecf92</guid>
-<pubDate>2026-12-05T01:38:40+09:00</pubDate>
-<description>この記事の最後に私の招待コードを置いています。登録後48時間以内に入力すると、あなたと私の両方に10億トークンが付与されます。それがこの記事を書く理由なので、先に正直に書いておきます。 先に結論 Museの招待コードは、登録から48時間以内に設定から入力すると、お互...</description>
+<title>【Qiita】 AWSで増え続けるベクトルストアを改めて見直してみた</title>
+<link>https://qiita.com/takumiida1/items/414c568417d76abf6528</link>
+<guid>afc89f203774cefedb027dab0d157878011871b50d303fb32207ed42943b7302</guid>
+<pubDate>2026-12-05T07:11:31+09:00</pubDate>
+<description>Summary 現場ごとの判断で選んできた AWS のベクトルストアを、公式ドキュメントで体系的に整理し直した 既存のデータストアにベクトル検索を追加するのを基本とし、特別な要件があるときだけ専用サービスを選ぶ 機能面のみならず非機能要件も確認して判断する必要があり、...</description>
 </item>
 <item>
-<title>【Qiita】 AI・データサイエンス学習動画まとめ10選 — キャリアからAIエージェント、データ可視化まで</title>
-<link>https://qiita.com/maskot1977/items/14660ef8e7e510c23069</link>
-<guid>a6b014008428505be6336bdcc4c414ef5385d7d707105cedbcc0ff2504b7ab53</guid>
-<pubDate>2026-12-05T01:21:21+09:00</pubDate>
-<description>AIやデータサイエンスを学びたい方、キャリアチェンジや転職を考えている方に向けて、英語で解説された動画を10本まとめました。 キャリアの話、AIの学び方、AIエージェント、データ分析、データ可視化、バイブコーディング、データサイエンスの面接対策まで、テーマはさまざまです。気...</description>
+<title>【Qiita】 Claude Code v2.1.335：MCPサーバー追加コマンドとエージェントハーネス診断、企業エージェント設計者の確認4点（2026-12-03速報）</title>
+<link>https://qiita.com/Sidejob/items/954c4ac978f7e4017856</link>
+<guid>a303ffe06f40ea6ddd11c002a64513de13b698e93686ec0f56d2041b4a79ad52</guid>
+<pubDate>2026-12-05T08:45:03+09:00</pubDate>
+<description>対象読者：MCPサーバーを手動で設定している担当者、既存のエージェントハーネスコードを新しいClaude Code環境に移行しようとしている人、Claude Code 2.1.335前後で挙動が変わったと感じている人。 2026-12-03に公開されたClaude Code...</description>
 </item>
 <item>
-<title>【Qiita】 別のパソコンのエージェントに仕事を渡す：セルフホスト型 TaroBird ADE で Bot 同士をつなぐ</title>
-<link>https://qiita.com/devEric_ai/items/d0e59775b8f5a025562d</link>
-<guid>0d8683fe1195b8d8b2a85e048de66b6213146539d9a69fe91d41cfe026cc5c67</guid>
-<pubDate>2026-12-05T01:14:27+09:00</pubDate>
-<description>「別のパソコンのエージェントに仕事を渡す」には、Mac で Claude Code、Windows で Codex、サーバーでさらに別のエージェント、という使い方を思い浮かべる方が多いと思います。TaroBird ADE は、オープンソースでセルフホスト型の ADE です。...</description>
+<title>【Qiita】 私の herdr の使い方 ― 「受付」タブにだけ話しかけて、作業は別タブの Claude Code に任せる</title>
+<link>https://qiita.com/k_yamaki/items/f6327454d339058fb70c</link>
+<guid>173d87247fe60883c52ef4d775fb5a495dcc40a4bd00f3d6f26d7de28281e9d8</guid>
+<pubDate>2026-12-05T08:39:31+09:00</pubDate>
+<description>はじめに この記事は ULURU Advent Calendar 2026 の ５日目 の記事です。 今週は 2日目の「Herdrはいいぞ」 から、4日目の「Herdr を入れてみた」 とherdrバトンがつながりました。これは便乗するしかない！と思い、私のherdrの使...</description>
 </item>
 <item>
-<title>【Qiita】 ODCを「無人」で叩いてみた — API Client × OutSystems MCPで自分のアプリを解析・変更・監視する</title>
-<link>https://qiita.com/afukushima5/items/15629722b379676c5af2</link>
-<guid>2b2627b987151fe6720fc384b194d30977eaaa0e6dd4462c92bb6dfcfb55ff1f</guid>
-<pubDate>2026-12-05T01:00:48+09:00</pubDate>
-<description>OutSystems Advent Calendar 2026・12月5日の記事です。 はじめに ODCは、API ClientのClient Credentialsを使えば、ブラウザを開かずにOutSystems MCPへ接続できます。個人のODC環境で試したところ...</description>
+<title>【Qiita】 AIコーディングエージェントの過剰品質を抑制する ― 完了条件とレビュー基準の設計</title>
+<link>https://qiita.com/loach/items/50f03d6bf3c0c8aaaa5a</link>
+<guid>83bd1297d62fe88de28425260ed3f4b667a2aa1884ad571403d1c61d8796278b</guid>
+<pubDate>2026-12-05T07:53:35+09:00</pubDate>
+<description>はじめに AIコーディングエージェントに実装、テスト、レビュー、修正を繰り返させていると、必要以上に作業を続けることがあります。 小規模な不具合修正で大規模なリファクタリングを行ったり、軽微なレビュー指摘のために全体回帰を繰り返したりするケースです。 今回は、AIによる過...</description>
 </item>
 <item>
-<title>【Qiita】 Python で作る RAG 向け外部データ取得クライアントのエラー境界設計（422/429 制御・Markdown エンベロープ正規化・チャンク分割）</title>
-<link>https://qiita.com/flashdatadev/items/f689d104a8b60865cdf8</link>
-<guid>010e48705f9b862328f165692b76c18c16b888e2a61f0e0ce86d20a8da4055df</guid>
-<pubDate>2026-12-04T20:28:38+09:00</pubDate>
-<description>※本記事の検証コードでは、執筆チームが開発・運用している FlashData のリアルタイム検索・動画データエンドポイントを使用しています。製品の紹介ではなく、Python で RAG（Retrieval-Augmented Generation）向け外部データ取得クライ...</description>
+<title>【Qiita】 Claude Codeの自作エージェント運用を、公式Claude Cookbooksと答え合わせして、採るもの3つ・採らないもの1つを決めた</title>
+<link>https://qiita.com/saitoko/items/ca6e7157c7701c0a83e2</link>
+<guid>587e0b21facc762e136b3e183ccc4a5d157bb473cbb66f441d30f06c968529b8</guid>
+<pubDate>2026-12-05T07:33:30+09:00</pubDate>
+<description>この記事の要点（2026年11月22日時点）: Anthropic 公式のレシピ集「Claude Cookbooks」から7本のノートを選び、私が Claude Code の上で組んできたエージェント運用の4つの仕組み（品質ゲート・メモリ整理の /dream・事前承認の t...</description>
 </item>
 <item>
-<title>【Qiita】 ADE エージェント開発環境 おすすめ：初めての一台をタイプ別に選ぶ、TaroBird ADE の位置づけ</title>
-<link>https://qiita.com/devEric_ai/items/2cdcf5e75ad03cc40840</link>
-<guid>ba539030d896f9a8c48955483b78aafbb2a2a328fa5e1568801a50560e987657</guid>
-<pubDate>2026-12-04T20:25:04+09:00</pubDate>
-<description>ADE エージェント開発環境 おすすめ、という言葉で探している方へ。初めての一台は、製品名の前に「タイプ」で絞るのが近道です。Codex や Claude Code のような公式のターミナルエージェントを動かすのか、セルフホストか、スマホで続けられるかを見ると、候補はすぐ減...</description>
+<title>【Qiita】 Gemini Enterprise のワークフローで業務フローを作成</title>
+<link>https://qiita.com/statatasan/items/bce008b51d2ba7f760d1</link>
+<guid>1de019f9866c541c3fcc6dd892c40e425758a11e6e5c51ce8ccfbc5a9c5e8478</guid>
+<pubDate>2026-12-05T07:07:37+09:00</pubDate>
+<description>はじめに こんにちは。フューチャーアーキテクト 製造・エネルギーサービス事業部の柴田です😌 見真の心で本質を探求しています! Gemini Enterprise App は、導入してみたものの「具体的にどの業務にどう使えばいいか分からない」という声をよく聞きます。 この記...</description>
 </item>
 <item>
-<title>【Qiita】 スマホから Claude Code を操作する：公式の方法と、セルフホスト型 ADE という選択肢</title>
-<link>https://qiita.com/devEric_ai/items/573ec73dff47af8df5a1</link>
-<guid>da3cf455431d646a1e2b88c5fd7304664b9392a7dca3a072f2e992a0dbae57ed</guid>
-<pubDate>2026-12-04T19:03:20+09:00</pubDate>
-<description>スマホから Claude Code を操作したいとき、現実的な答えは 2 つあります。Anthropic が Claude のモバイルアプリの中に用意している公式の経路と、自分で動かすセルフホスト型の TaroBird ADE のようなチャット形式のクライアントです。この記...</description>
-</item>
-<item>
-<title>【Qiita】 ハルシネーションの影響を抑え、AI の PDF 文書処理で決定論的な回答を得る</title>
-<link>https://qiita.com/iceblue/items/88fa15a68e7ae732af77</link>
-<guid>d5b5191011f29f361a1788b9f971b2e4416d8209a00ae1651ef7f964d63f4fb8</guid>
-<pubDate>2026-12-04T18:20:58+09:00</pubDate>
-<description>モデルが PDF 文書を処理するときのハルシネーションには、数字系の内容でよく見る 2 つの形があります。数字が原文ではなく「印象」から来ること。そして引用をモデル自身が書いてしまい、位置が原文と合わないことです。2026 年の評価は引用照合を主張単位まで分解しました。回答...</description>
-</item>
-<item>
-<title>【農業】 Soil degradation leads to agricultural and economic costs in a major global breadbasket</title>
-<link>https://www.nature.com/articles/s43016-026-01475-1</link>
-<guid>6dd34bb943a0f24b2e6336eb31f18c809ad62e8ca5095e7789a422efce19993c</guid>
+<title>【自動自律実験】 What’s going on with AI and Internet encryption?</title>
+<link>https://www.nature.com/articles/d41586-026-03989-x</link>
+<guid>6fcd21c6e362f34e9ab9eb60c49d44076c7952bb21f7e1981751393c149c26ed</guid>
 <pubDate>2026-12-04</pubDate>
-<description>The South American Pampas is a major global breadbasket, yet decades of inadequate nutrient replenishment have progressively depleted its soil nutrient reserves. This study quantifies the agricultural and economic consequences of soil degradation in the region, highlighting the importance of improved management practic</description>
+<description>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.</description>
 </item>
 <item>
-<title>【農業】 FAO Food Price Index declines in November, led by maize and sugar prices</title>
-<link>https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en</link>
-<guid>47984989f2b426081a0aa6758cfec53006a21a67d1f38f12ac4ce1b85d616339</guid>
-<pubDate>Fri, 04 Dec 2026 12:00:00 Z</pubDate>
-<description></description>
-</item>
-<item>
-<title>【農業】 FAO seeks $2.99 billion to assist 80 million people in 2027</title>
-<link>https://www.fao.org/newsroom/detail/fao-seeks-to-assist-80-million-people-in-2027/en</link>
-<guid>08ec2fcea9b1149a343862fb6ffd80a48327194aae747f45b715ee1e0083fd95</guid>
-<pubDate>Fri, 04 Dec 2026 12:00:00 Z</pubDate>
-<description></description>
-</item>
-<item>
-<title>【環境】 Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity</title>
-<link>https://www.nature.com/articles/s41558-026-02819-2</link>
-<guid>1862cefb22ce23a51d4b159c3d27d6c3a2e9225816bf1b9fe7316a7c4432f30f</guid>
+<title>【自動自律実験】 ‘Exciting times’: stem-cell treatments for heart failure show promise</title>
+<link>https://www.nature.com/articles/d41586-026-03930-2</link>
+<guid>cb95e8d93361043c334389cdc063e968dcf9e9d3de1b6a98d504d64c1bfb6450</guid>
 <pubDate>2026-12-04</pubDate>
-<description>Rapid changes in soil moisture can threaten ecosystem productivity. Here the authors show that fast swings between drought and pluvial conditions increase with warming, leading to higher gross primary productivity losses than individual rapid changes.</description>
-</item>
-<item>
-<title>【環境】 Modelling ethnoclimatologies of climate risk</title>
-<link>https://www.nature.com/articles/s41558-026-02807-6</link>
-<guid>5d89d0034bc539c6f5e08c09e372eaa92525d55dd57d56f703bd4d6fdba61cda</guid>
-<pubDate>2026-12-04</pubDate>
-<description>Representing how local and cultural factors impact risks from physical climate hazards is a key challenge in climate risk assessments. This Perspective presents a modelling architecture for integrating this contextual knowledge to create ethnoclimatologies of climate risk.</description>
-</item>
-<item>
-<title>【自動自律実験】 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor</title>
-<link>https://www.nature.com/articles/s41586-026-11503-6</link>
-<guid>b3cb41597d98aa259665262cc68120f47a86835e54f7880e633a5212c8ed6959</guid>
-<pubDate>2026-12-04</pubDate>
-<description>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor</description>
-</item>
-<item>
-<title>【自動自律実験】 Why AI alone can’t end language inequality in science</title>
-<link>https://www.nature.com/articles/d41586-026-03959-3</link>
-<guid>ea949d7c65b4b8072ef9528636c0d8eca7b7cdbc9a9cd3d9d60ccd87e27f0dd1</guid>
-<pubDate>2026-12-04</pubDate>
-<description>Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.</description>
-</item>
-<item>
-<title>【自動自律実験】 What the world’s biggest AI research conference reveals about the future of the field</title>
-<link>https://www.nature.com/articles/d41586-026-02726-8</link>
-<guid>0469b9986ba982817c27109ce1ed9ecef14219ec208fdc1e251a1b4ebb27e318</guid>
-<pubDate>2026-12-04</pubDate>
-<description>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.</description>
-</item>
-<item>
-<title>【自動自律実験】 ‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?</title>
-<link>https://www.nature.com/articles/d41586-026-03759-9</link>
-<guid>8f10ccac920225170dd2016496b1accc3cbdd6ff751ab2680a1d5dbd3e2ab0c1</guid>
-<pubDate>2026-12-04</pubDate>
-<description>Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.</description>
+<description>Race to develop engineered tissue for damaged hearts heats up.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
-<guid>ab3b0e067090a19c93c1fa6f9892fdfab986da7ac5175143d4e7132179ad0f10</guid>
-<pubDate>Fri, 04 Dec 2026 17:13:25 GMT</pubDate>
+<link>https://research.google/pubs/when-android-apps-request-location-with-a-reason-a-developer-study-and-user-behavior-experiment/</link>
+<guid>525fccfeb426c3e2b4a8cf2e1d9f2caf77ba8dbe9a2cbd5b55107ff81e2bd587</guid>
+<pubDate>Fri, 04 Dec 2026 23:59:31 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>103fcb908f37baf42cdd451bf4fff6f09ca7119c8c2140de5e4ebba17189efe3</guid>
-<pubDate>Fri, 04 Dec 2026 17:13:28 GMT</pubDate>
+<guid>31818d973d102ea1044a4fdbc57aa021b93663fb2aecffb5b6e353ef7caf9a46</guid>
+<pubDate>Fri, 04 Dec 2026 23:59:34 GMT</pubDate>
 <description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, re</description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41598-026-80974-4</link>
-<guid>937eba5e72823052830a6b4ff9cfaf29876333887ad51b0f9ebf1d9b5fd8a591</guid>
-<pubDate>Fri, 04 Dec 2026 17:13:30 GMT</pubDate>
+<guid>58ac7561eba9b380ecc8df8ac303855bfbd2b9c05ce9bfef2cf0f0b7538dc961</guid>
+<pubDate>Fri, 04 Dec 2026 23:59:36 GMT</pubDate>
 <description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
-</item>
-<item>
-<title>【EU】 EuroHPC JU - Leading the Way in European Supercomputing</title>
-<link>https://www.eurohpc-ju.europa.eu/index_en</link>
-<guid>2946af6668942c98648937ac42aea5fed496cab1676d0f822dd9296134ae12db</guid>
-<pubDate>Fri, 04 Dec 2026 17:13:49 GMT</pubDate>
-<description>The European High Performance Computing Joint Undertaking (EuroHPC JU) is a joint initiative between the EU, European countries and private partners to develop a World Class Supercomputing Ecosystem in Europe.</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>8ebf8f76b600155eb3580614e492307cd0992efa028811ee526d2983536e6548</guid>
-<pubDate>Fri, 04 Dec 2026 17:14:03 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
-</item>
-<item>
-<title>【環境】 Even the ‘good guys’ of AI are locking in fossil fuels</title>
-<link>https://grist.org/?s=AI</link>
-<guid>35ac8d4e49a4199fb42ed129e8c054cc80702d74c120fa2f84dcf2b3365cab5a</guid>
-<pubDate>Fri, 04 Dec 2026 17:14:10 GMT</pubDate>
-<description>Anthropic claims to be developing AI safely. Why doesn’t its own climate impact make the cut?</description>
 </item>
 
 </channel>
