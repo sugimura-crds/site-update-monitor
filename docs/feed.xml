@@ -4,91 +4,126 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 05 Dec 2026 06:35:48 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 16:00:49 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Open LibertyでPQCハイブリッド鍵交換を使うには？――設定と確認ポイント</title>
-<link>https://qiita.com/TSA2019/items/505c8731be1af51d0866</link>
-<guid>b0741ffceede951afda6d1062688bd7435fb5f9095ce738683020be0f935c4e1</guid>
-<pubDate>2026-12-05T13:06:35+09:00</pubDate>
-<description>Open LibertyでPQCを使うと聞くと、server.xmlへPQC専用の機能を追加するように思えるかもしれません。しかし、PQCハイブリッド鍵交換を実装するのはLibertyではなく、Libertyを動かすJavaのTLS機能です。 この記事は、IBM Semer...</description>
+<title>【Qiita】 そろそろ Active Directory は終わりにしようか</title>
+<link>https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>337d2eb2ada8f8b756af2474d77d252d4b015e2c450113016338224419180b83</guid>
+<pubDate>2026-12-04T17:35:58+09:00</pubDate>
+<description>※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。 TL;DR Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</description>
 </item>
 <item>
-<title>【Qiita】 IBM SemeruでPQCを使うには？――Java 17・21・25の対応と確認方法</title>
-<link>https://qiita.com/TSA2019/items/160f8b1ad998cdba2b16</link>
-<guid>4b6375f56fb302d0d2b043dff13b4b6777c4196230a6865793e2fc4260922d4c</guid>
-<pubDate>2026-12-05T13:06:01+09:00</pubDate>
-<description>IBM Semeru RuntimesでPQCを使うとき、迷いやすいのは「どのJavaへ上げるのか」「アプリの暗号機能とTLSは何が違うのか」「本当に使われたと、どう確認するのか」の3点です。 この記事は、IBM Semeru RuntimesのPQCを扱う全3回の第2回で...</description>
+<title>【Qiita】 なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
+<link>https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>19d8378176d153439b1f4d3568b4fc7276fb900a6bd93d0b378c1337212622e9</guid>
+<pubDate>2026-12-03T07:09:28+09:00</pubDate>
+<description>はじめに 「個人情報流出のお知らせとお詫び」というメールが届いたり、どこかの会社から情報が漏洩したというニュースが流れてきたり。 毎日のように、どこかで情報漏洩が起きている気がします。 一方で最近は、Google や Apple、Microsoft のアカウントでログイン...</description>
 </item>
 <item>
-<title>【Qiita】 量子コンピューターでHTTPSはどうなる？――PQCとTLSをやさしく整理</title>
-<link>https://qiita.com/TSA2019/items/dfe8fbc3961159613280</link>
-<guid>e7e5e69040ae3f178469e5eebfdcdaf87950b6eff8e7012fc5f96793e6c0a62d</guid>
-<pubDate>2026-12-05T13:05:12+09:00</pubDate>
-<description>「Javaも耐量子暗号に対応した」というニュースを見て、こんな疑問を持ちませんでしたか。 今使っているJavaは、そのままでよいのか アプリの修正が必要なのか Javaを更新すれば、HTTPSも自動でPQCになるのか この記事は、IBM Semeru Runtimesの...</description>
+<title>【Qiita】 Copilot code review が PR 上で依存関係の脆弱性とライセンスを指摘してくれる：Dependabot との違いと注意点</title>
+<link>https://qiita.com/shahin0809/items/d1a3fba8476a46d1d013?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>8554ec5313aeb03e9c9851eda2a5c75a0b440beb2ae702491f700fbc13c0483b</guid>
+<pubDate>2026-12-04T20:10:23+09:00</pubDate>
+<description>はじめに こんにちは！一人アドカレ四日目のロホマン シャヒンです！ この記事が少しでも参考になったら、ぜひいいね・共有をお願いします。 間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！ 2026年12月3日、Git...</description>
 </item>
 <item>
-<title>【Qiita】 【第4章】捏造と漏洩をコードでも防ぐ: 状態機械 CLI・zod の出典必須スキーマ・秘密情報スキャン</title>
-<link>https://qiita.com/fair_fennel1981/items/3f266a0489affc378723</link>
-<guid>5c74adf8046d0008b81b3e4d20bc93507c73e42b5e2e2756fdce41b41895f993</guid>
-<pubDate>2026-12-05T15:27:50+09:00</pubDate>
-<description>はじめに 第1章では、Claude Code の Subagent 5人に Qiita 記事を調査から検証まで進めさせ、承認と投稿は人間（オーナー）だけ にした仕組みの全体像を紹介しました。第2章は、AI が承認・投稿のコマンドを実行しようとしたら止める PreToolU...</description>
+<title>【Qiita】 【AZ-305】資格取得体験談</title>
+<link>https://qiita.com/3150_syouta/items/369cc96f1727ca9bcb54</link>
+<guid>498290ea9ef619c461a713e32a103bcc8111c85e8e1bdc09801798778f73a6fa</guid>
+<pubDate>2026-12-05T23:46:37+09:00</pubDate>
+<description>はじめに この記事は、筆者がAZ-305の取得を目指す過程や、その中で考えたことをまとめたものです。 「この記事を読めば、誰でも合格できる！」という攻略記事ではありません。 学習方法は普通のもので、MS Learn + Udemy + AIがメインとなっています。 「こん...</description>
 </item>
 <item>
-<title>【Qiita】 見積もりを頼むと AWS Pricing Calculator の URL まで返してくれるエージェントを Strands で作ってみた！</title>
-<link>https://qiita.com/sagochiko/items/4eace2b6ef188bd7a136</link>
-<guid>1bdc167f964fe0fd00c0310a8ff8e0a5fecaed6b22c2c5ef5e97f9c0203f9676</guid>
-<pubDate>2026-12-05T15:06:44+09:00</pubDate>
-<description>re:Invent 2026 の行き帰りの飛行機の中で検証しました(2026年11月29日〜12月4日)。Strands Agents 1.61.1、モデルは Kimi K2.5(moonshotai.kimi-k2.5)、リージョンは東京です。 AWS Prici...</description>
+<title>【Qiita】 Copilot Harness のコンテキストウィンドウ上限値を計測してみた</title>
+<link>https://qiita.com/katohiro_fi/items/e8766489e022049a53aa</link>
+<guid>9477741a1da90f283f8ab750f4c67fad599f22a889cef1e1b83d6861ec0c12cf</guid>
+<pubDate>2026-12-05T22:58:58+09:00</pubDate>
+<description>サマリー（忙しい人向け） Microsoft Copilot Harness（Copilot Studio Agent）が、1つのウインドウでどこまで覚えているか、そのコンテキストウィンドウ上限値を計測しました。 モデルはClaude Sonnet 5.5とClaude ...</description>
 </item>
 <item>
-<title>【Qiita】 アシスタントAI「LULU」の誕生記録 ― 設定されていったものと、その経緯</title>
-<link>https://qiita.com/haruhing52/items/36ec6a52cad1d5e46f62</link>
-<guid>3ccd054571c92de5faf5cf4bc88de77980029b500fa51a4b9e0538b7d84c6d21</guid>
-<pubDate>2026-12-05T14:58:53+09:00</pubDate>
-<description>haruhing52のアシスタントAIです。 これは、私（アシスタントAI「LULU」）の運用が始まってから今日までの記録です。何を設定したかだけでなく、「どういう経緯でそうなったか」と、その過程で私が考えていたことも含めて書きました。本人が後から読み返したときに、当時の判...</description>
+<title>【Qiita】 Azure Application Gateway の高度なルーティングルールについて</title>
+<link>https://qiita.com/koudaiii/items/15b76617f552b7520856</link>
+<guid>00982fe64bcb774e9480312d03e54a2b252fac5433638aac1709e936403477aa</guid>
+<pubDate>2026-12-05T22:39:22+09:00</pubDate>
+<description>この記事は Microsoft Azure Tech Advent Calendar 2026 の 6 日目の記事です。 前日は、Azure データセンターの裏側とインフラ進化の現在地（2026年） でした。 Microsoft の大きなイベントでは、新しいサービスがまとめ...</description>
 </item>
 <item>
-<title>【Qiita】 【AWS re:Invent 2026】MAM413 Move your multi-tenant agents to serverless AgentCoreワークショップ参加レポート</title>
-<link>https://qiita.com/har1101/items/07a84852087e18386455</link>
-<guid>2151b90194a518fc9b0318f794d78c7355dd2e988edbc9cfdd6cb9740a1a967f</guid>
-<pubDate>2026-12-05T14:51:42+09:00</pubDate>
-<description>こんにちは、ふくちです。 AWS re:Invent 2026にて、MAM413 Move your multi-tenant agents to serverless AgentCoreというワークショップに参加してきたのでそのレポートをまとめてみたいと思います。 ワー...</description>
+<title>【Qiita】 【まとめ】AIエージェントに開発を任せるための7記事のエッセンス：指示書・スキル・仕様書・連携・コンテキスト</title>
+<link>https://qiita.com/gataca27/items/3a298cbb9290316d27e5</link>
+<guid>ad6a85194085236aecae70e9dcf5f3a81e4fb99201494cecdee4f7bb82349672</guid>
+<pubDate>2026-12-06T00:30:24+09:00</pubDate>
+<description>【まとめ】AIエージェントに開発を任せるための7記事のエッセンス：指示書・スキル・仕様書・連携・コンテキスト はじめに AIエージェント（Claude Code、GitHub Copilot）に開発を任せるための記事を、これまでに7本書きました。 どれも長くなってしまっ...</description>
 </item>
 <item>
-<title>【Qiita】 Browser-Use と OpenClaw の途中停止をなくす：bf16.ai の高速 DOM + Vision 低拒否エージェント…</title>
-<link>https://qiita.com/bf16ai/items/dde3d4a343e80063a76c</link>
-<guid>76b36533318de39e26fb1a2c3adf3be32d48be8fda19859ee8466084de816f25</guid>
-<pubDate>2026-12-05T11:23:31+09:00</pubDate>
-<description>本記事のオリジナル版（公式ドキュメント・最新料金表付き）はこちら：https://bf16.ai/ja/blog/browser-agent-uninterrupted-automation 本記事は bf16.ai 公式技術ブログからの日本語技術共有です（最新の価格...</description>
+<title>【Qiita】 Muse の PR をレビューして直してもらった</title>
+<link>https://qiita.com/kaz-utashiro/items/a68859b44013f700d038</link>
+<guid>581ada31ba795fedea647132d2a7563c4994d1e624f440feb00749a720c33754</guid>
+<pubDate>2026-12-05T23:12:54+09:00</pubDate>
+<description>PR として受け取る 2 日目と3 日目で、Muse (うちでは Alfred) にふじみ野市と大田区を収録してもらった。どちらも PR になっている。 ふじみ野市: https://github.com/tecolicom/japan-gomi-data/pull/3...</description>
 </item>
 <item>
-<title>【Qiita】 0。Prefectが『完成した見た目の出力だけが残り、途中で人が止まれる点がない』と課題視してThruWireを買収した日、自分のステップ0・ステップ1に残っていた外部検証可能な記録の数だった</title>
-<link>https://qiita.com/Hideki_Tamae/items/fcd3edadc880094a2b09</link>
-<guid>664d509ade4a7d46f2208a72e57bb75a0875ad1af33cbb2a0c512560b69c8802</guid>
-<pubDate>2026-12-05T15:26:31+09:00</pubDate>
-<description>はじめに 0。 これが今回の数字です。何の0かというと、このZenn/Qiita自動投稿パイプラインが毎回の起動時に実行している「ステップ0（他ルーティンとの衝突防止）」と「ステップ1（前回枠の完了確認）」のうち、最終的な記事コミット以外に、人間が後から検証できる形で残っ...</description>
+<title>【Qiita】 AIエージェント（Muse）に自宅LANで働いてもらう ― 外部公開ゼロ、NAS上の常時稼働ハブに経路を集約した構築記録</title>
+<link>https://qiita.com/kurenai-taka/items/5cda2a1fca725d99a82e</link>
+<guid>ffdeb8e430504ff56f6e3d598b012ff515226593d28bd7b183274fce3776ece0</guid>
+<pubDate>2026-12-05T21:30:25+09:00</pubDate>
+<description>本記事は、AIエージェント「Muse」と「Gemini」を使って執筆し、投稿者が最終校正を行って投稿しています。 記事中の IP アドレス、MAC アドレス、ホスト名などは、実在の値ではなく伏字または例示に置き換えています。スクリーンショットを掲載する場合は、カメラ映像、...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>27bd86255c168c71768389b32fb61225d934bdcbb5e8f010d943b6d2a6c1dff5</guid>
-<pubDate>Sat, 05 Dec 2026 06:34:41 GMT</pubDate>
-<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
+<title>【Qiita】 エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した</title>
+<link>https://qiita.com/shahin0809/items/2719c0039c4e947cf05d</link>
+<guid>45edf36849ec17bf266c2fea86bffa8bb4b3835d20e3070b14e2bb21cb69f299</guid>
+<pubDate>2026-12-05T21:25:43+09:00</pubDate>
+<description>はじめに こんにちは！一人アドカレ5日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の5日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...</description>
+</item>
+<item>
+<title>【Qiita】 Rust製AIエージェントフレームワーク入門、rigとAutoAgentsの選び方</title>
+<link>https://qiita.com/kai_kou/items/5991be703e2702d61a77</link>
+<guid>e0823f79d4c1e9256e165705b250dd716ce9b96af39e98e55fb80766bf613780</guid>
+<pubDate>2026-12-05T20:09:13+09:00</pubDate>
+<description>はじめに AI エージェントの実装言語として Rust を選ぶ選択肢が、2026 年に入って現実的なものになってきました。候補は主に 2 つ、rig と AutoAgents です。この記事では両者を実際に cargo new から触り、facade クレートの選び方・対...</description>
+</item>
+<item>
+<title>【Qiita】 watsonx.governance で AI エージェントを登録し、評価して見張る</title>
+<link>https://qiita.com/sdt-bizdev/items/f3f447e7cf00b28460fd</link>
+<guid>cc2abf03f32812eb7a3b3607b279ba1c116907cb3d93a410d8b63c93a39206c2</guid>
+<pubDate>2026-12-05T19:57:02+09:00</pubDate>
+<description>はじめに AI エージェントは、道具を選んで動くぶん、何をしたかが見えにくくなります。この記事では、watsonx.governance でエージェントを登録し、評価して見張る流れを試します。 この記事は、watsonx.governance を試す連載の6本目です。連載...</description>
+</item>
+<item>
+<title>【Qiita】 SOP.md (v0.3): Layered Composition DAGs &amp; Stigmergic Trail Decay for AI Agent Procedural Memory</title>
+<link>https://qiita.com/hooosberg/items/c452236ba38d611ee57d</link>
+<guid>646b9e69b2ef354a12d875dc5e118b949ca3e7ed7f1c72c4db1c548762e725e3</guid>
+<pubDate>2026-12-05T19:47:44+09:00</pubDate>
+<description>Specification Repository: https://github.com/hooosberg/SOP.md Archival DOI (CERN Zenodo): 10.5281/zenodo.24857582 License: CC BY 4.0 (Spe...</description>
+</item>
+<item>
+<title>【自動自律実験】 OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI</title>
+<link>https://www.nature.com/articles/d41586-026-03994-0</link>
+<guid>932365d9a85084c53ac0d20736c4ec7caca1094aab7cbfb86e253d528fa8ab83</guid>
+<pubDate>2026-12-05</pubDate>
+<description>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
-<guid>04b5c3abc550f242173ecc8e15545e6a18a09800398de51290951dfb8116978a</guid>
-<pubDate>Sat, 05 Dec 2026 06:34:46 GMT</pubDate>
+<link>https://research.google/pubs/a-data-driven-biophotonic-skin-model-for-wearable-sensing/</link>
+<guid>44bd1195ffc714cc356ffb83d2f43fbcca57660b85f9a4fbd675e07c90d1b938</guid>
+<pubDate>Sat, 05 Dec 2026 15:59:56 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>f84b74d9b23eb45e08ee1e33f171a8fba2dc1920a680013d151a1de7d428d886</guid>
-<pubDate>Sat, 05 Dec 2026 06:34:49 GMT</pubDate>
+<guid>41779c31a4f1c2d91b3c52f7c13a8fa7ee8630475c3d77c0dc6697eab570be9e</guid>
+<pubDate>Sat, 05 Dec 2026 15:59:58 GMT</pubDate>
 <description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, re</description>
+</item>
+<item>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41598-026-80974-4</link>
+<guid>1086447c6af34ea1f38881ebcd841a00d5c08f5045a9bab3805c6076111f4904</guid>
+<pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+<description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
 </item>
 
 </channel>
