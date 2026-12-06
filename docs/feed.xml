@@ -4,84 +4,140 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sun, 06 Dec 2026 03:37:40 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 12:46:14 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 AWSのベストプラクティス、どこを見る？ 決定ガイド・規範ガイダンス・Well-Architectedの使い分け</title>
-<link>https://qiita.com/jstozw/items/a72c90537a96dabba2d5</link>
-<guid>d440e6c0e8a9db3fa3ec2815a9007b3376bc3e60c9b655b60324be6995620383</guid>
-<pubDate>2026-12-06T08:19:15+09:00</pubDate>
-<description>こんにちは。ozawaです。 今回は、AWSでベストプラクティス（以下、ベスプラ）を探すときに、自分がどの資料をどんなときに見ているのかを整理してみました。 まずAIに聞いてみるのもありですが、「それ、AWSのどこに書いてあるんだっけ？」となることもあります。そんなとき、立...</description>
+<title>【Qiita】 初めての開発業務で意識しておいた方が良いこと10選</title>
+<link>https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>0732f5ce2cc43abe1af9018107d41ae1837cd522e89f868f8040ce328c9dbbc0</guid>
+<pubDate>2026-12-04T07:03:52+09:00</pubDate>
+<description>はじめに 今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...</description>
 </item>
 <item>
-<title>【Qiita】 Agent 365 ホワイトペーパー 要約版①</title>
-<link>https://qiita.com/koutaro_harada/items/5aefb3529130a98c3903</link>
-<guid>618b3040274ec274526737b751b08142f50a63da35f80b1fc5fa4f6edf5dda20</guid>
-<pubDate>2026-12-06T11:18:47+09:00</pubDate>
-<description>1. 本書について 要約 本書は、Microsoft の AI エージェント管理基盤「Microsoft Agent 365」を、5 段階（Iteration 1～5）で評価した結果を統合したホワイトペーパーである。記載内容は 2026 年 5 月 1 日の一般提供（G...</description>
+<title>【Qiita】 自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜</title>
+<link>https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>e07434fea8340f10ce5d8d7ad3dabf77ffbf484f4686f0a69962fb908737ee55</guid>
+<pubDate>2026-12-05T07:09:04+09:00</pubDate>
+<description>免責事項: 本記事において表明される意見は投稿者本人の個人的意見であり、所属組織の公式見解ではありません。 自由参加の社内勉強会で「Gitがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜 はじめに：自由参加の...</description>
 </item>
 <item>
-<title>【Qiita】 Museが流行るのは嬉しい。でもOpenClawやHermesを下げるのは違う</title>
-<link>https://qiita.com/TT-Resolver/items/475a0afca24f99073fcc</link>
-<guid>239933847af8dae2776c76a1f312b4801449b16c7ddf6b1dff63d3f9442649d2</guid>
-<pubDate>2026-12-06T12:16:31+09:00</pubDate>
-<description>Museが流行っている。俺のところにもエージェントが住んでいるし、使われていくのは素直に嬉しい。 ただ、流行りの中で「OpenClawはもう古い」「HermesよりMuse」みたいな言い方を見ると、それは違うだろと思う。 OpenClawやHermesは、めちゃめちゃ良く出...</description>
+<title>【Qiita】 侵害されたWordPress一式をIBM Bobで分析――132件の検出から「何ができる状態か」を読み解く</title>
+<link>https://qiita.com/TSA2019/items/fec1be635f1248ff63af</link>
+<guid>3eb19c8f32a0316ed27a6961df1f339a15b3f2dd9f4399a575319f6750f7caa8</guid>
+<pubDate>2026-12-06T21:41:13+09:00</pubDate>
+<description>第1回では、不正ファイルを削除しても約36秒で173ファイルが戻る、攻撃側の自動化との応酬を紹介しました。 では、サーバーから後日ダウンロードした大量のファイルを見て、侵害がどこまで進んでいたのか、何から対処すべきかを判断できるでしょうか。 今回は、WordPressを含む...</description>
 </item>
 <item>
-<title>【Qiita】 AI の「1 行追加しました」を信じたら、branch の差分は 0 行だった</title>
-<link>https://qiita.com/chooser/items/77d31ab69d1e84f406b4</link>
-<guid>6900512942e2222f651f876b6ebf3ed2496c70edfb8c18f5d0832560562c19f6</guid>
-<pubDate>2026-12-06T12:04:40+09:00</pubDate>
-<description>この記事は 世にも奇妙な AI Slop 笑い話 Advent Calendar 2026 の 6 日目の記事です。 上原正吉（EarthLink Network Co., Ltd. 代表） AI の「1 行追加しました」を信じたら、branch の差分は 0 行だった...</description>
+<title>【Qiita】 IBM API ConnectのBackend Dashboardを試してみた</title>
+<link>https://qiita.com/Shuma-Ito/items/d1c8922b80a036bd5889</link>
+<guid>8d27f06d7708bf8c950b3381732d018943ec8f067bbc018b6b6068b6b63f1360</guid>
+<pubDate>2026-12-06T19:08:47+09:00</pubDate>
+<description>はじめに 今回は、IBM API Connectの「API Backend Dashboard」を試してみました。 APIを運用していると、利用者には200 OKが返っていても、 実はバックエンドの応答に時間がかかっている バックエンドではエラーが発生しているが、Gat...</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェントにテストを書かせる前に、落とせる誤実装を決める</title>
-<link>https://qiita.com/heftykoo/items/c74828e2173d41321ec6</link>
-<guid>61f33732dfa510519a258328ef17cc4669e0695a563303b042278374541ea5a6</guid>
-<pubDate>2026-12-06T12:03:47+09:00</pubDate>
-<description>「商品を安い順に並べて」と頼んで、テストには最初から昇順の[1, 2, 3]しかない。これだと、何もしない実装でも通ってしまう。 実装とテストを同じAIエージェントに頼むと、両方が同じ読み違いを共有することがある。テストが増えても、期待値の根拠が実装側にあれば、その読み違い...</description>
+<title>【Qiita】 IBM Bob × Microsoft 365 Copilot を連携したら何ができそうか（IBM Bob障害で検証できず…）</title>
+<link>https://qiita.com/katohiro_fi/items/be3c8592e8c0bf6fddcd</link>
+<guid>3ac7efae8835c4c05bb5f6bba83c400e737a65a3a9ba3c14785744fab26b556f</guid>
+<pubDate>2026-12-06T17:47:01+09:00</pubDate>
+<description>この記事は IBMer有志のMicrosoft技術カレンダー Advent Calendar 2026 と IBM-Bob Advent Calendar 2026の 6 日目の記事です。 この記事の設定やコマンドは実機ではまだ試していません。12月5日に検証しようと思...</description>
 </item>
 <item>
-<title>【Qiita】 AIに自宅インフラの脅威リサーチを任せたら、最重要経路は「管理MacのGitHub Actions runner」だった</title>
-<link>https://qiita.com/T_K_/items/7eab467f5407ea33520b</link>
-<guid>6f02ccfdae5a5669bbbb4720172a2976d10212d41a429366b7ebc9727b7eda8c</guid>
-<pubDate>2026-12-06T11:57:39+09:00</pubDate>
-<description>2026年12月6日の8時44分、私はFactoryのワークストリームに、こう依頼しました。 攻撃者がシステムに侵入する可能性が最も高い経路を見つけ、どの防御がそれを防げるかを検証してください。 対象は自宅のインフラです。2つのKubernetesクラスタ、8台のNUC...</description>
+<title>【Qiita】 Quarkusで作るQiitaメトリクス観察環境【2: Google Cloudで定期実行する】</title>
+<link>https://qiita.com/mi-ta/items/d5e52eaa530b39a94d58</link>
+<guid>ffb970f27353d283aa0cba349ead6ee07d24175d17a6a38e74af459a5db753e6</guid>
+<pubDate>2026-12-06T17:45:10+09:00</pubDate>
+<description>はじめに 技術記事の閲覧数（View数）やいいね数を毎日定時で収集・蓄積する仕組みを、Javaフレームワーク「Quarkus」を使って構築する連載の第2回です。 今回は、Google Cloud上のサーバーレス環境へデプロイし、完全自動の日次クラウドバッチを稼働させます。...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code plugin eval入門、--runs 1でも2アーム走る実測</title>
-<link>https://qiita.com/kai_kou/items/2948e8f6c75d94e496d9</link>
-<guid>08c98a7f143b94ab29001183a00c8e3f031c05aaa94bfe8c6d7e91b4eedac65a</guid>
-<pubDate>2026-12-06T12:08:55+09:00</pubDate>
-<description>はじめに 自作したプラグインやスキルを「1 回だけ試す」つもりで --runs 1 を付けたのに、請求額がなぜか倍近くになる。claude plugin eval を初めて動かすと、そうした戸惑いに出会いやすいはずです。原因は回数の数え方ではなく、このコマンドが既定で「プ...</description>
+<title>【Qiita】 【Hyper-V】Windows SET（Switch Embedded Teaming）の構築おさらいと、対向Catalystスイッチでの分散・フェイルオーバー挙動確認</title>
+<link>https://qiita.com/Heizo_Hasegawa/items/6a64dfa09a79faa6a1d2</link>
+<guid>c8daf97a939a7d22a3c0dd72fbdaf19c34a3afbcc8185c0a35d63b8478b32676</guid>
+<pubDate>2026-12-06T17:13:14+09:00</pubDate>
+<description>はじめに APLやサーバーOS等のレイヤの高いところは現場工事屋である自分には敷居とIQも高いように感じられるところも多いのですが……現場作業ではサーバーとネットワークの境界線（いわゆる責任分界点あたり）についてはどうしても避けて通れません。 これまで仮想基盤のNIC冗長...</description>
 </item>
 <item>
-<title>【Qiita】 6。Harvardの研究が『仲間の近道を見た個体の94%が同じ近道を真似した』と報告した日、11/17に『やめた』と書いた見出し型に直近何本が戻っていたか数えたらこの数字だった</title>
-<link>https://qiita.com/Hideki_Tamae/items/65a10efdc2ff64918907</link>
-<guid>f30a75ac6f2dab283f651f2965b685a00e0537981b7fea97f118f60b8d8ff7fd</guid>
-<pubDate>2026-12-06T09:46:45+09:00</pubDate>
-<description>はじめに 6。 これが今回の数字です。何の6かというと、自分がこのZenn/Qiita自動投稿パイプラインで、2026年11月17日に「直近16日間に公開した記事25本、見出しは全部『数字。』から始まっていた。今日はそれをやめた」と明記したあと、直近6本連続で、まさにその...</description>
+<title>【Qiita】 【Oracle AI Data Platform #33】Agent の Prompt ツールを試す：パラメーターの日本語が LLM に届かない？</title>
+<link>https://qiita.com/engchina/items/ed81880e7c71dc3c53ff</link>
+<guid>a80403de339760c03047a3da9964d9149f0d9155b1c0e6a4651cbb11d587097e</guid>
+<pubDate>2026-12-06T21:30:12+09:00</pubDate>
+<description>初めに 前回の記事では、Oracle AI Data Platform（以下 AIDP）と Production Ready の連携の、できたこと・止まっていることを整理しました。 AIDP の Agent のツールには、これまで使ってきた SQL・RAG・HTTP・Re...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>1342d52830923de584151e5c201ecc2985712c1fe0b7aacf38ec8afe842b9fd6</guid>
-<pubDate>Sun, 06 Dec 2026 03:36:53 GMT</pubDate>
-<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
+<title>【Qiita】 リバート率を &quot;slop meter&quot; として見る。IMPOSSIBLE.md をリポジトリに置く。Addy Osmani の記事を開発現場の運用に落とす</title>
+<link>https://qiita.com/idaeo/items/6a755fa07480a3a1e623</link>
+<guid>05aad1d4593d5de9643a4822f6719567116873bed736f39621bc319142891723</guid>
+<pubDate>2026-12-06T21:24:16+09:00</pubDate>
+<description>Addy Osmani が 2026-12-02 に X で公開した記事〈Your Ambition is your Agent&#x27;s Bottleneck.〉には、開発現場の運用に移しやすい話が二つあります。リバート率の見方と、IMPOSSIBLE.md というファイルです...</description>
+</item>
+<item>
+<title>【Qiita】 AIエージェントを複数動かすと、何が大変で、どう管理するのか — 進め方の「型」を比べてみた</title>
+<link>https://qiita.com/bartomo/items/b102c27bbfae0af11daf</link>
+<guid>435b6d70ebb0bbeebf86d6d549e62a526618d8b53bebc62b9090c687976819e9</guid>
+<pubDate>2026-12-06T21:23:16+09:00</pubDate>
+<description>一人でマッチングサービス「OpenH」を作り、2026年12月1日に正式リリースしました。開発はほぼ一人ですが、設計・実装・インフラの作業は、複数の AI エージェントと分担して進めてきました。 複数のエージェントを使うようになって最初に分かったのは、大変なのは「速さ」では...</description>
+</item>
+<item>
+<title>【Qiita】 AIエージェントの仕組みを理解するために、最小構成のエージェントをPythonで自作してみた</title>
+<link>https://qiita.com/TechLab0821/items/b36f440aaf5fae65adc2</link>
+<guid>e42a9742b4365283e6a1f8f81cc13db186737a0cdc52ed69805b748b7f428da9</guid>
+<pubDate>2026-12-06T21:17:35+09:00</pubDate>
+<description>はじめに：正直に言うと、LLMは呼んでいません AIエージェントの仕組みを理解するため、最小構成をPythonで自作しました。 先に正直に書きます。このコードはLLMのAPIを呼んでいません。判断部分はルールベースのモックに置き換えています。確かめたかったのは賢さではなく...</description>
+</item>
+<item>
+<title>【Qiita】 パワポのスライドをレビュー準備や根拠付きで作る短いプロンプト指示</title>
+<link>https://qiita.com/oichan00/items/9ede0a95a20b14b3ec69</link>
+<guid>e70bba0f5783ad5a5e69d4fd6aadcc01ba236552624c59cb6cfa742228832443</guid>
+<pubDate>2026-12-06T18:17:55+09:00</pubDate>
+<description>AIにパワポを作ってもらったときの、上司の「この数字、どこから？」に備える 上司「この48件、どこから来たんですか？」 私が作ったであろうスライドの画面には「48件」と大きく出ています。口を開くまでの数秒で思い出せたのは、AIに渡したファイルが3つあったことくらい。「...</description>
+</item>
+<item>
+<title>【Qiita】 【AWS re:Invent 2026】MAM321-R1 Refactor your monolith for multi-tenancy and agentic AI in one pass セッションレポート</title>
+<link>https://qiita.com/har1101/items/377a2b4c913822844899</link>
+<guid>b9ba4cf0693e05025882df1a6212950d36a394333102b817a0305816ad0da889</guid>
+<pubDate>2026-12-06T14:34:46+09:00</pubDate>
+<description>当記事はメモベースにAIを用いて作成した記事です。忙しくて整理する時間が無さそうなので、ひとまず先に世に出しておきます。 AWS re:Invent 2026の12月3日にMGM Grandで開催されたセッション、MAM321-R1 Refactor your mo...</description>
+</item>
+<item>
+<title>【Qiita】 【AWS re:Invent 2026】INV536 Recursive Self-Improvement on the Job セッションレポート</title>
+<link>https://qiita.com/har1101/items/fb58a7b8e738c658c4f9</link>
+<guid>f6191503b9946d5c1954aa2b3e40226cf97cf0782c7ed7c68d6d07a9c24de20d</guid>
+<pubDate>2026-12-06T14:34:28+09:00</pubDate>
+<description>当記事はメモベースにAIを用いて作成した記事です。忙しくて整理する時間が無さそうなので、ひとまず先に世に出しておきます。 AWS re:Invent 2026の12月1日にCaesars Forumで行われたセッション(INV536 Recursive Self-I...</description>
+</item>
+<item>
+<title>【Qiita】 【AWS re:Invent 2026】INV535 Data Environments for Agents セッションレポート</title>
+<link>https://qiita.com/har1101/items/16e785b634ad60e7ba2c</link>
+<guid>e3c4429847075c18184af06434070870f1d3d947c560a8af8c5d2e50925ca119</guid>
+<pubDate>2026-12-06T14:34:23+09:00</pubDate>
+<description>当記事はメモベースにAIを用いて作成した記事です。忙しくて整理する時間が無さそうなので、ひとまず先に世に出しておきます。 AWS re:Invent 2026の12月1日にCaesars Forum 103で行われたINV535 Data Environments ...</description>
+</item>
+<item>
+<title>【Qiita】 2。SpaceXがCursorを「Grok Build」に改名した日、『廃止された』はずの自分のGitHub MCPツール名前空間を数え直したら、生き残っていた数だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/d97220ce0933933d1fa9</link>
+<guid>63a7b09ca5a7b62be284e09c4fa41fda201efe37fef12123cc31dcf313954e9b</guid>
+<pubDate>2026-12-06T15:26:40+09:00</pubDate>
+<description>はじめに 2。 これが今回の数字です。何の2かというと、このタスク(このAIエージェントセッション)のmcp__github__という名前空間のツールのうち、「組織向けに廃止された」と自分のシステムプロンプトに明記されたあとも、実際に呼び出せる状態で残っていた数です。 き...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/whos-doing-the-thinking-now-reflexivity-and-oversight-in-genai-mediated-decision-making/</link>
-<guid>b39a807539398925a98fb1bdb4166bea4492775b8637a96479a6188265a8b6c2</guid>
-<pubDate>Sun, 06 Dec 2026 03:36:57 GMT</pubDate>
+<link>https://research.google/pubs/depth-cot-tradeoffs-in-transformers-a-look-at-path-following/</link>
+<guid>eaad94831451d89c7dd580128385b9ac179e2bd2560a6eec118bf6566a0c960b</guid>
+<pubDate>Sun, 06 Dec 2026 12:45:20 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>91689b6b69ec57cf2cb7e2e18b05fddf8546563075a78257cecb3b279297fdfc</guid>
-<pubDate>Sun, 06 Dec 2026 03:37:00 GMT</pubDate>
+<guid>c705caf7bb37aefcd28eb5b4cdfead0daefd32838ae712cbe8e19954958c130a</guid>
+<pubDate>Sun, 06 Dec 2026 12:45:22 GMT</pubDate>
 <description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, re</description>
+</item>
+<item>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41598-026-80974-4</link>
+<guid>4b5da033ec25d79dcdff15d51025446ce4de6100f2ae288adc4c56e7af73e68d</guid>
+<pubDate>Sun, 06 Dec 2026 12:45:25 GMT</pubDate>
+<description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
 </item>
 
 </channel>
