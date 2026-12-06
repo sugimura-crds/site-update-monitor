@@ -4,77 +4,84 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 05 Dec 2026 22:38:39 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 03:37:40 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 IBM Certified Bob v2 Developer - Associate の認定資格を取ってみた</title>
-<link>https://qiita.com/teruq/items/c84bec13df34bf7f7d25</link>
-<guid>d6d43d07a4af1a9adf81148ca0cba56b3cd8d72f76d38d249ca10b90ef6cb8eb</guid>
-<pubDate>2026-12-06T05:04:50+09:00</pubDate>
-<description>はじめに IBM Bobは、ソフトウェア開発のライフサイクル全体で利用するAI開発パートナーです。コードの生成だけでなく、既存コードの理解、修正、ドキュメント作成、開発ワークフローの自動化なども対象になります。 この記事では、これから受験を考えている方向けに、認定の概...</description>
+<title>【Qiita】 AWSのベストプラクティス、どこを見る？ 決定ガイド・規範ガイダンス・Well-Architectedの使い分け</title>
+<link>https://qiita.com/jstozw/items/a72c90537a96dabba2d5</link>
+<guid>d440e6c0e8a9db3fa3ec2815a9007b3376bc3e60c9b655b60324be6995620383</guid>
+<pubDate>2026-12-06T08:19:15+09:00</pubDate>
+<description>こんにちは。ozawaです。 今回は、AWSでベストプラクティス（以下、ベスプラ）を探すときに、自分がどの資料をどんなときに見ているのかを整理してみました。 まずAIに聞いてみるのもありですが、「それ、AWSのどこに書いてあるんだっけ？」となることもあります。そんなとき、立...</description>
 </item>
 <item>
-<title>【Qiita】 ルール33本でもAIはズレる｜先に入れるのは日次検査</title>
-<link>https://qiita.com/toki_mwc/items/1c0652784510168f03e6</link>
-<guid>ac0b1103a803ac5bf33754547124b60f17cf650c1ed1cee0687983ccee75950f</guid>
-<pubDate>2026-12-06T07:10:52+09:00</pubDate>
-<description>2026-04-24〜2026-12-02 の自分の運用記録をもとにしています。数値の確認日は 2026-12-02 です。 Quick Answer Claude Code のルール33本と hook 19本があっても、ルールと運用のズレは5件ありました。先に入れるべき...</description>
+<title>【Qiita】 Agent 365 ホワイトペーパー 要約版①</title>
+<link>https://qiita.com/koutaro_harada/items/5aefb3529130a98c3903</link>
+<guid>618b3040274ec274526737b751b08142f50a63da35f80b1fc5fa4f6edf5dda20</guid>
+<pubDate>2026-12-06T11:18:47+09:00</pubDate>
+<description>1. 本書について 要約 本書は、Microsoft の AI エージェント管理基盤「Microsoft Agent 365」を、5 段階（Iteration 1～5）で評価した結果を統合したホワイトペーパーである。記載内容は 2026 年 5 月 1 日の一般提供（G...</description>
 </item>
 <item>
-<title>【Qiita】 FDEってEngineerだけどメインはエンジニアリングなんかじゃなかった</title>
-<link>https://qiita.com/kurogoma939/items/8cfa9467fdef22178a28</link>
-<guid>c33bfb04b366e5eaec060dbd3a01aa3e40994e516917a6818dbc680815fc5142</guid>
-<pubDate>2026-12-06T07:09:30+09:00</pubDate>
-<description>弊社は AI エージェントの導入支援を、VISIONARY FDE という名前で提供しています。FDE（Forward Deployed Engineer）は、顧客と直接組んで、自社の技術を顧客に固有の課題に合わせて組み立て、本番の導入と運用まで自分で担い、現場で学んだこと...</description>
+<title>【Qiita】 Museが流行るのは嬉しい。でもOpenClawやHermesを下げるのは違う</title>
+<link>https://qiita.com/TT-Resolver/items/475a0afca24f99073fcc</link>
+<guid>239933847af8dae2776c76a1f312b4801449b16c7ddf6b1dff63d3f9442649d2</guid>
+<pubDate>2026-12-06T12:16:31+09:00</pubDate>
+<description>Museが流行っている。俺のところにもエージェントが住んでいるし、使われていくのは素直に嬉しい。 ただ、流行りの中で「OpenClawはもう古い」「HermesよりMuse」みたいな言い方を見ると、それは違うだろと思う。 OpenClawやHermesは、めちゃめちゃ良く出...</description>
 </item>
 <item>
-<title>【Qiita】 gitのコミットからAIエージェントに日報を書いてもらってみた</title>
-<link>https://qiita.com/manaty/items/bb3fa7fc5d07b38f7a7e</link>
-<guid>3376244097cd56ee087dc74b7a7f2118ec45ded017f8a3d8415a30b5a7dcebc8</guid>
-<pubDate>2026-12-06T07:05:36+09:00</pubDate>
-<description>この記事は「AIエージェントくん育成しちゃうぞ Advent Calendar 2026」の6日目の記事です。 はじめに こんにちは、マナティです！ 毎日の日報とか、それに限らずどんな作業を1日通してしていたか思い出すのって大変ですよねぇ。。 特に時間がないときほ...</description>
+<title>【Qiita】 AI の「1 行追加しました」を信じたら、branch の差分は 0 行だった</title>
+<link>https://qiita.com/chooser/items/77d31ab69d1e84f406b4</link>
+<guid>6900512942e2222f651f876b6ebf3ed2496c70edfb8c18f5d0832560562c19f6</guid>
+<pubDate>2026-12-06T12:04:40+09:00</pubDate>
+<description>この記事は 世にも奇妙な AI Slop 笑い話 Advent Calendar 2026 の 6 日目の記事です。 上原正吉（EarthLink Network Co., Ltd. 代表） AI の「1 行追加しました」を信じたら、branch の差分は 0 行だった...</description>
 </item>
 <item>
-<title>【Qiita】 AIに任せるほど、設計の枠組みは必要だった</title>
-<link>https://qiita.com/shohei-y/items/7c0daac6c52dfcccbe12</link>
-<guid>3ba25253ab23a5e22ca81695e77e1a6279da935a44db206e9f782deffd1ff73f</guid>
-<pubDate>2026-12-06T07:05:31+09:00</pubDate>
-<description>この記事の要点 AIに実装を広く任せるようになっても、作り方や仕事の進め方を決める役割は、自分に残りました。 フレームワークで作り方をそろえ、開発プロセスと各工程を終える条件を決める。人のチームで作っていた仕組みと、かなり近いことをしています。 自分にとってAIを使った...</description>
+<title>【Qiita】 AIエージェントにテストを書かせる前に、落とせる誤実装を決める</title>
+<link>https://qiita.com/heftykoo/items/c74828e2173d41321ec6</link>
+<guid>61f33732dfa510519a258328ef17cc4669e0695a563303b042278374541ea5a6</guid>
+<pubDate>2026-12-06T12:03:47+09:00</pubDate>
+<description>「商品を安い順に並べて」と頼んで、テストには最初から昇順の[1, 2, 3]しかない。これだと、何もしない実装でも通ってしまう。 実装とテストを同じAIエージェントに頼むと、両方が同じ読み違いを共有することがある。テストが増えても、期待値の根拠が実装側にあれば、その読み違い...</description>
 </item>
 <item>
-<title>【Qiita】 Oracle Integrationのスケジュール統合からAIエージェントを定期実行してみた</title>
-<link>https://qiita.com/nakasato310/items/caee963323c711577180</link>
-<guid>a217ce53bb6063f53345e7e06d7011d5332de251507127b7b4740f3b849ddd78</guid>
-<pubDate>2026-12-06T07:05:34+09:00</pubDate>
-<description>はじめに Oracle Integration（OIC） は、Oracle Cloud Infrastructure（OCI）が提供するiPaaS（Integration Platform as a Service）です。Oracle SaaSやOCIサービス、オンプレミ...</description>
+<title>【Qiita】 AIに自宅インフラの脅威リサーチを任せたら、最重要経路は「管理MacのGitHub Actions runner」だった</title>
+<link>https://qiita.com/T_K_/items/7eab467f5407ea33520b</link>
+<guid>6f02ccfdae5a5669bbbb4720172a2976d10212d41a429366b7ebc9727b7eda8c</guid>
+<pubDate>2026-12-06T11:57:39+09:00</pubDate>
+<description>2026年12月6日の8時44分、私はFactoryのワークストリームに、こう依頼しました。 攻撃者がシステムに侵入する可能性が最も高い経路を見つけ、どの防御がそれを防げるかを検証してください。 対象は自宅のインフラです。2つのKubernetesクラスタ、8台のNUC...</description>
+</item>
+<item>
+<title>【Qiita】 Claude Code plugin eval入門、--runs 1でも2アーム走る実測</title>
+<link>https://qiita.com/kai_kou/items/2948e8f6c75d94e496d9</link>
+<guid>08c98a7f143b94ab29001183a00c8e3f031c05aaa94bfe8c6d7e91b4eedac65a</guid>
+<pubDate>2026-12-06T12:08:55+09:00</pubDate>
+<description>はじめに 自作したプラグインやスキルを「1 回だけ試す」つもりで --runs 1 を付けたのに、請求額がなぜか倍近くになる。claude plugin eval を初めて動かすと、そうした戸惑いに出会いやすいはずです。原因は回数の数え方ではなく、このコマンドが既定で「プ...</description>
+</item>
+<item>
+<title>【Qiita】 6。Harvardの研究が『仲間の近道を見た個体の94%が同じ近道を真似した』と報告した日、11/17に『やめた』と書いた見出し型に直近何本が戻っていたか数えたらこの数字だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/65a10efdc2ff64918907</link>
+<guid>f30a75ac6f2dab283f651f2965b685a00e0537981b7fea97f118f60b8d8ff7fd</guid>
+<pubDate>2026-12-06T09:46:45+09:00</pubDate>
+<description>はじめに 6。 これが今回の数字です。何の6かというと、自分がこのZenn/Qiita自動投稿パイプラインで、2026年11月17日に「直近16日間に公開した記事25本、見出しは全部『数字。』から始まっていた。今日はそれをやめた」と明記したあと、直近6本連続で、まさにその...</description>
+</item>
+<item>
+<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>1342d52830923de584151e5c201ecc2985712c1fe0b7aacf38ec8afe842b9fd6</guid>
+<pubDate>Sun, 06 Dec 2026 03:36:53 GMT</pubDate>
+<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
-<guid>e37cd729a517bfd5a3abe03ba6217e38f1618bfa411e7a6764b3b703b743eac7</guid>
-<pubDate>Sat, 05 Dec 2026 22:38:03 GMT</pubDate>
+<link>https://research.google/pubs/whos-doing-the-thinking-now-reflexivity-and-oversight-in-genai-mediated-decision-making/</link>
+<guid>b39a807539398925a98fb1bdb4166bea4492775b8637a96479a6188265a8b6c2</guid>
+<pubDate>Sun, 06 Dec 2026 03:36:57 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>29d45537644ac3bc38a276ad9a85b1a1e5bc28d13b661b895d86585caac3ee0b</guid>
-<pubDate>Sat, 05 Dec 2026 22:38:06 GMT</pubDate>
+<guid>91689b6b69ec57cf2cb7e2e18b05fddf8546563075a78257cecb3b279297fdfc</guid>
+<pubDate>Sun, 06 Dec 2026 03:37:00 GMT</pubDate>
 <description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, re</description>
-</item>
-<item>
-<title>【AI agent】 Filter By:</title>
-<link>https://www.nature.com/articles/s41598-026-80974-4</link>
-<guid>0af27e62cf4a37524872ec467477b1d672b0aa739b33c6922e770ccc37826994</guid>
-<pubDate>Sat, 05 Dec 2026 22:38:10 GMT</pubDate>
-<description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>05a3282ceba2fec61911d5406deba708ed42bba0466cd41e1dd9ad8130182cf8</guid>
-<pubDate>Sat, 05 Dec 2026 22:38:24 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
