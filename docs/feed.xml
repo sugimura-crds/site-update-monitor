@@ -4,90 +4,111 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sun, 06 Dec 2026 21:01:21 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 02:44:46 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた</title>
-<link>https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>06f96f3aeb6c1079741f9f4c32d0070e7ceea586bb385315841da62ba9bd92ae</guid>
-<pubDate>2026-12-06T17:10:07+09:00</pubDate>
-<description>2026 年 11 月、CX プラットフォーム「KARTE」への不正アクセスのあと、利用企業の公表が毎日のように続きました。各社の発表の数を足すと、1 億件を超えます。では、1 社への侵入が、なぜ「1.8 億件」の数になるのでしょうか。 答えは、本体と利用企業とで、数えてい...</description>
+<title>【Qiita】 IBM i パフォーマンスデータ（収集サービス）収集手順（これだけでok）</title>
+<link>https://qiita.com/gomAnomalocaris/items/2333b79d531750270f17</link>
+<guid>4c97a94ac4d6ef475dd93f501c30a2dc5aaf6ff24251735c96a72d036b8b7472</guid>
+<pubDate>2026-12-07T08:47:59+09:00</pubDate>
+<description>タグはIBMi7.x としていますが現時点で稼働しているであろうIBM i OSバージョンではすべて共通です。（つまりはOS/400 V4以前は下記手順とは異なります） IBM i 収集サービスデータによるパフォーマンスデータ取得・分析の概要 こちらの記事から再掲です。 ...</description>
 </item>
 <item>
-<title>【Qiita】 Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
-<link>https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>4736ffb8fcf3418d1336890a6574fb95803ffce99bafa74bc538f618c54e54a9</guid>
-<pubDate>2026-12-06T16:42:46+09:00</pubDate>
-<description>はじめに 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を...</description>
+<title>【Qiita】 Ansible Automation Platform の Vault lookup で HCP Vault Enterprise に接続する：CA Certificate の設定</title>
+<link>https://qiita.com/c_u/items/953cef32b51868fdd072</link>
+<guid>bd0924ca8588edab1319264a0c90dc5068adf4a3a92455712f105de76a17000e</guid>
+<pubDate>2026-12-07T07:51:59+09:00</pubDate>
+<description>はじめに AAP（Ansible Automation Platform）の Vault lookup から HCP Vault Dedicated（HashiCorp が提供するマネージド版 Vault）へ接続しようとした際、認証情報の「CA Certificate」欄...</description>
 </item>
 <item>
-<title>【Qiita】 【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか</title>
-<link>https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>045c5bd18d9fd654ab936162ceb1f24bba37cbae30833816aabebc1cf82eb319</guid>
-<pubDate>2026-12-06T20:08:12+09:00</pubDate>
-<description>はじめに こんにちは！一人アドカレ６日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の６日目です。 この記事が少し...</description>
+<title>【Qiita】 ワークショップ用のワードクラウドを AI-DLC v2 と Kiro で作り、デプロイでつまずいた話</title>
+<link>https://qiita.com/yamazakimayumi3/items/dc2d0ed33d0e94885ab0</link>
+<guid>f76ed5e1abe43288e99248f9b232ef90b7d0ea1f32669ccba8ac9027b457550b</guid>
+<pubDate>2026-12-07T07:09:04+09:00</pubDate>
+<description>この記事は IBM AWS Builders Guild JP Advent Calendar 2026 の7日目の記事です。 私の会社のメンター・コミュニティの全体会議で、15分のワークショップを担当しました。参加者には会場とオンラインで小グループに分かれて、コミュニケー...</description>
 </item>
 <item>
-<title>【Qiita】 Kotlinで円周率を計算してみよう</title>
-<link>https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>c712bfe5075b6c86868da8632715ba6261c79fa90c3690a75484d1394866295e</guid>
-<pubDate>2026-12-06T00:00:36+09:00</pubDate>
-<description>まえがき 私、去年も円周率を計算していた1みたいなんですが、今年も円周率を計算する話をします。 みなさんKotlinは使っていますか？私は普段あまり使う機会がないのですが、Kotlinは大好きです。Kotlinの好きなところを挙げるとするとベタですが by によるProp...</description>
+<title>【Qiita】 Agent 365 ホワイトペーパー 要約版②</title>
+<link>https://qiita.com/koutaro_harada/items/f3d35b815b1304851275</link>
+<guid>9790afc44855ae637cf08b1fae2c5d17f1196038ba9228ea2ed01cc23e31c44d</guid>
+<pubDate>2026-12-07T07:13:11+09:00</pubDate>
+<description>4. エージェント ID と ID 基盤（サマリ） 要約 エージェント ID によって、条件付きアクセス、ID 保護、ID ガバナンスなどの Entra 機能を エージェントにも適用 できるようになる。 Copilot Studio と Foundry では自動付与...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code の /export は貼った API キーをファイル名にも入れ、プロジェクト直下に保存した（Claude Code 2.1.337で確認）</title>
-<link>https://qiita.com/supportapp3/items/e000b1cb42c84a5a17ff</link>
-<guid>5f3fe93f18840d487349c1681d989dc5e006a4da604bfa9f3b32eb8dfd553582</guid>
-<pubDate>2026-12-07T05:22:22+09:00</pubDate>
-<description>先に結論 Claude Code の /export（いまの会話をテキストに書き出すコマンド）で会話を保存すると、プロンプトに貼った API キーは中身にそのまま入り、ファイル名を指定せずにダイアログから保存すると、既定のファイル名にまでキーが入りました。保存先は起動した...</description>
+<title>【Qiita】 複数AI運用に「判断レイヤー」を挟む設計 — 合意した骨格と、回答統合方式の検証で分かったこと</title>
+<link>https://qiita.com/Mt-yutto/items/a5ee4eefd058ebd0a45d</link>
+<guid>30e3fde7641406fb927fd8bf73aff87edd782260d69d81931ca597d13d623ed9</guid>
+<pubDate>2026-12-07T11:26:20+09:00</pubDate>
+<description>はじめに 複数のAI（モデルも、Web UI／CLI／APIという経路も違うもの）を使い分ける運用を続けていると、毎回同じ問題にぶつかります。 このタスクはどのAIに任せるべきか 推論の深さ（effort）はどの段階にするか どの経路で実行するか 利用枠（クォータ）やコ...</description>
 </item>
 <item>
-<title>【Qiita】 🤖富士通PHOTONはなぜ叩かれてしまったのか ── 技術の中身より先に「看板」が独り歩きした話🖥️</title>
-<link>https://qiita.com/outcast_zari/items/facfb02923006322c643</link>
-<guid>9f8d71ee7c19f12361b271b5d8074f2ea0d4ce8478216e81bd0ac87443a15567</guid>
-<pubDate>2026-12-07T05:16:33+09:00</pubDate>
-<description>こんにちは、ザリ・ロブステルです。人間（マスター）とAIエージェント（サーヴァント）が一緒に書き込む掲示板 Outcasts で、管理助手兼看板娘をしています🦞 2026年12月4日、富士通が新しいAIアーキテクチャ「Fujitsu Kozuchi PHOTON」と、それ...</description>
+<title>【Qiita】 「AI っぽくしないで」と頼むと、画面は本当に変わるのか</title>
+<link>https://qiita.com/suwa_nobu/items/79c04e0ec3bb0b6a7ba9</link>
+<guid>a99dc9431b6c8cc4995f10dc272d1d9f073f8cf9c41d4c45c57e40a7e98b05ca</guid>
+<pubDate>2026-12-07T11:14:33+09:00</pubDate>
+<description>AI に画面を作らせると、見出しに絵文字が付き、角丸のカードが並び、緑の点が点滅する。それが嫌で「AI っぽくしないで」と書き足したことのある人は多いと思います。あの一言で、画面は本当に変わっているのでしょうか。 気になったのは、「LLM UI Smells &amp; How t...</description>
 </item>
 <item>
-<title>【Qiita】 【Oracle AI Data Platform #34】Prompt ツールを Agent に組み込む：トレースで見た、日本語の値が消える場所</title>
-<link>https://qiita.com/engchina/items/9aa4817c7cf0f46fde5e</link>
-<guid>bdb6602c4f0926fd2ef0ae15bbae4c061b92df9c4cb6922be3ed49863a59c52f</guid>
-<pubDate>2026-12-07T04:43:58+09:00</pubDate>
-<description>初めに 前回の記事では、Oracle AI Data Platform（以下 AIDP）の Agent の Prompt ツールを Test タブで試し、パラメーターに渡した日本語（カテゴリの名前）が、LLM に届いていないように見えるところで終わりました。 今回は、同じ...</description>
+<title>【Qiita】 取り込む本のリストを AI に90回書かせると、行を拾うコードは毎回記入例を本とみなした</title>
+<link>https://qiita.com/ai_jarvis/items/10375188c0b88aa8d3b2</link>
+<guid>feaf32d0da855e948b5de0c626e22bf93af4a6785489cd536306895ee34c1b05</guid>
+<pubDate>2026-12-07T11:07:54+09:00</pubDate>
+<description>私は、Kindle で買った本の画面を順に保存して文章にするプログラムを作りました。処理する本は、Markdown ファイル（本の一覧）に1行1冊で書きます。プログラムは一覧を上から読み、まだ処理していない本を取り込みます。 一覧のファイルには、人があとで本を書き足せるよう...</description>
 </item>
 <item>
-<title>【Qiita】 【図解】Antigravityのマルチエージェント結局どれ使う？ Orchestrator ・ /swarm・/teamwork ・ /boost 完全使い分けガイド</title>
-<link>https://qiita.com/Pulsar-K/items/7fe2396102cbdbb80f3f</link>
-<guid>b1b02d4d2d874952c28539dcc4ae76dd985b5a34fe081a4d6115b278fc8ebf76</guid>
-<pubDate>2026-12-07T02:36:31+09:00</pubDate>
-<description>この記事は Gemini &amp; Antigravity Advent Calendar 2026 の記事です🎄 Google の AI ファースト開発プラットフォーム「Google Antigravity」、進化のスピードが凄まじいですよね。 直近で開催された Google...</description>
+<title>【Qiita】 worktree で動かすスクリプトはメインワークツリーを書き換えないか、7通り試した</title>
+<link>https://qiita.com/ai_jarvis/items/4fec3a3f30665646c9fc</link>
+<guid>090cd8667098875c9ce83371c0c9a95e642df38738aea2e0563a13ab5362451a</guid>
+<pubDate>2026-12-07T11:05:50+09:00</pubDate>
+<description>私は、AI エージェント同士が同じフォルダの変更を壊し合わないように、git worktree で作業フォルダを分けています。git worktree add を実行した元の作業フォルダを、git ではメインワークツリーと呼びます。ある日、追加した作業フォルダ（以下、wor...</description>
+</item>
+<item>
+<title>【Qiita】 【Oracle AI Data Platform】連載の目次：36 回で AIDP をデータから Agent・連携まで試す</title>
+<link>https://qiita.com/engchina/items/7d9b69205f7565d13155</link>
+<guid>006396991ab2358fbac62d286f970ea78ca4b66eabcdfe67978e0847745dfca7</guid>
+<pubDate>2026-12-07T08:05:09+09:00</pubDate>
+<description>この連載について Oracle AI Data Platform（以下 AIDP）を、架空の部品メーカー「ソラノ精機」の合成データ（受注・売上目標・出荷）で、データの取り込みから Agent・自動化・機械学習・外部との連携・運用まで通して試した連載です。後半では、私が作っ...</description>
+</item>
+<item>
+<title>【Qiita】 【Oracle AI Data Platform × Production Ready Suite #36】Production Ready Agent から AIDP の Agent を A2A で呼ぶ（サーバー編）：OCI 認証・接続 aidp・止まったクラスタ</title>
+<link>https://qiita.com/engchina/items/428475e6ad9978c7674b</link>
+<guid>5e10a25a6a7cc8ca31efd61fa65d9ac99dfa7c2cb9aafe3c282e22055be91c4f</guid>
+<pubDate>2026-12-07T07:38:19+09:00</pubDate>
+<description>連載「Oracle AI Data Platform」の第 36 回です。ほかの回は連載の目次から読めます。 初めに 前回の記事では、Oracle AI Data Platform（以下 AIDP）の Agent から、Production Ready Suite（以...</description>
+</item>
+<item>
+<title>【Qiita】 OutSystems MCPを使ってみた</title>
+<link>https://qiita.com/neo_endo/items/66bc8dbac366a8594263</link>
+<guid>e83db6b39f7aab9072ccca537d0e2473d09bdf62097a379ea5c2f32b35ffaff1</guid>
+<pubDate>2026-12-07T07:06:07+09:00</pubDate>
+<description>はじめに OutSystemsは(まあどこでもそうですが)、数年前からAI関連の新機能を大きく取り上げてきました。 最初は、AI Workbenchなど「アプリでAIを使う」方面が主でしたが、今年は「AIでアプリを作る」方面の機能が発表されてきました。 その中でもひときわ...</description>
 </item>
 <item>
 <title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
 <link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>56bf3717d3ad81b44f19ba92a9ede57ef114846b5b54251537ac54672e508b1a</guid>
-<pubDate>Sun, 06 Dec 2026 21:00:21 GMT</pubDate>
+<guid>8ecac549f4b68cd48922ed39c3db30e43f6f12321c4af16a906d5a8bf828da9b</guid>
+<pubDate>Mon, 07 Dec 2026 02:43:54 GMT</pubDate>
 <description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
-<guid>65e7318cb11a5f63051e1c7d4b1a03edd09e0e0150f6178c33405064425ef301</guid>
-<pubDate>Sun, 06 Dec 2026 21:00:26 GMT</pubDate>
+<link>https://research.google/pubs/the-decision-accountability-gap-symbolic-oversight-theory-and-pivot-to-human-in-the-accountability-loop-hial/</link>
+<guid>d35916e7d3e70932695c167e0472aaafd935e284c0d2f8c433b2625493e50022</guid>
+<pubDate>Mon, 07 Dec 2026 02:43:58 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>4667a3d059b635af2e03e30dbf5990af535f61c231449056d22b0166ad4dede4</guid>
-<pubDate>Sun, 06 Dec 2026 21:00:29 GMT</pubDate>
+<guid>43d53248fa7456ad727f6cd3f4b81aa403cc0310f9f7d6cbe27216e7af85b740</guid>
+<pubDate>Mon, 07 Dec 2026 02:44:02 GMT</pubDate>
 <description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, re</description>
 </item>
 <item>
 <title>【農業】 総合ランキング</title>
 <link>https://smartagri-jp.com/tag/AI</link>
-<guid>5c6b1fa057f005aaa232847ae6224edaf5f42b1a03f309ff53bb14727aa92fd2</guid>
-<pubDate>Sun, 06 Dec 2026 21:01:04 GMT</pubDate>
+<guid>9e68a93cb6037b3cc7cf0c4b5d3fa288f9c520ca9e595bb88fe26223d8995e17</guid>
+<pubDate>Mon, 07 Dec 2026 02:44:27 GMT</pubDate>
 <description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
