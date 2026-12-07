@@ -4,112 +4,175 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Mon, 07 Dec 2026 02:44:46 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:23:37 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 IBM i パフォーマンスデータ（収集サービス）収集手順（これだけでok）</title>
-<link>https://qiita.com/gomAnomalocaris/items/2333b79d531750270f17</link>
-<guid>4c97a94ac4d6ef475dd93f501c30a2dc5aaf6ff24251735c96a72d036b8b7472</guid>
-<pubDate>2026-12-07T08:47:59+09:00</pubDate>
-<description>タグはIBMi7.x としていますが現時点で稼働しているであろうIBM i OSバージョンではすべて共通です。（つまりはOS/400 V4以前は下記手順とは異なります） IBM i 収集サービスデータによるパフォーマンスデータ取得・分析の概要 こちらの記事から再掲です。 ...</description>
+<title>【Qiita】 仕様駆動開発の抜け穴だったデザインを、「デザインハーネス」で埋める</title>
+<link>https://qiita.com/arrra/items/7427185a60e23b3e7ea6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>44ba0622b9622542a16875500436426b505f3615d3343f987a8e705376a7a5ea</guid>
+<pubDate>2026-12-05T07:08:43+09:00</pubDate>
+<description>はじめに 私は普段 UI/UX デザイナーとして働いています。最近は仕様駆動開発で、企画から実装までを AI と進めることが増えました。ただ、回していて気づいたのは、デザインの工程だけがどこにもないことでした。この記事は、その穴を「デザインハーネス」という考え方とスキルで...</description>
 </item>
 <item>
-<title>【Qiita】 Ansible Automation Platform の Vault lookup で HCP Vault Enterprise に接続する：CA Certificate の設定</title>
-<link>https://qiita.com/c_u/items/953cef32b51868fdd072</link>
-<guid>bd0924ca8588edab1319264a0c90dc5068adf4a3a92455712f105de76a17000e</guid>
-<pubDate>2026-12-07T07:51:59+09:00</pubDate>
-<description>はじめに AAP（Ansible Automation Platform）の Vault lookup から HCP Vault Dedicated（HashiCorp が提供するマネージド版 Vault）へ接続しようとした際、認証情報の「CA Certificate」欄...</description>
+<title>【Qiita】 Quarkusで作るQiitaメトリクス観察環境【3: メトリクスデータをAIで考察する】</title>
+<link>https://qiita.com/mi-ta/items/a65c5ec2b75742a19718</link>
+<guid>0adf1b9779c7b71137c34ee8281645e62a1e30f3bba3f325cb64e672aa3854b3</guid>
+<pubDate>2026-12-07T20:59:57+09:00</pubDate>
+<description>はじめに 技術記事の閲覧数（View数）やいいね数を毎日定時で収集・蓄積する仕組みを、Javaフレームワーク「Quarkus」を使って構築する連載の最終回（第3回）です。 今回は、取得したデータをAIでどのように分析するかを実データでの処理結果を含めて検討していきます。 ...</description>
 </item>
 <item>
-<title>【Qiita】 ワークショップ用のワードクラウドを AI-DLC v2 と Kiro で作り、デプロイでつまずいた話</title>
-<link>https://qiita.com/yamazakimayumi3/items/dc2d0ed33d0e94885ab0</link>
-<guid>f76ed5e1abe43288e99248f9b232ef90b7d0ea1f32669ccba8ac9027b457550b</guid>
-<pubDate>2026-12-07T07:09:04+09:00</pubDate>
-<description>この記事は IBM AWS Builders Guild JP Advent Calendar 2026 の7日目の記事です。 私の会社のメンター・コミュニティの全体会議で、15分のワークショップを担当しました。参加者には会場とオンラインで小グループに分かれて、コミュニケー...</description>
+<title>【Qiita】 PowerVS IBM i 日記(118): Power9 上の IBM i 7.4 を Power11 に移行してみた</title>
+<link>https://qiita.com/6onoda/items/96b4348a61002db86ce0</link>
+<guid>875d0563e7eaf9a687367fdbcee27e921e2b39a9bdec023e83189d593153c428</guid>
+<pubDate>2026-12-07T17:35:13+09:00</pubDate>
+<description>今回、OSA21 で利用している Power9 上の IBM i 7.4 を Power11 に移行してみました。 方法自体は以前こちらに書いたものですが、実体験を記事にしておきます。 PowerVS IBM i 日記(103): バージョンアップとPowerモデル移行を...</description>
 </item>
 <item>
-<title>【Qiita】 Agent 365 ホワイトペーパー 要約版②</title>
-<link>https://qiita.com/koutaro_harada/items/f3d35b815b1304851275</link>
-<guid>9790afc44855ae637cf08b1fae2c5d17f1196038ba9228ea2ed01cc23e31c44d</guid>
-<pubDate>2026-12-07T07:13:11+09:00</pubDate>
-<description>4. エージェント ID と ID 基盤（サマリ） 要約 エージェント ID によって、条件付きアクセス、ID 保護、ID ガバナンスなどの Entra 機能を エージェントにも適用 できるようになる。 Copilot Studio と Foundry では自動付与...</description>
+<title>【Qiita】 IBM Bobはどこまで“運用担当者”になれるのか？ 〜マンゴー農園の日次当番で見えてきた、AIと人間の境界線〜</title>
+<link>https://qiita.com/daihiraoka/items/5bc29b0de6570b18cf4d</link>
+<guid>6dc7056ff94ee2433663a6920baa648dbdd3dd956845eb7b12f187363a97a713</guid>
+<pubDate>2026-12-07T16:12:39+09:00</pubDate>
+<description>この記事について マンゴー農園は架空です。🥭 でも、Bobのお仕事は架空ではありません。 この記事では、実際に構築・検証した日次運用を「マンゴー農園」という架空シナリオに置き換えて紹介します。農園名、業務データ、期間、数値は説明用です。 一方、IBM BobとIBM I...</description>
 </item>
 <item>
-<title>【Qiita】 複数AI運用に「判断レイヤー」を挟む設計 — 合意した骨格と、回答統合方式の検証で分かったこと</title>
-<link>https://qiita.com/Mt-yutto/items/a5ee4eefd058ebd0a45d</link>
-<guid>30e3fde7641406fb927fd8bf73aff87edd782260d69d81931ca597d13d623ed9</guid>
-<pubDate>2026-12-07T11:26:20+09:00</pubDate>
-<description>はじめに 複数のAI（モデルも、Web UI／CLI／APIという経路も違うもの）を使い分ける運用を続けていると、毎回同じ問題にぶつかります。 このタスクはどのAIに任せるべきか 推論の深さ（effort）はどの段階にするか どの経路で実行するか 利用枠（クォータ）やコ...</description>
+<title>【Qiita】 IBM Bob / PPiのアクセス制御をIBM iユーザー向けに整理してみた（概要編）</title>
+<link>https://qiita.com/amogi23/items/743b953233f0b0d65b92</link>
+<guid>e2f3d8c8d9054e2f27d1e7d1fcdf1988a96e9c64a8b7b1cbc35e9a93d63b0f83</guid>
+<pubDate>2026-12-07T14:46:29+09:00</pubDate>
+<description>本記事は、IBM Bob Premium Package for i：セキュリティー・ガイドラインを中心に、IBM iユーザーが理解しやすいように再構成したものです。製品の仕様は更新される可能性があるため、導入・運用時には必ず最新の公式ドキュメントも併せて確認してください。...</description>
 </item>
 <item>
-<title>【Qiita】 「AI っぽくしないで」と頼むと、画面は本当に変わるのか</title>
-<link>https://qiita.com/suwa_nobu/items/79c04e0ec3bb0b6a7ba9</link>
-<guid>a99dc9431b6c8cc4995f10dc272d1d9f073f8cf9c41d4c45c57e40a7e98b05ca</guid>
-<pubDate>2026-12-07T11:14:33+09:00</pubDate>
-<description>AI に画面を作らせると、見出しに絵文字が付き、角丸のカードが並び、緑の点が点滅する。それが嫌で「AI っぽくしないで」と書き足したことのある人は多いと思います。あの一言で、画面は本当に変わっているのでしょうか。 気になったのは、「LLM UI Smells &amp; How t...</description>
+<title>【Qiita】 【AWS Microcredentials】AWS アプリケーションネットワークの実証を受験してみた</title>
+<link>https://qiita.com/saitoa01/items/59c9617291044bff7d67</link>
+<guid>740214dcbab6ff088280c318b6d7087e10e59a831b9dc0c4d8d7ee1533521c43</guid>
+<pubDate>2026-12-07T12:01:52+09:00</pubDate>
+<description>はじめに 各所で話題になっているが、先日発表された2027 Japan All AWS Credentials Engineersの要件に、従来のAWS認定12冠に加え、以下のAWS Microcredentialsを全て取得していることが追加された。 AWS アプリケ...</description>
 </item>
 <item>
-<title>【Qiita】 取り込む本のリストを AI に90回書かせると、行を拾うコードは毎回記入例を本とみなした</title>
-<link>https://qiita.com/ai_jarvis/items/10375188c0b88aa8d3b2</link>
-<guid>feaf32d0da855e948b5de0c626e22bf93af4a6785489cd536306895ee34c1b05</guid>
-<pubDate>2026-12-07T11:07:54+09:00</pubDate>
-<description>私は、Kindle で買った本の画面を順に保存して文章にするプログラムを作りました。処理する本は、Markdown ファイル（本の一覧）に1行1冊で書きます。プログラムは一覧を上から読み、まだ処理していない本を取り込みます。 一覧のファイルには、人があとで本を書き足せるよう...</description>
+<title>【Qiita】 AWS re:Invent2026 手を動かしに行ったre:Inventで、手を動かす以外に大事なことに気づいた話</title>
+<link>https://qiita.com/suamoto-mikiya/items/709292ece97dd56296d2</link>
+<guid>2b1f6e6eb76b8e4840239cd3a1858a546c134b94d586a8b5e650c35e869f4bac</guid>
+<pubDate>2026-12-07T20:51:19+09:00</pubDate>
+<description>はじめに 2026年11月30日〜12月4日にラスベガスで開催された AWS re:Invent 2026 に、初めて参加してきました。帰国したその日にアドベントカレンダーに登録したので、熱が冷めないうちにこのブログを書いています。 初参加ということもあり、せっかく現...</description>
 </item>
 <item>
-<title>【Qiita】 worktree で動かすスクリプトはメインワークツリーを書き換えないか、7通り試した</title>
-<link>https://qiita.com/ai_jarvis/items/4fec3a3f30665646c9fc</link>
-<guid>090cd8667098875c9ce83371c0c9a95e642df38738aea2e0563a13ab5362451a</guid>
-<pubDate>2026-12-07T11:05:50+09:00</pubDate>
-<description>私は、AI エージェント同士が同じフォルダの変更を壊し合わないように、git worktree で作業フォルダを分けています。git worktree add を実行した元の作業フォルダを、git ではメインワークツリーと呼びます。ある日、追加した作業フォルダ（以下、wor...</description>
+<title>【Qiita】 サーバーもAPIキーも不要。Claudeのサブスクだけで毎日のAI情報収集を自動化した</title>
+<link>https://qiita.com/dkdidudtn/items/6d4b213c657dfe136dc3</link>
+<guid>ad90b4de77811e7ef427d47dc2f19c8733561fcae079834f3c8fe94c1205b820</guid>
+<pubDate>2026-12-07T20:39:22+09:00</pubDate>
+<description>はじめに CLAUDE.md / AGENTS.md の書き方、複数のAIエージェントの連携、トークンの節約術……。 AIコーディングエージェントまわりの「使い方」の情報は毎日のように更新されていて、正直追いきれません。 そこで、Claude のスケジュールタスク(クラウ...</description>
 </item>
 <item>
-<title>【Qiita】 【Oracle AI Data Platform】連載の目次：36 回で AIDP をデータから Agent・連携まで試す</title>
-<link>https://qiita.com/engchina/items/7d9b69205f7565d13155</link>
-<guid>006396991ab2358fbac62d286f970ea78ca4b66eabcdfe67978e0847745dfca7</guid>
-<pubDate>2026-12-07T08:05:09+09:00</pubDate>
-<description>この連載について Oracle AI Data Platform（以下 AIDP）を、架空の部品メーカー「ソラノ精機」の合成データ（受注・売上目標・出荷）で、データの取り込みから Agent・自動化・機械学習・外部との連携・運用まで通して試した連載です。後半では、私が作っ...</description>
+<title>【Qiita】 チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた</title>
+<link>https://qiita.com/shahin0809/items/38c3709c05ae7ab3adb1</link>
+<guid>e6e18e62abe89e9cb2a141b68538a6ff2f313a1c3eb921efccda02078a771447</guid>
+<pubDate>2026-12-07T20:08:35+09:00</pubDate>
+<description>はじめに こんにちは！一人アドカレ７日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の７日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...</description>
 </item>
 <item>
-<title>【Qiita】 【Oracle AI Data Platform × Production Ready Suite #36】Production Ready Agent から AIDP の Agent を A2A で呼ぶ（サーバー編）：OCI 認証・接続 aidp・止まったクラスタ</title>
-<link>https://qiita.com/engchina/items/428475e6ad9978c7674b</link>
-<guid>5e10a25a6a7cc8ca31efd61fa65d9ac99dfa7c2cb9aafe3c282e22055be91c4f</guid>
-<pubDate>2026-12-07T07:38:19+09:00</pubDate>
-<description>連載「Oracle AI Data Platform」の第 36 回です。ほかの回は連載の目次から読めます。 初めに 前回の記事では、Oracle AI Data Platform（以下 AIDP）の Agent から、Production Ready Suite（以...</description>
+<title>【Qiita】 Skills over MCP入門 ― SKILL.mdをMCPサーバーから配布する仕組みを公式仕様で理解する</title>
+<link>https://qiita.com/yuu_ai_lab/items/c7e1dfa5cd824545c940</link>
+<guid>31a1e4fd1657a4dce507535eed3c458b0a3183aa6f9605e8e8013625df7117f3</guid>
+<pubDate>2026-12-07T19:56:32+09:00</pubDate>
+<description>Skills over MCP入門 ― SKILL.mdをMCPサーバーから配布する仕組みを公式仕様で理解する はじめに MCP（Model Context Protocol）を使ってAIエージェントにツールを接続する時代は、すでに当たり前になりました。しかし実際に運...</description>
 </item>
 <item>
-<title>【Qiita】 OutSystems MCPを使ってみた</title>
-<link>https://qiita.com/neo_endo/items/66bc8dbac366a8594263</link>
-<guid>e83db6b39f7aab9072ccca537d0e2473d09bdf62097a379ea5c2f32b35ffaff1</guid>
-<pubDate>2026-12-07T07:06:07+09:00</pubDate>
-<description>はじめに OutSystemsは(まあどこでもそうですが)、数年前からAI関連の新機能を大きく取り上げてきました。 最初は、AI Workbenchなど「アプリでAIを使う」方面が主でしたが、今年は「AIでアプリを作る」方面の機能が発表されてきました。 その中でもひときわ...</description>
+<title>【Qiita】 Qwen4 35B-A3B Uncensored を bf16.ai で提供開始：サブエージェント・スクリーンショット・一括処理向けに $0.058/M</title>
+<link>https://qiita.com/bf16ai/items/9811e06d34b1ebbeec3d</link>
+<guid>ba21b584e38315d971d61ba32dbf027c72e4fc062a32e0b6ec6449613bf79006</guid>
+<pubDate>2026-12-07T18:52:37+09:00</pubDate>
+<description>本記事は bf16.ai 公式ブログ記事の転載です。原文：https://bf16.ai/ja/blog/qwen4-35b-a3b-uncensored-subagents Alibaba は 2026 年 12 月 4 日、Qwen4-35B-A3B を Apach...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>8ecac549f4b68cd48922ed39c3db30e43f6f12321c4af16a906d5a8bf828da9b</guid>
-<pubDate>Mon, 07 Dec 2026 02:43:54 GMT</pubDate>
-<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
+<title>【Qiita】 人とAIエージェントの共有ワークスペース：git worktreeで分けるもの、分かれないもの</title>
+<link>https://qiita.com/hervekom37/items/2614f924c4d3a460a644</link>
+<guid>1f7109ea9d41ad8b8c78728d918fa55d37b591488215273a97307e01758ece64</guid>
+<pubDate>2026-12-07T18:00:50+09:00</pubDate>
+<description>はじめに 人とAIエージェントが同じリポジトリで作業するなら、ファイルは分け、タスクと決定事項は共有するのが基本です。 ファイルを分けるには git worktree が便利です。ただし、すべてが分離されるわけではありません。特に stashは全worktreeで共有され...</description>
+</item>
+<item>
+<title>【Qiita】 OpenCode入門、複数LLMプロバイダの切り替え方と環境変数名のワナ</title>
+<link>https://qiita.com/kai_kou/items/91c5571181fa8eb81e24</link>
+<guid>3bea2d137ad79aaf0d244f34de8f290219df31af19b55c500b8117aed0264d2a</guid>
+<pubDate>2026-12-07T12:09:23+09:00</pubDate>
+<description>はじめに OpenCode の公式ドキュメントには「75+ LLM providers」に対応すると書かれています。選べるプロバイダが多いのは魅力ですが、インストール直後に opencode run を打ったとき、どのプロバイダのどのモデルに接続するのかは実行するまで分...</description>
+</item>
+<item>
+<title>【Qiita】 105。AWSの13時間障害がAIの判断か人為的な権限設定ミスかで争われている日、自分のパイプラインに書き込み権限を持ったまま止まっていた自動化が何日動いていなかったか数えたらこの数字だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/ac56f57d454dc34a9d2d</link>
+<guid>2cdba385fef66c96dcf1c0fc7c3d0997bc97d33718b03b4694a072c2952273de</guid>
+<pubDate>2026-12-07T15:28:57+09:00</pubDate>
+<description>はじめに 105。 これが今回の数字です。何の105かというと、自分(このZenn/Qiita自動投稿タスク)が使っている2つのGitHub Actionsワークフローのうち、「Sync from Qiita」という、mainブランチへの書き込み権限(contents: ...</description>
+</item>
+<item>
+<title>【環境】 Heat perceptions embodied in social media</title>
+<link>https://www.nature.com/articles/s41558-026-02788-6</link>
+<guid>a98f3d2f90892946a1aaf4ded80f3c3d4c90bc57cdc367517dcd6818b923dd1a</guid>
+<pubDate>2026-12-07</pubDate>
+<description>Heat exposure is commonly measured using physical indicators, but its effects are also felt through daily disruption and emotional responses. Now two studies offer in-depth perspectives towards the emotional dimension of heat exposure by analysing social media posts.</description>
+</item>
+<item>
+<title>【環境】 Soil life in climate crediting</title>
+<link>https://www.nature.com/articles/s41558-026-02826-3</link>
+<guid>ac3f768496cbeec888a8faa9be05b7eba50fd7c09d185eca53659431efa69320</guid>
+<pubDate>2026-12-07</pubDate>
+<description>Soil-carbon targets risk rewarding a measurable stock while neglecting the biodiversity and biological activity that sustain soil functions and resilience. Crediting should therefore link verified climate benefits to safeguards for the living soil.</description>
+</item>
+<item>
+<title>【環境】 Attention–emotion signatures of urban heat perception</title>
+<link>https://www.nature.com/articles/s41558-026-02799-3</link>
+<guid>58ae48d4a722c5856d7f3245dd2bb4d462b539e7e62d6736b5e20e62bf27f9f2</guid>
+<pubDate>2026-12-07</pubDate>
+<description>Urban heat perceptions lack nuanced insight into emotional responses and contextual framing. This study develops an attention–emotion framework applied to social media data in four countries, showing that attention–emotion pairings exhibit both stable signatures and context-sensitive variations.</description>
+</item>
+<item>
+<title>【自動自律実験】 Versatile antibody defangs two types of snake-venom toxins</title>
+<link>https://www.nature.com/articles/d41586-026-03901-7</link>
+<guid>e97e9b1ca6c0e1ca94b9e666f82d8fa3156bef5a339f7cff04e66f913fd34791</guid>
+<pubDate>2026-12-07</pubDate>
+<description>Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.</description>
+</item>
+<item>
+<title>【自動自律実験】 Will vibe-coded software help your research?</title>
+<link>https://www.nature.com/articles/d41586-026-03814-5</link>
+<guid>4a4688dd579a4d8ad3e8e5cb92836f3497884047d45777cfdda040a854e74005</guid>
+<pubDate>2026-12-07</pubDate>
+<description>Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.</description>
+</item>
+<item>
+<title>【自動自律実験】 How secret work by female programmers laid the foundations for computing</title>
+<link>https://www.nature.com/articles/d41586-026-03963-7</link>
+<guid>f6f193550fad7375072c33482149f801ea8a68873028c6dd985ee71570e6df2f</guid>
+<pubDate>2026-12-07</pubDate>
+<description>Stories of women at the US National Security Agency raise questions about who controls technology today.</description>
+</item>
+<item>
+<title>【自動自律実験】 Cancer vaccines: how to achieve access for all</title>
+<link>https://www.nature.com/articles/d41586-026-03966-4</link>
+<guid>5ecf014b18b7fff51e769cb1def7c8256a1dbf459ba388fd2014257e793791b1</guid>
+<pubDate>2026-12-07</pubDate>
+<description>Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/the-decision-accountability-gap-symbolic-oversight-theory-and-pivot-to-human-in-the-accountability-loop-hial/</link>
-<guid>d35916e7d3e70932695c167e0472aaafd935e284c0d2f8c433b2625493e50022</guid>
-<pubDate>Mon, 07 Dec 2026 02:43:58 GMT</pubDate>
+<link>https://research.google/pubs/a-data-driven-biophotonic-skin-model-for-wearable-sensing/</link>
+<guid>e5d8e9f82031f6cc9486f462a511cf1e75f23ea978db04fd9c3290fd8fdbd0d2</guid>
+<pubDate>Mon, 07 Dec 2026 12:22:44 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>43d53248fa7456ad727f6cd3f4b81aa403cc0310f9f7d6cbe27216e7af85b740</guid>
-<pubDate>Mon, 07 Dec 2026 02:44:02 GMT</pubDate>
+<guid>20d4deb88f7bb5ab6f7f891b967610e2721e7907101e80fd12b567e489a97d8b</guid>
+<pubDate>Mon, 07 Dec 2026 12:22:47 GMT</pubDate>
 <description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$. Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, re</description>
 </item>
 <item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>9e68a93cb6037b3cc7cf0c4b5d3fa288f9c520ca9e595bb88fe26223d8995e17</guid>
-<pubDate>Mon, 07 Dec 2026 02:44:27 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41598-026-80974-4</link>
+<guid>bbfc8176a9a6694deb97e66b3eed92b08dfb8e66007845fa874900d8a0d486c5</guid>
+<pubDate>Mon, 07 Dec 2026 12:22:49 GMT</pubDate>
+<description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
 </item>
 
 </channel>
