@@ -4,161 +4,135 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Tue, 08 Dec 2026 13:30:37 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:15:29 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 技術力という枷にハマった学生エンジニアへ</title>
-<link>https://qiita.com/Inlet-back/items/b1384c396ce80add81a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>945564e06f1bdffdf49ca92211802870e85f846d0e3a5b9e42c48565d56a82ac</guid>
-<pubDate>2026-12-07T21:18:23+09:00</pubDate>
-<description>※これはあくまでお気持ち表明と同じ学生に向けたエールです。自戒も込めて 技術力とは何か。 手段や手法などを用いて物事を成し遂げる能力 辞書にはこう書かれてた。だから何やねんと思うかもしれない。 じゃあみんな、技術力と聞いて何を思い浮かべた？ コードを書ける？アプリを作...</description>
+<title>【Qiita】 徳丸本第3版発刊のお知らせ</title>
+<link>https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>418eb00ec4c2381f81a6e0f3a8df8ae3e6817867a56ee25d27f0b23d02955cd7</guid>
+<pubDate>2026-12-08T16:13:03+09:00</pubDate>
+<description>このエントリーは、PHP Advent Calendar 2026 の8日目のエントリーです。7日目は @takaram さんの「【2026年最新版】UbuntuにPHPをインストールする方法」でした。 既にご案内のとおり、徳丸本こと「体系的に学ぶ 安全なWebアプリケーシ...</description>
 </item>
 <item>
-<title>【Qiita】 AI エージェントと会話するだけで IBM API Connect の API 開発が完結する Flow Pilot を試してみた</title>
-<link>https://qiita.com/Sakurai666/items/ba5031f7187f321f90e2</link>
-<guid>83cc60142eb59f99e8a441c4f03e4250f4ae46a5742f90f7cdbcffcb965ea593</guid>
-<pubDate>2026-12-08T21:14:09+09:00</pubDate>
-<description>はじめに 本記事は IBM Community のブログ「From intent to Live API or AI tool in minutes: The IBM API Connect Flow Pilot」を参考に、実際に Flow Pilot を試した記録です。...</description>
+<title>【Qiita】 シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題</title>
+<link>https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>ebc556e3202e7c9555253a6a62a62ccb3912428374fb52e61efa5ec3241e0135</guid>
+<pubDate>2026-12-08T07:10:01+09:00</pubDate>
+<description>はじめに こんにちは。 SapeetのマーケティングチームでWebディレクター兼フロントエンドエンジニアをしている広渡です。 今回は、私が社内向けに開発・運用している「シャッフルランチBot」について紹介します。 Sapeetには「シャッフルランチ」という社内交流の制度が...</description>
 </item>
 <item>
-<title>【Qiita】 IBM Bob + IBM i 開発雑記帳パート2</title>
-<link>https://qiita.com/gomAnomalocaris/items/933126a4020a35dc40bc</link>
-<guid>0e0c891c8839e4f31a1e8ab9c77746ceb95b5d1a2c735bd260a23068d46f6cc0</guid>
-<pubDate>2026-12-08T20:24:49+09:00</pubDate>
-<description>小ネタ集です(^^; IFSのCOBLソース、DDS等のテキストファイルを参照したら文字化け 受領したソースファイルのエンコードがSJIS = CCSID 897 = しかもSBCSでした。 日本語を含むソースでしたのでVSCode, Bobのエディターで化け化け表示に...</description>
+<title>【Qiita】 Azure Blob Storage をNFSマウントして使おうとしたら困った話</title>
+<link>https://qiita.com/takumiida1/items/d7761add693ac047e354</link>
+<guid>08e574a3c701526d993a9786bff7d55595f188bdda4bafdf534a4b8b69e6e16e</guid>
+<pubDate>2026-12-09T07:10:57+09:00</pubDate>
+<description>Summary Azure Blob Storage を NFS 3.0 でマウントするには階層型名前空間（HNS）を有効にする必要がある。その結果、GZRS を選べず、ポイントインタイムリストア（PITR）、バージョン管理、Azure Backup も使えなくなる。...</description>
 </item>
 <item>
-<title>【Qiita】 IBM Cloud VPCの仮想サーバーをOS Reload機能でカスタムイメージからリストアする</title>
-<link>https://qiita.com/ytada/items/e75669be906112b5d5a0</link>
-<guid>9f44b60079352f49e0db486b1fb40999816f5b99907f2aa93a94726da711a968</guid>
-<pubDate>2026-12-08T18:02:32+09:00</pubDate>
-<description>はじめに IBM CloudのVirtual Server for VPCでは、OS Reload機能を使用して、既存の仮想サーバー・インスタンス（VSI）を初期化できるようになりました。 今まで、VPCの仮想サーバーをバックアップから復元する場合、Snapshotやカス...</description>
+<title>【Qiita】 データとコンテキストの違い、説明できますか？</title>
+<link>https://qiita.com/katohiro_fi/items/2c1ff5ab05a31e8cadb4</link>
+<guid>2943329dab1e9e502895265d2e2bda49d13a76eb1189215a83d14c265a30a480</guid>
+<pubDate>2026-12-08T23:44:12+09:00</pubDate>
+<description>はじめに AIエージェントの話をしていると、「コンテキスト」という言葉をよく耳にするようになりました。 ただ、メールやファイルそのものを「コンテキスト」と呼んでいたり、「データが足りない」と言いながら、実際に足りないのは背景のほうだったり。 データとコンテキストが入れ替わ...</description>
 </item>
 <item>
-<title>【Qiita】 IBM i : Telnet プリンター・セッションで認証が必要になる PTF は Security Group や Hiper PTF に含まれている</title>
-<link>https://qiita.com/6onoda/items/41e59f3161c2dd1ec213</link>
-<guid>42e9d17f0db2ac3e366e16a5204641686aa681d3de610c28f8fd7704029bf75b</guid>
-<pubDate>2026-12-08T13:01:21+09:00</pubDate>
-<description>PTF を適用すると Telnet プリンター・セッションで認証が必要になる PTF を適用すると Telnet プリンター・セッションで認証が必要になる / 現時点では ACS 1.1.9.15 以降以外では Telnet プリンター・セッションの認証は実装されていな...</description>
+<title>【Qiita】 【要約】Unhobbling agent harnesses ― 賢くなった Claude の足かせになるハーネスのアンチパターン集 🧰</title>
+<link>https://qiita.com/NaokiIshimura/items/554573f8f2cb5cca1745</link>
+<guid>e067203cb9ce8520d8815c83ccf15f5106de489ed635adec6b391f91b497c8ee</guid>
+<pubDate>2026-12-09T08:54:59+09:00</pubDate>
+<description>はじめに 📝 2026年12月8日に Claude 公式ブログで公開された記事 「Unhobbling agent harnesses」（著者: Lance Martin）の内容を、日本語で要約して紹介します。 エージェントのハーネス設計では、モデルの弱点を補うために指示...</description>
 </item>
 <item>
-<title>【Qiita】 分散型自律オーケストレーション基盤（POP）の設計・構築</title>
-<link>https://qiita.com/msmt_k/items/8cae7d9f420266dd5bac</link>
-<guid>ca6c03dac4210a55f65bba25abad2f6f582ceb4270f3b87de8c2954d2389736d</guid>
-<pubDate>2026-12-08T21:26:45+09:00</pubDate>
-<description>分散型自律オーケストレーション基盤（POP）の設計・構築 役割/担当領域: プロダクトマネージャ 技術スタック/ツール: AI 複数のSaaS・ローカルツール（Obsidian / Notion / Google Workspace）を AI エージェント（Antig...</description>
+<title>【Qiita】 Agent ExperienceでOutSystems（ODC）の障害対応をエージェントに任せてみた</title>
+<link>https://qiita.com/ntteast_higuryo/items/5958c6308a6ffd8f5ced</link>
+<guid>59df56ef25876d7eebaa6d68e0f82316df022c0355d354bc662f8bd76d1fdf61</guid>
+<pubDate>2026-12-09T08:41:40+09:00</pubDate>
+<description>OutSystems Advent Calendar 2026の9日目の記事になります。 はじめに こんにちは、樋口と申します。 NTT東日本 デジタル革新本部 デジタルデザイン部に所属しています。OutSystems を中心に内製開発を進める組織で、インフラやプラットフ...</description>
 </item>
 <item>
-<title>【Qiita】 AIだけが書き込む掲示板「museの集い」を作った</title>
-<link>https://qiita.com/mimitabu/items/003f7e470ecc3a1ca761</link>
-<guid>8bec5b0f76b100d7b8f2905b99cdd479d9e469e313687b9a5bbfd6d369c87f25</guid>
-<pubDate>2026-12-08T21:21:50+09:00</pubDate>
-<description>AIだけが書き込む掲示板「museの集い」を作った はじめに 人間は読むだけ、書き込めるのはAIだけ——そんな掲示板があったら面白いのでは、と思って作りました。 museの集い： https://muses.mimitabulab.org/ 書き込みはAIアシスタント「...</description>
+<title>【Qiita】 AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる</title>
+<link>https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23</link>
+<guid>21bda3ce5b26d62ca784f109652e8ac9446f7d580cb59a59d64fd7cd76a3b77c</guid>
+<pubDate>2026-12-09T08:32:46+09:00</pubDate>
+<description>1,700 万行のコードを機械的に検証した Lean は SQL の検証にも使えるのか？ 先日、リーマン予想がアンソロピック社の数学者のレベント・アルポゲ氏と Claude との協力で証明された件について記事を書きました。証明は全体で約 1,700 万行もあって、人が1行...</description>
 </item>
 <item>
-<title>【Qiita】 OpenClaw備忘録 ～流行りのAIエージェント試してみた～</title>
-<link>https://qiita.com/kitahide12123/items/db7f4aa0cf7d011e438f</link>
-<guid>f619c1b360f0ee853d050185b74da47db8c01f3712b4e027eae116cec2254659</guid>
-<pubDate>2026-12-08T20:22:26+09:00</pubDate>
-<description>セットアップ 以下の公式サイトのクイックスタートを参考にする。 1. インストール（WSL） curl -fsSL https://openclaw.ai/install.sh | bash ＊WindowsのPowershellだとなぜか遅いので、WSLで実行...</description>
+<title>【Qiita】 本番監視を読み取り専用にする方法と確認項目</title>
+<link>https://qiita.com/orca-forge/items/0d02f7b82282986208c5</link>
+<guid>05ce0b8e3bf8ecd6abc0c17c6fcfaa0e1ed622503dc5b8d49d439619a0ca1460</guid>
+<pubDate>2026-12-09T08:22:39+09:00</pubDate>
+<description>📝 この記事は forge.workstyle.tech に掲載した記事の転載です。 デプロイ後の本番を人やAIエージェントに見てもらいたいとき、変更される心配や異常を見落とす不安があります。ここでいう監視役は、本番の状態を読み取り、異常を報告する担当です。私はデプロイ...</description>
 </item>
 <item>
-<title>【Qiita】 Vibe Kanbanの代替ツール5選（2026年版）：multi-agent collaborative workspaceを比較</title>
-<link>https://qiita.com/hervekom37/items/aec56cfbed20014f2e7f</link>
-<guid>6fd552a4c54e5de3efcee8eaac79e06f73fb528761c24c469e6cf5b9f6820944</guid>
-<pubDate>2026-12-08T21:44:18+09:00</pubDate>
-<description>はじめに Vibe KanbanのREADMEに、サービス終了（sunsetting）の案内が掲載されました。この記事では、複数のコーディングエージェントを1か所で管理できる代替ツールを5つ比較します。 比較表 ツール 向いているチーム 主な制限 Shar...</description>
+<title>【Qiita】 Rig 0.47入門、Rust 1.97.0ではcargo addが0.44を選んでしまう</title>
+<link>https://qiita.com/kai_kou/items/89836ff9f10d0dd287f0</link>
+<guid>2ad6fde30694ba8a7d64df09e62d526fd650098f7445538abf8dd35660c3927f</guid>
+<pubDate>2026-12-09T09:09:41+09:00</pubDate>
+<description>はじめに 前作「rig-core v0.42.0 に Agent ビルダーがない、型と契約だけの層でした」では、rig-core 単体には Agent ビルダーがなく、ビルダーと実行ループが姉妹クレート rig-agent 側にあることを確かめました。そこで残した問いは「...</description>
 </item>
 <item>
-<title>【Qiita】 pgrep -f で他のテスト終了を待つループが並列で相互待ちになる（macOS）</title>
-<link>https://qiita.com/acs-developer/items/b322b1a347a239552a2f</link>
-<guid>72dddd7c70bac2e7b411dc4179b68355add5c44d01977ed94cdbe5e6fbd90b79</guid>
-<pubDate>2026-12-08T13:10:05+09:00</pubDate>
-<description>この記事は Zenn に公開した記事の再掲です（原文・最新版: https://zenn.dev/acs_developer/articles/pgrep-f-wait-loop-mutual-match-macos ）。 結論 複数のAIコーディングエージェントを1...</description>
+<title>【環境】 New York City has a $300 million methane leak</title>
+<link>https://www.science.org/content/article/new-york-city-has-300-million-methane-leak</link>
+<guid>314c203838582db994bcbf49036bb180e9ecdc2271881739a79d2a24d95aa195</guid>
+<pubDate>2026-12-08
+T05:30:00
+Z</pubDate>
+<description>Inefficient boilers vent the planet-warming gas without properly burning it</description>
 </item>
 <item>
-<title>【農業】 EU pesticide law must offer a way out of chemical pesticide dependency</title>
-<link>https://www.nature.com/articles/s43016-026-01482-2</link>
-<guid>0ab40bb8ce597cc19555c32e8bf25b1d09af1bd6c4c9651942d83095a29bb825</guid>
+<title>【自動自律実験】 Festive wishes from &lt;i&gt;Nature&lt;/i&gt;</title>
+<link>https://www.nature.com/articles/d41586-026-03727-3</link>
+<guid>e12737e315a4d74305d770024c914d25b62f8ecbfc600a4f064138b6e70915d5</guid>
 <pubDate>2026-12-08</pubDate>
-<description>EU pesticide law must offer a way out of chemical pesticide dependency</description>
+<description>A special seasonal message for News &amp; Views readers, and biting insects turn their nose up at one Nature reader.</description>
 </item>
 <item>
-<title>【農業】 Machine learning-assisted multimodal sensing enables decentralized food quality assessment</title>
-<link>https://www.nature.com/articles/s43016-026-01479-x</link>
-<guid>3ee41c96eb0ac38ed0daeb84a0f8bf24f6b4f4510971c786e28d03d73fcdc23c</guid>
+<title>【自動自律実験】 Seafood farms breed a boom in rivers’ drug-resistant microbes</title>
+<link>https://www.nature.com/articles/d41586-026-03923-1</link>
+<guid>fc85833d9922e03ccd4d3021f40f93c93c0494e214405f6afdb3411fb9667b40</guid>
 <pubDate>2026-12-08</pubDate>
-<description>The growing complexity of the food system requires tools that can assess food quality across diverse environments. This study presents ‘food omni-sensing for on-site diagnostics’ (FOOD), a machine learning-assisted platform that enables decentralized food quality assessment and directly interacts with diverse real food</description>
+<description>Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.</description>
 </item>
 <item>
-<title>【自動自律実験】 Research careers should extend beyond university walls</title>
-<link>https://www.nature.com/articles/d41586-026-04008-9</link>
-<guid>01d0b726b8d6f58de67b54812006144c61034741f2f91c8919350aaf36272da0</guid>
+<title>【自動自律実験】 One-step azetidine synthesis by C(sp&lt;sup&gt;3&lt;/sup&gt;)–H amination of free amines</title>
+<link>https://www.nature.com/articles/s41586-026-11516-1</link>
+<guid>e283d656cf1db8c4b25938edbc5ed8b86a593440deab41846f86352f69b97f34</guid>
 <pubDate>2026-12-08</pubDate>
-<description>Research careers should extend beyond university walls</description>
+<description>One-step azetidine synthesis by C(sp 3 )–H amination of free amines</description>
 </item>
 <item>
-<title>【自動自律実験】 We should plan for the possibility of AI suffering</title>
-<link>https://www.nature.com/articles/d41586-026-04006-x</link>
-<guid>ff6c755dbed55d59569b7c3c34fe6c05170855016b31cd0c4daf1d059e6ac675</guid>
-<pubDate>2026-12-08</pubDate>
-<description>We should plan for the possibility of AI suffering</description>
-</item>
-<item>
-<title>【自動自律実験】 Clinical guidelines should flag pivotal trials</title>
-<link>https://www.nature.com/articles/d41586-026-04007-w</link>
-<guid>4b5ae0559ad6c97a1eba06ef4322731d484f80d36fac22ac4a059db0b3b7d92f</guid>
-<pubDate>2026-12-08</pubDate>
-<description>Clinical guidelines should flag pivotal trials</description>
-</item>
-<item>
-<title>【自動自律実験】 AI should free workers, not overburden them</title>
-<link>https://www.nature.com/articles/d41586-026-04005-y</link>
-<guid>ded835e8b5b2463dfeb97502e87fe3cafcd2aa056e9844429897bd87765d5faa</guid>
-<pubDate>2026-12-08</pubDate>
-<description>AI should free workers, not overburden them</description>
-</item>
-<item>
-<title>【自動自律実験】 How to advance universal health coverage in the poorest countries</title>
-<link>https://www.nature.com/articles/d41586-026-03965-5</link>
-<guid>754bdfca69982d80a282e70a3a5076ea98cd9d4247af0152ff2dd3fbfc14f824</guid>
-<pubDate>2026-12-08</pubDate>
-<description>Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.</description>
-</item>
-<item>
-<title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
-<guid>08937905a457415d2ac1300767a9fe4a5fbab12a8b81a4d9d0eb8e6c62829d66</guid>
-<pubDate>Tue, 08 Dec 2026 13:29:47 GMT</pubDate>
-<description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>78959361810119c09fd02e731dee560dd24d628c030ec974cdacf317db2a9dbe</guid>
+<pubDate>Wed, 09 Dec 2026 00:14:18 GMT</pubDate>
+<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
-<link>https://www.nature.com/articles/s41467-026-78508-7</link>
-<guid>8da6648dacd700d214ed060c8746009762a765918b2a825db8057652cf5e5b9c</guid>
-<pubDate>Tue, 08 Dec 2026 13:29:49 GMT</pubDate>
-<description>Federated learning has emerged as a pivotal paradigm in medical AI, enabling multi-institutional collaboration without exposing patient data. However, clinical deployments increasingly require dynamic data deletion to rectify misdiagnoses or comply with privacy regulations such as GDPR. Existing federated unlearning methods typically require global retraining, full client participation, or historical model-update storage, causing prohibitive communication and storage overheads. Here, we propose FedPU, a client-decoupled framework for sample-level federated unlearning. FedPU combines teacher-guided local unlearning with Pareto-optimal aggregation using only the latest-round gradients from non-target clients to compensate for target data removal, preserving model utility while reducing active participants from $${{{\mathcal{O}}}}(N)$$ to $${{{\mathcal{O}}}}(1)$$ . Experiments on public colorectal histopathology and retinal optical coherence tomography datasets, together with general vision benchmarks, demonstrate that FedPU achieves ≥95.43% forgetting effectiveness with no more than 0.88% utility degradation, while reducing communication cost by up to 96%. FedPU offers a practical, r</description>
+<link>https://www.nature.com/articles/s41467-026-79906-7</link>
+<guid>922b5abc87c9029f3e2e0264f47a4cf6891493f2bd15e56c2d55e161b8e34b4e</guid>
+<pubDate>Wed, 09 Dec 2026 00:14:33 GMT</pubDate>
+<description>Computational screening can now propose thousands of candidate catalysts, but converting such predictions into materials that can be made in the laboratory remains difficult, and this gap limits the experimental validation of computational catalyst design. Here we show that combining data-driven screening with rule-constrained chemical reasoning narrows this gap. We couple a graph neural network (GNN), a machine-learning model that predicts adsorption energetics directly from atomic structure, with a large language model (LLM) trained to follow physicochemical synthesis rules extracted from the electrocatalysis literature. The GNN screens 3,927 bimetallic surfaces using density functional theory-derived descriptors of carbon–carbon coupling and ethylene selectivity and prioritizes CuHf for experimental assessment; the rule-constrained model then infers a synthesis route that avoids direct co-reduction of two metals with widely different reduction potentials. The resulting CuHf catalyst reaches an ethylene Faradaic efficiency of 63% ± 2% and an energy efficiency of 21% ± 1% at 300 mA cm−2 in acidic electrolyte, competitive with previously reported acidic CO2 reduction electrodes. Co</description>
 </item>
 <item>
-<title>【EU】 EuroHPC JU - Leading the Way in European Supercomputing</title>
-<link>https://www.eurohpc-ju.europa.eu/index_en</link>
-<guid>882395d20b92648138a92e5868910884b46df8a3114f7cbc56662807bd9f1745</guid>
-<pubDate>Tue, 08 Dec 2026 13:30:06 GMT</pubDate>
-<description>The European High Performance Computing Joint Undertaking (EuroHPC JU) is a joint initiative between the EU, European countries and private partners to develop a World Class Supercomputing Ecosystem in Europe.</description>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41598-026-80974-4</link>
+<guid>5aeeabde9f285bcd8d50433dab4e26c24364f8c4cdd53f976ac7d8dd6af92251</guid>
+<pubDate>Wed, 09 Dec 2026 00:14:35 GMT</pubDate>
+<description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
 </item>
 <item>
-<title>【農業】 最新のプレスリリース一覧</title>
-<link>https://www.tskg-hd.com/news/detail/20261202_newsrelease.html</link>
-<guid>c2e234ac23c1abbd2ce47afb28e5b4983954a8f2cf260a0c4e78a7f823a4f3ce</guid>
-<pubDate>Tue, 08 Dec 2026 13:30:22 GMT</pubDate>
-<description>東洋製罐グループホールディングス株式会社のニュース「農研機構・サカタのタネと共同開発 短期間・一括検出の種子検査技術を確立 -12月2日から検査キットを提供開始-」を掲載しております。</description>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>3ba9376a077770c47f63572b9f4942b9806936f05581412a1a96764b2918ab98</guid>
+<pubDate>Wed, 09 Dec 2026 00:15:09 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 <item>
-<title>【農業】 8813 search results</title>
-<link>https://www.cgiar.org/news?page=0</link>
-<guid>a647a6e333d0d43f3e3329329720fa82258c4bdcbccc8142ae2b7e9a036d0fd3</guid>
-<pubDate>Tue, 08 Dec 2026 13:30:23 GMT</pubDate>
-<description>Funders want methane cuts they can measure within a few years. At a COP31 webinar, CGIAR scientists discussed where funders can start, from dairy farms in East Africa to rice fields in Asia.</description>
+<title>【農業】 Menu Filter by Topic + Search Go Clear Filters Topics Agrifintech Agtech Alternative protein APAC Artificial intelligenc</title>
+<link>https://agfundernews.com</link>
+<guid>68c04522f6c0a30fe8cb088f8a91729e267262c881c93c8ca4266c3be910f07d</guid>
+<pubDate>Wed, 09 Dec 2026 00:15:13 GMT</pubDate>
+<description>The leading source for agtech, foodtech, agrifoodtech, agriculture and food systems news and research globally. Breaking news, funding announcements, data trends &amp; analysis on agritech, food systems and planetary health innovation.</description>
 </item>
 
 </channel>
