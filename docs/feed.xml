@@ -4,184 +4,182 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Thu, 10 Dec 2026 01:58:31 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 16:20:30 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 API開発・運用が変わる？API ConnectのFlow Pilotを使ってみた</title>
-<link>https://qiita.com/uedatks/items/15903e76ae506ffd165b</link>
-<guid>ac8a717d3773cba802551c8707f1bb9bb7002bdc30907f439ad5fffb6fe88707</guid>
-<pubDate>2026-12-10T08:03:01+09:00</pubDate>
-<description>はじめに AIを利用したコーディングアシスタントを利用した開発が当たり前になってきました。APIの管理基盤製品であるAPI Connectでは、Flow PilotというAIのスキルとMCPサーバーを提供しています。IBMが提供するエンタープライズ向けのAIエージェント駆...</description>
+<title>【Qiita】 『言語化のきっかけ』を言語化する</title>
+<link>https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>2cae49b272ae591b3793a36b62311635abaa38e8d7910be34176312f55fe6cfb</guid>
+<pubDate>2026-12-09T19:04:33+09:00</pubDate>
+<description>はじめに 学生や後輩と話すとき、私はよく「直感」の話をします。直感って何なのか、どうやったら育つのか、という話です。 ただ、直感の話をする前に、いつも先にしている話があります。言語化のきっかけをどう見つけるか、です。 今回はそちらを書きます。 「言語化しよう」と言われて...</description>
 </item>
 <item>
-<title>【Qiita】 IBM Bob に re:Invent 2026 で発表されたばかりの Amazon Aurora PostgreSQL の Branching を試してもらった</title>
-<link>https://qiita.com/takumiida1/items/cbd8ce242e4ee24e4cec</link>
-<guid>6a2977f397cb3148103224d0f23c12bdb58aebc3e25a34033a8dcf3c921e3dd6</guid>
-<pubDate>2026-12-10T07:06:35+09:00</pubDate>
-<description>Summary Aurora PostgreSQL の Branching（Preview）を実機で試し、本番クラスターのコピーを作成できること、コピーを壊しても本番は変わらないことを確かめた 調査から破棄までの作業は IBM Bob に任せ、AWS コンソールの操...</description>
+<title>【Qiita】 ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順</title>
+<link>https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>44e705540e3ed91366b1969e3d07fd909f558edb5643f0881701cc3b42efc32c</guid>
+<pubDate>2026-12-09T18:16:06+09:00</pubDate>
+<description>本記事について 構築・運用作業を自動化したいが、どのメニューに何を登録すればよいかを調べるところで時間がかかっている方に向けて書いています。Exastroが初めての方でも、自分の環境で同じ手順を試せるようにしています。 利用環境 項目 バージョン Exast...</description>
 </item>
 <item>
-<title>【Qiita】 IBM Cloud VPCのALBでAdvanced Health Checksを試してみる</title>
-<link>https://qiita.com/ytada/items/c2e6c1ad5792f861a2c1</link>
-<guid>01f4d47225cbef47b92fd1d6a4aef785dccfcb4057fd5b1611a86c4e6b39ca74</guid>
-<pubDate>2026-12-10T03:41:48+09:00</pubDate>
-<description>はじめに IBM CloudのApplication Load Balancer（ALB）for VPCでは、2026年6月にHTTP関連の機能を強化する「HTTP Bundle」が追加されました。HTTP Bundleでは、主に以下の3つの機能が強化されています。 ...</description>
+<title>【Qiita】 NginxもOpen Libertyも動いているのに監視が止まった――不正UTF-8ログに耐える収集設計</title>
+<link>https://qiita.com/TSA2019/items/171d6c7be54d4b5e3b22</link>
+<guid>6eaca324a26ed13a41042724700461c38f62b867f2e939f0d37a8a2a7a8801eb</guid>
+<pubDate>2026-12-10T23:44:45+09:00</pubDate>
+<description>NginxもOpen Libertyも動いているのにログの監視が止まりました。 Webサイトは正常に表示され、NginxもWAF(modsecurity)も動いていました。それなのに、中央監視には「分析結果が古い」「テレメトリーを取得できない」という通知が届きました。 原因...</description>
 </item>
 <item>
-<title>【Qiita】 WARをTrust DBへ登録しただけでは守れない――RHEL 9でOpen Libertyとfapolicydを実測した</title>
-<link>https://qiita.com/TSA2019/items/a33f46cd205068f952d7</link>
-<guid>e39904a7eec7004082a1e6e0786a46356dbcc0344788de52d83d40b28f7d39d2</guid>
-<pubDate>2026-12-09T22:46:30+09:00</pubDate>
-<description>「承認したWARをfapolicydのTrust DBへ登録すれば、差し替えられたWARは止まる」。試す前は、そう考えていました。 ところがRHEL 9でOpen Libertyを動かすと、最初は承認済みWARさえ起動できませんでした。Libertyが生成するJavaアーカ...</description>
+<title>【Qiita】 ログが消されてからでは遅い――AIDE・署名・外部保存で改ざんに備える</title>
+<link>https://qiita.com/TSA2019/items/648caef8cad64e9507b0</link>
+<guid>e8d4b645d2c7adfac16a649483d17cac1139bb06c868aa98588911c0902df7db</guid>
+<pubDate>2026-12-10T23:00:32+09:00</pubDate>
+<description>侵入の痕跡を監査ログに残しても、翌朝にはサーバー上のログが消えているかもしれません。調査する側には、設定や配備物の変更を見つける手段と、サーバーを隔離した後でも監査記録を取り出せる場所が必要です。 前回は、Javaアプリケーションの実行環境であるOpen Libertyで、...</description>
 </item>
 <item>
-<title>【Qiita】 日米欧856ホストのTLS接続を実測：PQC移行の現在地</title>
-<link>https://qiita.com/satokan3/items/52a35c586aa8982dc35e</link>
-<guid>367d0a6d877e0a0b6415cad67ed7e1f2551986b04179cc8b8e0e7cffba1333c8</guid>
-<pubDate>2026-12-10T01:47:59+09:00</pubDate>
-<description>はじめに こんばんは！ GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 みなさん、自分が使っているサーバが耐量子計算機暗号（PQC）で喋れるか、確かめたことはありますか？ 2026年12月2日 米国家安全保障局（NSA）が、国家安全保障システム（...</description>
+<title>【Qiita】 MicrosoftのAI製品はどれを使えばいいの？（M365 Copilot・Cowork・Code・Copilot Studio・Foundry 選定ディシジョンツリー）</title>
+<link>https://qiita.com/katohiro_fi/items/c6014e1b6d8319d3e5c2</link>
+<guid>942b350d970b19e506f1dc4c11641c7f308bb63a07b6a68c24a11e955ac5d612</guid>
+<pubDate>2026-12-10T15:25:20+09:00</pubDate>
+<description>はじめに M365 Copilot、Copilot Cowork、Copilot Code、M365 Pre-Built Agent(Researcher などの Microsoft 製のエージェント)、Agent Builder、Copilot Studio、Micro...</description>
 </item>
 <item>
-<title>【Qiita】 【F5】BIG-IP の管理画面（MGMT）用証明書を CLI（openssl）で RSA 4096bit に差し替える</title>
-<link>https://qiita.com/Heizo_Hasegawa/items/7a97194ef0c542af3f84</link>
-<guid>35fbcfa429748dda7c4a08dd426bc7c0df448a6d95e4f51aa391348da859cea7</guid>
-<pubDate>2026-12-10T07:55:01+09:00</pubDate>
-<description>はじめに 2026年11月下旬から12月にかけて、SNS 上で「某研究所が RSA 2048bit を解読した」という噂が急速に拡散しました。しかし、その後の調査や公式発表で以下の事実が明らかになっています。 RSA-2048 の解読は未確認: 公開・検証可能な素因数...</description>
+<title>【Qiita】 スポーツで理解するAIエージェント</title>
+<link>https://qiita.com/masayasu_t/items/86accb645e28cc621ac6</link>
+<guid>d6851e9743717f02ace727a36c98698f2c8d6fce303aab6ee5816ffe62c973e6</guid>
+<pubDate>2026-12-11T00:24:23+09:00</pubDate>
+<description>はじめに 生成AIを活用したシステムを調べていると、次のような言葉を目にします。 エージェント スキル シングルエージェント マルチエージェント オーケストレーター 今回は、これらを2つのスポーツに例えて説明します。 エージェントとスキル まずはエージェントとスキル...</description>
 </item>
 <item>
-<title>【Qiita】 Agent 365 ホワイトペーパー 要約版④</title>
-<link>https://qiita.com/koutaro_harada/items/aa9d40ec7edcec9df875</link>
-<guid>91367afcd74943d7bd03653ea51770147b6a60b7776a2af94216748aa89d08ca</guid>
-<pubDate>2026-12-10T07:07:40+09:00</pubDate>
-<description>10. 情報保護とデータ流出対策（サマリ） 要約 Microsoft Purview の DSPM、DLP、監査、秘密度ラベル を組み合わせて、エージェントによる情報流出を防ぐ。 重要なコンテンツへのアクセスを実際に止めるのは DLP である。秘密度ラベルは、DLP ...</description>
+<title>【Qiita】 Strands AgentsをPythonからRustにしたら何が変わる？</title>
+<link>https://qiita.com/manaty/items/0430d585fe36d0c97de8</link>
+<guid>7040ebdfa73622d49650df892c203ee4953e40c8a145168bc90c065d9ae788f9</guid>
+<pubDate>2026-12-11T00:09:50+09:00</pubDate>
+<description>はじめに re:Inventの期間中、AI関連の最新情報を追っていたらStrands AgentsがRustという言語にも対応したという発表を見つけました。 「Rustってなんだろう？」と思って調べてみると、AI関連の開発に強いだとか、いろいろな企業が他の言語で作成...</description>
 </item>
 <item>
-<title>【Qiita】 Muse に頼んで「ハラル対応」の案内をホームページに載せる段取り</title>
-<link>https://qiita.com/kakusan2022/items/27d37420303da20e1845</link>
-<guid>c8596ea82c6e74cf985c39e9f3c56085d6443d55d60bf3cebd24178b015e0e38</guid>
-<pubDate>2026-12-10T10:55:47+09:00</pubDate>
-<description>私は開発者ではありません。個人でいろいろ調べるのが好きな者として、気になったサービスを整理して紹介しています。 Sakupa は、アカウント登録なしで、いつもの AI に静的サイトの公開と運用を頼める MCP サーバーです。30 日間の無料プレビューがあり、そのあと残すサイ...</description>
+<title>【Qiita】 ONLYOFFICE Agent Skillsがリリース：Claude Code・Cursor・GitHub Copilot・CodexにONLYOFFICE開発のルールと検証スクリプトを追加</title>
+<link>https://qiita.com/ONLYOFFICE/items/838d46c530c075753f97</link>
+<guid>fa2c9cfa04e6bc6d16882e60cb1d8f64cb670b6edc869c4ee46053ee3b5b7cd6</guid>
+<pubDate>2026-12-10T23:31:58+09:00</pubDate>
+<description>ONLYOFFICE Agent Skillsがリリースされました。AIコーディングエージェントにONLYOFFICEでの正しい開発方法を教える、無料のオープンソースパッケージ（Apache 2.0）です。この記事では、開発者の視点で押さえておきたいポイントを中心にまとめま...</description>
 </item>
 <item>
-<title>【Qiita】 Google AI Ultraで Gemini 4 が対象コーディングエージェントから利用可能に</title>
-<link>https://qiita.com/picnic/items/a81da914107915b5d902</link>
-<guid>550084f8298ed37622a72c1f16e49b64616e101442d2711cc41365cedac8aadb</guid>
-<pubDate>2026-12-10T10:52:06+09:00</pubDate>
-<description>はじめに Google は公式ブログで、Google AI Ultra プランを対象のコーディングエージェントで利用できることを案内しました（2026-12-09 22:30 UTC 公開）。参加しているエージェント内で Gemini 4 を直接使えるという内容です。 コ...</description>
+<title>【Qiita】 【Muse】Muse を AWS re:Invent で使い倒してみた</title>
+<link>https://qiita.com/ryu-ki/items/862c0838d5f1163914d2</link>
+<guid>201f41f2a8f5975feef0c0b82068650f09072ef39379e3c4281d1cc0d7d9c7e5</guid>
+<pubDate>2026-12-10T23:28:06+09:00</pubDate>
+<description>はじめに 私は11月の中ごろから Muse のアプリを使い始め、AWS re:Invent 2026 参加中には、ほとんどの用事を Muse に頼むようになりました。 この記事では、re:Invent の出張中に使い倒した話を書きます。 前提環境 項目 内容 ...</description>
 </item>
 <item>
-<title>【Qiita】 空き35GBあるのに「ストレージ不足」 ― AIエージェント用VMの/tmpは512MBしかなかった</title>
-<link>https://qiita.com/wabiplant/items/0428364f6a4fcd3668bc</link>
-<guid>4eb367d6519fba8c67cb3d32d353214277dffe8f6ddb60d1a1af2d068f7918db</guid>
-<pubDate>2026-12-10T10:42:41+09:00</pubDate>
-<description>結論から書くと、警告の原因はスマートフォン側の空き容量ではありませんでした。AIエージェントが作業するVM側で、ホームディスクとは別枠の一時領域が逼迫していました。ホームには35GB空きがあったのに、512MBしかない /tmp へ212MBの圧縮ファイルを置いたことで使用...</description>
+<title>【Qiita】 2027年のエンタープライズ向けAIエージェントプラットフォームをどう選ぶべきか</title>
+<link>https://qiita.com/hervekom37/items/2e99b7b47a536f41087f</link>
+<guid>8ca275fb9818f57c17091e1993997d001893a7bec0308bb33d7b5c2f96446742</guid>
+<pubDate>2026-12-10T21:41:23+09:00</pubDate>
+<description>2027年に向けて、企業でAIエージェントを導入する際には、単純にモデルの性能やエージェントの数を比較するだけでは不十分だと考えています。 特に重要なのは、どのような問題を解決するためのプラットフォームなのかを明確にすることです。 1.Sharkly.ai — 人間とAIエ...</description>
 </item>
 <item>
-<title>【Qiita】 Google が AI Ultra プランを外部コーディングツールで試験提供など、12/10 の AI ニュース</title>
-<link>https://qiita.com/xdaily/items/88dbc0d383027841e8c9</link>
-<guid>828f4d75d77276ef3fb72c397aca5d4efbf8147ab533197eefffa24395bfe5ed</guid>
-<pubDate>2026-12-10T10:32:43+09:00</pubDate>
-<description>開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月10日更新。今日は 12 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Google、AI Ultra プランを OpenCode ...</description>
+<title>【農業】 A multidecadal analysis reveals growing competition among food and non-food uses</title>
+<link>https://www.nature.com/articles/s43016-026-01470-6</link>
+<guid>1dc22f497746ca28ca60e4a304cd9e5be6518ee3e8174987611f14eaba6de44e</guid>
+<pubDate>2026-12-10</pubDate>
+<description>Inorganic nitrogen, phosphorus and potassium (NPK) fertilizers have driven major yield gains since the mid-twentieth century. This study shows that a growing share of global fertilizer use is directed towards feed and non-food uses, increasing competition for fertilizer resources worldwide.</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code auto modeの分類器モデル入門、効くのはクライアント側だけ</title>
-<link>https://qiita.com/kai_kou/items/7ab21b819d14dc76941b</link>
-<guid>5de500cc470873355985286c5394d4eb71143a0cca9a4aeb49d32bafc2fe0afe</guid>
-<pubDate>2026-12-10T09:09:34+09:00</pubDate>
-<description>はじめに auto mode で Claude Code を動かしていると、メインの会話は Opus なのに、操作を許可するかどうかの判定は別のモデルが担っています。この判定役（分類器）のモデルを /model で切り替えたつもりでも、通常は切り替わりません。では、分類器...</description>
+<title>【農業】 FAO puts 60 years of water data and live satellite monitoring in countries&#x27; hands to fight drought</title>
+<link>https://www.fao.org/newsroom/detail/fao-puts-60-years-of-water-data-and-live-satellite-monitoring-in-countries&#x27;-hands-to-fight-drought/en</link>
+<guid>636645a45239a686bf3ee1b07f0e5e668d6298de0870c5cb90bc47ec09e2c8bd</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 Z</pubDate>
+<description></description>
 </item>
 <item>
-<title>【Qiita】 2026年版：AI Coding Agentsを管理するKanbanツール5選</title>
-<link>https://qiita.com/hervekom37/items/a0f7c450dca7d3913589</link>
-<guid>63c792e8541b4f1dd3e49952ee64e9788b5b160a3f525173619fff98b3be174f</guid>
-<pubDate>2026-12-09T20:52:41+09:00</pubDate>
-<description>AIコーディングエージェントを複数利用すると、コード生成だけでなく、タスクの割り当て、実行状況、レビューの管理も重要になります。 特に、Kanban board to manage your AI coding agents を検討する場合、単なるタスク管理とエージェントの...</description>
+<title>【農業】 FAO report identifies key global trends shaping the future of food safety</title>
+<link>https://www.fao.org/newsroom/detail/fao-report-identifies-key-global-trends-shaping-the-future-of-food-safety/en</link>
+<guid>50eb3d1496265fbbacadd8a03ea1f31fa90da18084031ec567a51daf652855e3</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 Z</pubDate>
+<description></description>
 </item>
 <item>
-<title>【Qiita】 7。「42日だった」と前回書いた週次利用上限の障害が、4回目はわずか56秒短い7日で再発した</title>
-<link>https://qiita.com/Hideki_Tamae/items/394b55f70e86b06918b2</link>
-<guid>33f52e204861bc63b0d0fa64b95d862849be5bcfb2e23145c6df81a65b1a1c55</guid>
-<pubDate>2026-12-10T09:46:49+09:00</pubDate>
-<description>はじめに 7。 これが今回の数字です。何の7かというと、「午後回」トリガーが起動直後に週次利用上限（usage limit）で数秒後に失敗するという障害――git側にもGitHub Actions側にも一切痕跡を残さないため、このタスクの指示書の標準ステップ1（git s...</description>
+<title>【環境】 Contributions of biodiversity genomics and bioinformatics to Africa’s One Health plans</title>
+<link>https://www.nature.com/articles/s41893-026-01995-5</link>
+<guid>d6a65be99a9d368097049e285c77672de30357a1ba1a1b00dd09dbefb3578a5e</guid>
+<pubDate>2026-12-10</pubDate>
+<description>Biodiversity is a critical component of ecosystems, supporting the collective health of animals, humans, plants and the environment. This Review explores the contributions of biodiversity genomics and bioinformatics in building and strengthening One Health efforts across Africa.</description>
 </item>
 <item>
-<title>【環境】 A new way to monitor the atmosphere takes flight</title>
-<link>https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight</link>
-<guid>8c76036a7e84073025cf67a3bb6f1d3b98a15b55432b413b62ca62039598d9c7</guid>
-<pubDate>2026-12-09
-T02:40:00
-Z</pubDate>
-<description>NOAA is attaching a sensor to commercial aircraft that could fill gaps in weather and climate observations</description>
+<title>【自動自律実験】 The maggot makes the Malbec</title>
+<link>https://www.nature.com/articles/d41586-026-03991-3</link>
+<guid>1d280a9ae74d857826daf3bc53561073036e18f95c9067d63907f1f7ccaeb881</guid>
+<pubDate>2026-12-10</pubDate>
+<description>Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.</description>
 </item>
 <item>
-<title>【自動自律実験】 Cut marks and a smashed skull reveal evidence of ancient elephant butchery</title>
-<link>https://www.nature.com/articles/d41586-026-04029-4</link>
-<guid>da69a7bcdccde7ed0e393cae19dc0b9c89705e5ddb5cea6292355f2301f0541b</guid>
-<pubDate>2026-12-09</pubDate>
-<description>Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’.</description>
+<title>【自動自律実験】 How to spot a sham scientific society — and protect your reputation</title>
+<link>https://www.nature.com/articles/d41586-026-03758-w</link>
+<guid>73371ce91bb3b8c7f83e3df961de01fd60b3fc8a50cdf8bb33b6add0849a2295</guid>
+<pubDate>2026-12-10</pubDate>
+<description>As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.</description>
 </item>
 <item>
-<title>【自動自律実験】 China is the global leader in clinical trials — and it’s changing what drugs get made</title>
-<link>https://www.nature.com/articles/d41586-026-03918-y</link>
-<guid>408ce28564c516903bbd826782531349e8e9ba84ddf121aa621d0789a3988db3</guid>
-<pubDate>2026-12-09</pubDate>
-<description>Although most new medicines developed last year came from North America, China is catching up.</description>
+<title>【自動自律実験】 I work with an astronaut on Earth-bound research — perhaps you could, too</title>
+<link>https://www.nature.com/articles/d41586-026-04034-7</link>
+<guid>01760e04dcd6062bdb14a91ce8085ff1b926101cfd6bdad8fadca644cb9b40d3</guid>
+<pubDate>2026-12-10</pubDate>
+<description>Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.</description>
 </item>
 <item>
-<title>【自動自律実験】 Humanoid robots have achieved a surgical first — what comes next?</title>
-<link>https://www.nature.com/articles/d41586-026-03786-6</link>
-<guid>49b4e5acd372b38ed00878be7af49fd2746ba7604aef56eeb57f2200828d5af4</guid>
-<pubDate>2026-12-09</pubDate>
-<description>With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.</description>
+<title>【自動自律実験】 Know your Santa Claws from your ski jumps? Take &lt;i&gt;Nature&lt;/i&gt;’s festive science quiz</title>
+<link>https://www.nature.com/articles/d41586-026-03855-w</link>
+<guid>983e00210c4a3292f95cf1959e1fa35f832884448de0e31a8d1f0cdb47670225</guid>
+<pubDate>2026-12-10</pubDate>
+<description>Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!</description>
 </item>
 <item>
-<title>【自動自律実験】 Ancient DNA traces the origins of European dog breeds</title>
-<link>https://www.nature.com/articles/d41586-026-03619-6</link>
-<guid>0fbc781c22aab926fcba4387817e0841fdce8697ce8673314da9c76d6c369264</guid>
-<pubDate>2026-12-09</pubDate>
-<description>An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds.</description>
-</item>
-<item>
-<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>c0804ec60e15cf2cdd686567efb0bbc769f4225f99acbc6bcaa3a3571c5a13eb</guid>
-<pubDate>Thu, 10 Dec 2026 01:57:43 GMT</pubDate>
-<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
+<title>【自動自律実験】 Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers</title>
+<link>https://www.nature.com/articles/s41586-026-11471-x</link>
+<guid>0ad26c2bf65eb4f71a18b16b02a3e057e78d343f11b137c1c5325b2061547381</guid>
+<pubDate>2026-12-10</pubDate>
+<description>Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
-<guid>94aa1f576f99b7d723d81b4673af0703995aa566305a6a7795a14b8e9380d1dd</guid>
-<pubDate>Thu, 10 Dec 2026 01:57:46 GMT</pubDate>
+<link>https://research.google/pubs/whos-doing-the-thinking-now-reflexivity-and-oversight-in-genai-mediated-decision-making/</link>
+<guid>3bdc6f7e35370f1548f830203a16eacfa3674e42e991cb60fcfaafd9285d4dbf</guid>
+<pubDate>Thu, 10 Dec 2026 16:19:23 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41586-026-11510-7</link>
-<guid>23b180befb63412f19df57f0283f81b41c56fc45a7a3ead168e63cd2055b2bbb</guid>
-<pubDate>Thu, 10 Dec 2026 01:57:49 GMT</pubDate>
+<guid>ae3891ed68caa69b790731ddc5eff5e977cb8e6b5577f6aceb9b84ab2d3bc778</guid>
+<pubDate>Thu, 10 Dec 2026 16:19:27 GMT</pubDate>
 <description>Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift2. Here we introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply MedLog across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. MedLog records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance </description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41598-026-80974-4</link>
-<guid>b6a4b2d7e762266cdc9b1cf016e351d0d239b0a80b1a3a854a3e950ccf448858</guid>
-<pubDate>Thu, 10 Dec 2026 01:57:51 GMT</pubDate>
+<guid>b626dda14bb198f504eb84d7942f29c8d425c39087eb9471638b06cbee19c7c6</guid>
+<pubDate>Thu, 10 Dec 2026 16:19:29 GMT</pubDate>
 <description>Emergency department disposition decisions integrate measurements, narratives and contextual risk. We developed SMARTriage AI, a multi-agent system combining role-specialized language-model agents with deterministic rules, intended as safety gates, to recommend admission or discharge. In a retrospective, single-center development study of 469 valid-label adult internal medicine and geriatric encounters from one 24-h period (468 analyzed; 154 admitted), prompts and rules were refined over about 30 cycles on the same cohort, without a held-out set. Apparent accuracy was 88.2% (95% CI, 85.0–90.9%) and admission recall 96.1%. Accuracy was 97.2% with physician summary or recommendations text (n = 248) and 78.2% without it (n = 220); with the text withheld it was 65.0%. After peer review, a redesigned system (v2), evaluated on all 469 encounters under a protocol locked before the runs, discriminated worse than a single language-model agent (Setting A AUC 0.794 vs. 0.821–0.823). At the pre-specified thresholds, accuracy was 76.3% for v2 versus 67.0% for discharging everyone. The multi-agent design did not outperform a single agent, and apparent performance was optimistically biased by dev</description>
 </item>
 <item>
-<title>【U.S.】 Latest Press Releases</title>
-<link>https://www.energy.gov/pa/office-public-affairs</link>
-<guid>36c1977dc8be6e39760148ddfe45218408cc5618a9f257d22669f1c582807745</guid>
-<pubDate>Thu, 10 Dec 2026 01:57:56 GMT</pubDate>
-<description>The Office of Public Affairs works to connect the American public directly to the U.S. Department of Energy, every day. We help make government more accessible, transparent, and relevant to everyday life.</description>
+<title>【Self-driving laboratories】 Search v0.5.6 released 2020-02-24</title>
+<link>https://github.com/arXiv/arxiv-search/releases</link>
+<guid>9ada0402ad2a39ec9e141382e681c040fbf1536b3372bd3f9a913f07d0ef193d</guid>
+<pubDate>Thu, 10 Dec 2026 16:19:37 GMT</pubDate>
+<description>arXiv Search UI &amp; APIs. Contribute to arXiv/arxiv-search development by creating an account on GitHub.</description>
 </item>
 <item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>ab58bffe3443d97ef1cc237db4116f4d679aff7d7ef444b227d95374012c8794</guid>
-<pubDate>Thu, 10 Dec 2026 01:58:13 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
+<title>【農業】 Menu Filter by Topic + Search Go Clear Filters Topics Agrifintech Agtech Alternative protein APAC Artificial intelligenc</title>
+<link>https://agfundernews.com</link>
+<guid>996da54fe516c1fe884b986716a9f8eae74dd56aeedceaacf117ff31c422f2fc</guid>
+<pubDate>Thu, 10 Dec 2026 16:20:16 GMT</pubDate>
+<description>The leading source for agtech, foodtech, agrifoodtech, agriculture and food systems news and research globally. Breaking news, funding announcements, data trends &amp; analysis on agritech, food systems and planetary health innovation.</description>
+</item>
+<item>
+<title>【環境】 Even the ‘good guys’ of AI are locking in fossil fuels</title>
+<link>https://grist.org/?s=AI</link>
+<guid>7e5366809e7064ae59f3abe7986acb45f6c6df14e29ae7b531546e539debced4</guid>
+<pubDate>Thu, 10 Dec 2026 16:20:18 GMT</pubDate>
+<description>Anthropic claims to be developing AI safely. Why doesn’t its own climate impact make the cut?</description>
 </item>
 
 </channel>
