@@ -4,133 +4,98 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Thu, 17 Dec 2026 15:56:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:11:29 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 webMethodsでファイル受信から後続処理までを自動化する</title>
-<link>https://qiita.com/tsakuraya1/items/019c732bce8f40358390</link>
-<guid>632577ff265bbd3f362c50cde1f7a998fbe773b72df7092539668501f421eae6</guid>
-<pubDate>2026-12-17T21:51:59+09:00</pubDate>
-<description>1. はじめに システム間でデータを連携するとき、売上明細や集計結果などをファイルで受け渡すことがあります。こうした連携を日々運用するには、誰がファイルを送受信できるかを管理し、予定どおりにファイルが届いたかを確認できることが大切です。たとえば、毎朝取り込むはずのデータが...</description>
+<title>【Qiita】 claude-mem にお礼を言った日、claude-mem は止まっていた。記憶プラグインが黙って止まった 4 回と、見るべきだった 1 行</title>
+<link>https://qiita.com/Pulsar-K/items/34bc366b410319a738c1</link>
+<guid>6bd8a2234c643dd8b212d0b2650dddeb6955e4d2bb56fbf116050b4001f3787e</guid>
+<pubDate>2026-12-18T03:30:27+09:00</pubDate>
+<description>Claude Code の記憶プラグイン claude-mem に、消えた会話ログを救ってもらいました。作者にお礼を書いたのが 8 月 1 日です。あとで分かったのですが、その時点で、要約と観測記録は 2 か月前から止まっていました。この記事では、私の環境で記録が止まっ...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Pro・ChatGPT Plus・Muse Freeを徹底比較：コーディング、常駐AI、利用上限の違い</title>
-<link>https://qiita.com/Lapius7/items/b060236dba6a632ff219</link>
-<guid>0c24d09d356a7936cbc8771da12e3a36e6a7c4484148ed05cd3aff54195f70da</guid>
-<pubDate>2026-12-18T00:52:46+09:00</pubDate>
-<description>Claude ProとChatGPT Plusは、米国の標準月払いではどちらも月20ドル。一方、MetaのMuseは無料から使えます。料金だけを見ると「無料のMuseで全部置き換えられる？」となりますが、違いが大きいのは、AIをどこで動かし、何を成果物として受け取れるかです...</description>
+<title>【Qiita】 GitHub Copilot app の MCP Apps を試す：図・PR フォーム・自作チャートを会話の中で触った</title>
+<link>https://qiita.com/shahin0809/items/6262192e6b4788ef0fd4</link>
+<guid>06c211b548168645fad5db44f67d1fd768f699548d4e1c1840dacd954ae0929e</guid>
+<pubDate>2026-12-18T03:21:12+09:00</pubDate>
+<description>はじめに こんにちは！一人アドカレDay17のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の17日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 A...</description>
 </item>
 <item>
-<title>【Qiita】 Muse の「先回り」は、話しかけて弱められる。ただし、それだけを止めるスイッチは見つかっていない</title>
-<link>https://qiita.com/mamono210/items/b4c23cc30df44015197a</link>
-<guid>a5af5860732c8ee8298f4278c292f94c3d85b3199c72c8caab8719e553ef70e2</guid>
-<pubDate>2026-12-18T00:30:45+09:00</pubDate>
-<description>この記事は Muse Advent Calendar 2026 の 18日目の記事です。 Muse は、頼んでいなくても話しかけてくる。Meta の設計の解説によると、その量は「止めて」「弱めて」「強めて」と Muse に頼むだけで変えられる。一方で、先回りのメッセージだけ...</description>
+<title>【Qiita】 電車広告の『Gemini の Task』って何に使えばいいの？「聞く(Chat)」と「まかせる(Task)」の違い＆寝てる間に終わる実践レシピ12選</title>
+<link>https://qiita.com/Pulsar-K/items/e83e4e5a4d82484e90a6</link>
+<guid>4e1d97933bb584d745efb5dd2fdd3c3d1c53a1e89d659d6de02850204cb75168</guid>
+<pubDate>2026-12-18T03:03:30+09:00</pubDate>
+<description>この記事は Gemini &amp; Antigravity Advent Calendar 2026 に参加中です🎄✨ 2026年12月中旬から、JRや地下鉄の車内まど上広告で、こんな青いポスターを一斉に見かけるようになりました。 2枚並んだポスター（Xでの車内広告目撃ポスト...</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェントに「ここを見て」を赤枠＋吹き出しで示させる CLAUDE.md のルール</title>
-<link>https://qiita.com/kat_log/items/fae6c36283f79acc47d8</link>
-<guid>84aef11ea89dc5b09a7f510fe078a6b5d5ef889dc054b2b8234a76026ec5f0ba</guid>
-<pubDate>2026-12-17T23:39:05+09:00</pubDate>
-<description>はじめに Claude などのAIエージェントにブラウザ作業を任せると、終わったあとに「で、どこが変わったの？」と画面の中を探すことになりがちです。返答に「〇〇を変更しました」と書いてあっても、実際の画面のどこなのかを見つけるのはこちらの仕事になります。 そこで、自分の...</description>
+<title>【Qiita】 ChatGPT DotsでGPT-6.3 Astra Ultraが使えなくなったので、モデルを賢い順に試す運用に変えた</title>
+<link>https://qiita.com/satouyoshiaki/items/5ef7d8d93be791e7baf3</link>
+<guid>106f3aac82d01eafc4ad9c8952e762e08057513995a9101c9ddccec1b70ea34d</guid>
+<pubDate>2026-12-18T01:40:34+09:00</pubDate>
+<description>はじめに 私はChatGPT Plusで、ChatGPT Dots（ドッツ）を利用しています。 自分のドットには「チャピー」という名前を付けており、個人開発や技術調査、ゲーム開発など、さまざまな作業を任せています。 特にゲーム開発では、内部サブエージェントを複数並列起動さ...</description>
 </item>
 <item>
-<title>【Qiita】 Bob、信じてるからな ─ 信じるために IBM Bob に裏取りさせるカスタムモードを作った</title>
-<link>https://qiita.com/suisosui/items/a312ea8ce304df17481e</link>
-<guid>9cf27420d4e3bf4d7063f37496aa02815c08bef1af8528d494c1baee0b4c798b</guid>
-<pubDate>2026-12-17T23:24:54+09:00</pubDate>
-<description>この記事は IBM Bob Advent Calendar 2026 の17日目の記事です。 本記事の内容は個人の見解であり、所属組織の公式見解ではありません。 はじめに ChatGPT をはじめとする生成AIに「嘘をつかれた」と感じたことがある人は多いと思います。...</description>
-</item>
-<item>
-<title>【Qiita】 How to Keep Control of AI Agent Teams：複数のAIエージェントを安全に管理する6つのポイント</title>
-<link>https://qiita.com/hervekom37/items/b5620d29cef655c011bd</link>
-<guid>f0938b37d588c4665bc5205f4e4ee4e6d3d74ab5ddab84b6ef9f0668de3b9b4a</guid>
-<pubDate>2026-12-17T20:53:49+09:00</pubDate>
-<description>AIエージェントを複数のプロジェクトで活用すると、単にタスクを実行させるだけでは不十分になります。 複数のエージェントが同時に作業する環境では、誰がタスクを割り当てたのか、どのリソースにアクセスできるのか、作業結果を誰が確認するのかを明確にする必要があります。 この記事では...</description>
-</item>
-<item>
-<title>【Qiita】 serdes-ai入門、Rust版pydantic-aiをAPIキーなしで動かした落とし穴</title>
-<link>https://qiita.com/kai_kou/items/d65df103d52524ab0d46</link>
-<guid>9189823e5f8ae45b4030eb2140decfa38b11cec35fd44fb315a65c0f7497761d</guid>
-<pubDate>2026-12-17T20:09:02+09:00</pubDate>
-<description>はじめに Python の Pydantic AI で組んだエージェントを、そのまま Rust に持っていけたら楽だと感じることはないでしょうか。serdes-ai は crates.io で「Type-safe, production-ready AI agent fr...</description>
-</item>
-<item>
-<title>【農業】 Food-relevant pathogens in wild meat markets are predominantly linked to local disease burdens in Central and West Africa</title>
-<link>https://www.nature.com/articles/s43016-026-01468-0</link>
-<guid>c31a410acbeb84e41b0709b272be6c0795fe3e8c00d9ed1590faed7bae214e96</guid>
+<title>【自動自律実験】 Naked mole rats can breathe through their skin</title>
+<link>https://www.nature.com/articles/d41586-026-04132-6</link>
+<guid>cea6fa615a1edd19f785d0ac0a1e84d25a4bbd1ecbdf061935b6262aaf74156f</guid>
 <pubDate>2026-12-17</pubDate>
-<description>A survey of wild meat markets across ten African countries suggests that most food-relevant pathogen risks are local in scale, highlighting the need for improved surveillance and health monitoring.</description>
+<description>A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.</description>
 </item>
 <item>
-<title>【農業】 Climate change impact of GLP-1 medications depends on dietary changes and food system responses</title>
-<link>https://www.nature.com/articles/s43016-026-01466-2</link>
-<guid>1aa0e7fd76d5ed51d2c4705e7e1d94c986c8800e9cfc8c0ef5632d04029c69d2</guid>
+<title>【自動自律実験】 No oxygen? No problem! Simplifying the synthesis of anaerobic proteins</title>
+<link>https://www.nature.com/articles/d41586-026-04022-x</link>
+<guid>8e2772c71866a33b3ce412b3355ec174020b1f163b9a39274764078c4bc9d662</guid>
 <pubDate>2026-12-17</pubDate>
-<description>New medications for weight management, including GLP-1 receptor agonist and related therapies, are widespread, yet their environmental impacts remain underexplored. A scenario analysis capturing changes in dietary composition and food waste behaviours shows how greenhouse gas emissions related to use of these medicatio</description>
+<description>Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.</description>
 </item>
 <item>
-<title>【自動自律実験】 What does Jason Arday’s death mean for sociology?</title>
-<link>https://www.nature.com/articles/d41586-026-03873-8</link>
-<guid>283dc823619c202540b0cba72bc47f0be3a8ff5749cd0162b0b437353a8b5b60</guid>
+<title>【自動自律実験】 Scientists vow to protect academic freedom after far-right win in Germany</title>
+<link>https://www.nature.com/articles/d41586-026-04053-4</link>
+<guid>da59d5b28a12f3aea14daedb1a99d754ffaa7a044af4664d7f90f7caa52fee75</guid>
 <pubDate>2026-12-17</pubDate>
-<description>Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.</description>
+<description>Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be implemented.</description>
 </item>
 <item>
-<title>【自動自律実験】 Science in 2027: the discoveries to watch for in the coming year</title>
-<link>https://www.nature.com/articles/d41586-026-03975-3</link>
-<guid>1a5f6f4a24de94d8020d89f3b31e7537d8419650e9362d714df6282272df1956</guid>
-<pubDate>2026-12-17</pubDate>
-<description>AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead.</description>
-</item>
-<item>
-<title>【自動自律実験】 Retinas, robots and rainforests: experts explain a year of remarkable science</title>
-<link>https://www.nature.com/articles/d41586-026-03860-z</link>
-<guid>19ae35631b1ee36f7391c8874813b59a8cde5e60394abc5a8641e4bafa60e76e</guid>
-<pubDate>2026-12-17</pubDate>
-<description>Highlights from News &amp; Views published in 2026.</description>
+<title>【Anthropic】 Introducing Claude Conjectures</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>edd25e6fd591402a14974f9b3929c5d3b31f532dfd1d8b906d630c4288468483</guid>
+<pubDate>Thu, 17 Dec 2026 20:10:13 GMT</pubDate>
+<description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/the-decision-accountability-gap-symbolic-oversight-theory-and-pivot-to-human-in-the-accountability-loop-hial/</link>
-<guid>f8133e5b7e60427fe9d7177e2036c55da218852a807a3b964a9f7f32c77a528a</guid>
-<pubDate>Thu, 17 Dec 2026 15:55:42 GMT</pubDate>
+<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
+<guid>57d5fcbfbc7068857e0808b82008a1150cccef5513f6297d01d08c2453b342c9</guid>
+<pubDate>Thu, 17 Dec 2026 20:10:17 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41586-026-11510-7</link>
-<guid>9591e596d827d81a66b389d2fe68fbcb5c621d661316ed332391e1530f67b3c1</guid>
-<pubDate>Thu, 17 Dec 2026 15:55:45 GMT</pubDate>
+<guid>92aa0a40684e5eacbf771d3556424ff46a6472f192624a9a4a7d1c97ebc7d1df</guid>
+<pubDate>Thu, 17 Dec 2026 20:10:19 GMT</pubDate>
 <description>Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift2. Here we introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply MedLog across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. MedLog records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance </description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-79653-9</link>
-<guid>6c30c1d3630fcd268e249b15e61e93d4300eab42add21a817e43d1a199218d5e</guid>
-<pubDate>Thu, 17 Dec 2026 15:55:48 GMT</pubDate>
+<guid>31650aad991b2391c2b1615c509547868d6bd2fd0b31450f15471a98cfd48e34</guid>
+<pubDate>Thu, 17 Dec 2026 20:10:24 GMT</pubDate>
 <description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
 </item>
 <item>
-<title>【U.S.】 Suggested Matches</title>
-<link>https://www.energy.gov/search?keywords=%22Genesis%20Mission%22</link>
-<guid>bf44d5ccd2433dbff7e5f207e18b50ea6170fdbdb18ec6a8e82499fe80524602</guid>
-<pubDate>Thu, 17 Dec 2026 15:56:02 GMT</pubDate>
-<description>… How AI is Accelerating America’s Environmental Cleanup Mission | The Hill Assistant Secretary Tim Walsh explains how … artificial intelligence and machine learning through its Genesis Mission to automate hazardous tasks, optimize operations, and …</description>
+<title>【U.S.】 Ancient Asteroid Offers Evidence of Chemical Precursors to Life</title>
+<link>https://public.govdelivery.com/accounts/USDOEOS/subscriber/new?topic_id=USDOEOS_204</link>
+<guid>b8d35d0caabd4c9636346cdeb47bb6c9186e87ee5646b8820e83fd45eb1f3fe7</guid>
+<pubDate>Thu, 17 Dec 2026 20:10:28 GMT</pubDate>
+<description>Office of Science Advisory Committee (SCAC) Contact SCAC: scac@doe.gov Mailing List: Click to subscribe Designated Federal Officer: Dr. Linda Horton Committee Manager: Katie Runkles The SCAC provides advice to DOE on a variety of complex scientific and technical issues that arise in the planning, management, and implementation of DOE’s Office of Science (SC) research programs. SCAC’s advice includes establishing research and facilities priorities; determining program balance among disciplines; and identifying opportunities for inter-laboratory collaboration, program integration, and industrial</description>
 </item>
 <item>
-<title>【Korea】 num txt file date</title>
-<link>https://www.msit.go.kr/eng/bbs/list.do?sCode=eng&amp;mPid=2&amp;mId=4</link>
-<guid>7d2002c1a6e4252dd7b9b9a3dabc837d9b4baf3c876a6a91f0f8ae404784b059</guid>
-<pubDate>Thu, 17 Dec 2026 15:56:12 GMT</pubDate>
-<description>Ministry of Science and ICT News &amp; Notice &gt; Press Releases</description>
-</item>
-<item>
-<title>【環境】 Even the ‘good guys’ of AI are locking in fossil fuels</title>
-<link>https://grist.org/?s=AI</link>
-<guid>ab6541a42652e56450240d9820e7c6ccad8b31631987b7f19704b39680089ba8</guid>
-<pubDate>Thu, 17 Dec 2026 15:56:22 GMT</pubDate>
-<description>Anthropic claims to be developing AI safely. Why doesn’t its own climate impact make the cut?</description>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>54b7a4b342c073fbeba5159a05b83a273e3c298f1da59e650d5789c3b7e332e4</guid>
+<pubDate>Thu, 17 Dec 2026 20:11:14 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
