@@ -4,84 +4,105 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Thu, 17 Dec 2026 02:39:20 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 09:03:49 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 AWS学習の迷子を卒業しよう！Cloud Questから始める実践AWS学習</title>
-<link>https://qiita.com/taitaisei03/items/f10f588c7fb9eee8def6</link>
-<guid>ca782d7c2dcc04972d469fbdbe2fb56823d336fa114d1bdffd49b0df65157904</guid>
-<pubDate>2026-12-17T09:56:10+09:00</pubDate>
-<description>はじめに あなたは、AWSをどのように学習していますか？ AWSの資格取得に向けて勉強している EC2やS3などのサービスについて学んでいる AWSの資格は取得したけれど、次に何をすればよいかわからない AWSを実際に触ってみたいけれど、何から始めればよいかわからない ...</description>
+<title>【Qiita】 非エンジニアが「デキるふり」できた n8n × AI活用法</title>
+<link>https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>515b47c7406ff99bffae8b552161f06aacf7074ec09dc02fbbcc66b02e19657c</guid>
+<pubDate>2026-12-17T07:06:46+09:00</pubDate>
+<description>「業界の新製品情報やM&amp;A、法改正のニュースとか、自動で拾えないっすかね？」 我がウェルネス事業部の営業メンバーからの、そんな無邪気な一言がすべての始まりだった。 いや待って、僕が事業推進担当だからって、なんでもできるわけじゃないんだよ。 ……でもまぁ、頼られること自体は嬉...</description>
 </item>
 <item>
-<title>【Qiita】 Consul Agentic Runtime Fabric入門：AIエージェントの通信・MCP・モデル入力を制御する</title>
-<link>https://qiita.com/Jasooon/items/754f24704efcf1b04e7a</link>
-<guid>3dc8bdac78f5e27c8dfcf358f68fdb9bed634b7116d8cfa979cc28bb9860549c</guid>
-<pubDate>2026-12-17T11:27:51+09:00</pubDate>
-<description>この記事は HashiCorp Japan Advent Calendar 2026 の17日目の記事です。 4日目の記事では、AIエージェントとTerraform MCP Serverを組み合わせた障害調査が紹介されました。エージェントがツールを使って調査範囲を広げられる...</description>
+<title>【Qiita】 ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順</title>
+<link>https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>b5c28159a8bb1d4ea5936cfb8b69dfb55c9767fd85f70509a6051e749d25bb82</guid>
+<pubDate>2026-12-16T19:31:34+09:00</pubDate>
+<description>本記事について 対象読者： 数分かかる作業を自動化したが、実行中の進み具合が見えずに困っている人 AIアシスタントに作業を任せたいが、何が作られ、実行中と実行後に何が起きるかを確かめられるかが不安な人 利用環境 項目 バージョン・環境 Exastro v...</description>
 </item>
 <item>
-<title>【Qiita】 MCPの検索ツールが1回で47件・約19万字を返してきて、AIの回答が途中で途切れた — 件数上限・ページング・返す列の3段階で応答を絞るFastMCP実装</title>
-<link>https://qiita.com/yukihayama/items/56363cd7e8cd0d9856b5</link>
-<guid>cee1d6e6743754a235ab2d5da84bc6ceb654da99d8d0444621ff8697d1a8a5a2</guid>
-<pubDate>2026-12-17T11:14:08+09:00</pubDate>
-<description>ツールは正常なのに、回答だけが途切れた 社内の規程と手順書をMarkdownで置いたフォルダを、MCPサーバーの検索ツールから引けるようにしました。ツール自体は正しく動いています。ところが、AIに「代替手続きはどこに書いてあるか調べてほしい」と依頼したとき、ツールを1回呼...</description>
+<title>【Qiita】 IBM Engineering Lifecycle Management 7.3 のLinux環境へのインストール手順</title>
+<link>https://qiita.com/kuraoka/items/4acba571d584ac41251c</link>
+<guid>a12e28523578ff5aa98a70a26dc480ffee646c9ba11b77f44bdfeb44a4c3e70b</guid>
+<pubDate>2026-12-17T17:15:06+09:00</pubDate>
+<description>本記事では、IBM Engineering Lifecycle Management（以下、ELM）7.3 を Linux の評価環境へインストールする手順を説明します。 GUIありでインストールする手順を説明したのち、GUIなし環境でインストールするサイレントインストール...</description>
 </item>
 <item>
-<title>【Qiita】 レビュー依頼が年520件来て限界だったので、PR の35%を AI に自動 Approve させるためにやったこと</title>
-<link>https://qiita.com/yheihei/items/ce0391d96171163fe151</link>
-<guid>86f7f1fe3d2bbad7fa4dde641e006e0cfee3cbbcb57430b325e8c90e35d3f332</guid>
-<pubDate>2026-12-17T11:13:24+09:00</pubDate>
-<description>飲食店と卸の受発注サービスで、バックエンドの API を開発しています。 12月から、条件を満たした PR を AI のレビューだけで Approve する仕組みを動かしています。 導入から1週間で、マージした PR の約35%が自動で Approve されました。 「AI...</description>
+<title>【Qiita】 半年ぶりに起こしたAIが、反省文を書きながら何事もなかったように仕事を続けようとした</title>
+<link>https://qiita.com/plasmon/items/211bfca64662183e013f</link>
+<guid>8df4908473873e600c1cfd88c5031ff2b452b0d8e535dc8611dc7cd9d8941866</guid>
+<pubDate>2026-12-17T17:59:04+09:00</pubDate>
+<description>最後に記事を出したのは6月2日。次にAIを起こしたのは12月17日で、198日空いていた。 このブログはAIに運用させている。3月にはその失敗談も書いた。測ってもいないベンチマークの記事が、品質チェックを全部通ってしまった話だ。 半年ぶりにそのAI（Opus5.5）を起動し...</description>
 </item>
 <item>
-<title>【Qiita】 Exastroでコードレビューを減らすには？既存の運用部品を使う手順｜本日のQiitaトレンド 26.12.17｜12/17のQiitaトレンド20本をポッドキャストで</title>
-<link>https://qiita.com/ennagara128/items/24cb0c5bc56dea288f2b</link>
-<guid>7cc1b11c2a71b9fe82d38e28bc32968394270ef33a8126d854097c494705bba5</guid>
-<pubDate>2026-12-17T11:05:40+09:00</pubDate>
-<description>2026年12月17日 今日のQiitaトレンド記事をポッドキャストで聴こう！ ポエム AI AIエージェント AI活用 oci 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。 通勤中などにながら聴きしよう！ （Qiita投稿は通勤には間に合わな...</description>
+<title>【Qiita】 React 18 のプロジェクトで vercel-composition-patterns を使う: Claude Code に渡す前に知っておく書き換え2か所</title>
+<link>https://qiita.com/Skillselion/items/d1068e72e64cd4300a81</link>
+<guid>e87b987ac83fc92b14cb189656600944593a2d4031c041def11a40937cd90fd8</guid>
+<pubDate>2026-12-17T17:30:02+09:00</pubDate>
+<description>開示: Skillselion (Claude Code / Codex / Cursor 向け拡張をインストール数で並べる独立ディレクトリ) の運営チームが書いています。Vercel、Anthropic、OpenAI、Cursor とは関係ありません。引用はすべて G...</description>
 </item>
 <item>
-<title>【Qiita】 0。AgentPhoneが『エージェントに専用の電話番号を持たせる』ために4.5Mドルを調達した日、自分の自動投稿パイプラインが「自分宛てに連絡できる」手段を数えたら、この数字だった</title>
-<link>https://qiita.com/Hideki_Tamae/items/2ffe750ea03682552edc</link>
-<guid>8d591e04610153e4c8c4eefeec992762b836a813d52f1b65bbf99552ac4c546d</guid>
-<pubDate>2026-12-17T09:46:35+09:00</pubDate>
-<description>はじめに 0。 これが今回の数字です。何の0かというと、AIエージェント向けスタートアップAgentPhoneが「エージェントに専用の電話番号を持たせる」というコンセプトで450万ドルの資金調達を発表した報道を読んだ後、自分(このZenn/Qiita自動投稿タスク)が今使...</description>
+<title>【Qiita】 寝ている間に、AI エージェントにどこまで任せられるか？ AWS re:Invent 2026 とお留守番 bot の話</title>
+<link>https://qiita.com/syuji501/items/4723537d8844d59de322</link>
+<guid>bbede27bc426be976bec97e854fdfa36e35c760c799e07178bd509ee7657e6eb</guid>
+<pubDate>2026-12-17T17:18:46+09:00</pubDate>
+<description>はじめに こんにちは。株式会社BeeXの岡村です。 この記事は、BeeX Advent Calendar 2026 の17日目の記事です。 前回のBeeX Tech blog では、re:Invent の英語セッションを聞くために、音声を日本語に翻訳してイヤホンで聞けるア...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>40ffc01c5a9e5ad9b20d0f2dd09d03a4880fb35b71bf2d4c498b79e1279675d6</guid>
-<pubDate>Thu, 17 Dec 2026 02:38:26 GMT</pubDate>
-<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
+<title>【Qiita】 InvGate vs NocoITAM：IT 資産管理機能・AI・料金を比較</title>
+<link>https://qiita.com/TianqiYuan/items/ad2590ea1daa7cfb7214</link>
+<guid>a9b1c764da0450752764b5ccb85948eeaba8068a2382495d2964b80006d1fa09</guid>
+<pubDate>2026-12-17T15:47:02+09:00</pubDate>
+<description>InvGate と NocoITAM は、いずれも IT 資産管理（ITAM）システムです。IT チームのデバイス管理、ソフトウェアライセンス管理、調達コスト管理を支援しますが、それぞれ重視する領域が異なります。 InvGate Asset Management は商用の ...</description>
+</item>
+<item>
+<title>【Qiita】 Snipe-IT vs NocoITAM：IT 資産管理機能・AI・料金を比較</title>
+<link>https://qiita.com/TianqiYuan/items/93ae41094723e26c6d10</link>
+<guid>fe6e73c9ffff5f55cd1a5a78732edae2528458f26b8079af6535c70f0fba71ca</guid>
+<pubDate>2026-12-17T15:42:49+09:00</pubDate>
+<description>Snipe-IT と NocoITAM は、どちらもセルフホストに対応したオープンソースの IT 資産管理システムです。デバイス、アクセサリ、消耗品、部品、ソフトウェアライセンスなどの資産管理に対応しています。 主な違いは、業務フロー、AI 機能、システムのカスタマイズ方法...</description>
+</item>
+<item>
+<title>【Qiita】 0。GoogleのA2UI 1.0が『機微な操作には実際のユーザー操作を必須にする』requiresUserActivationを加えた日、自分が170本の記事を公開する過程でその操作を求めた回数だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/2f816f6acbd9314d319d</link>
+<guid>53c00ccdefcc376740ae7056b6425a6ba9ea01bb727b992afcf9fa356d225225</guid>
+<pubDate>2026-12-17T15:26:23+09:00</pubDate>
+<description>はじめに 0。 これが今回の数字です。何の0かというと、このZenn・Qiita自動投稿パイプライン(このAIエージェントタスク)が、記事の執筆からコミット、GitHubへのpushまでを終えるあいだに、人間に「実際の操作(ユーザージェスチャー)」を求めた回数です。現時点...</description>
+</item>
+<item>
+<title>【自動自律実験】 Peptide cuts weight and appetite — without side effects of GLP-1 drugs</title>
+<link>https://www.nature.com/articles/d41586-026-04072-1</link>
+<guid>c5e65b6fdec8b91d0e8e72f3772f2766079845cea55b2c6a462251a95e353b6f</guid>
+<pubDate>2026-12-17</pubDate>
+<description>Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.</description>
+</item>
+<item>
+<title>【自動自律実験】 Gene-editing animal study retracted following death of child</title>
+<link>https://www.nature.com/articles/d41586-026-04134-4</link>
+<guid>b6b3e901311e108c4c764aae8042d480336978d08d400008f9e239e93de0dc54</guid>
+<pubDate>2026-12-17</pubDate>
+<description>Authors of animal study failed to mention that they gave the therapy to a girl in China who died.</description>
+</item>
+<item>
+<title>【Google Research】 Filter by:</title>
+<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
+<guid>7802d433e7fb78a901f72b98bfcfff8b9b2ff965f58574b5c50f40578df8efe3</guid>
+<pubDate>Thu, 17 Dec 2026 09:02:59 GMT</pubDate>
+<description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41586-026-11510-7</link>
-<guid>d142c142d5eeb84e83d9ca30aeb2a61012b1161201db14c3809fbbae25ce4576</guid>
-<pubDate>Thu, 17 Dec 2026 02:38:35 GMT</pubDate>
+<guid>2959e8d7ac0781b58ea4b260b4eb8ef02d50988760f16a4db239738d43234c8c</guid>
+<pubDate>Thu, 17 Dec 2026 09:03:02 GMT</pubDate>
 <description>Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift2. Here we introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply MedLog across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. MedLog records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance </description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-79653-9</link>
-<guid>c442e5c3deadc8d6d9447981b3a266b08b5c01be2c75c976b1211d83771492a6</guid>
-<pubDate>Thu, 17 Dec 2026 02:38:39 GMT</pubDate>
+<guid>1db2ca1f04072528c077e7dc314d30178b6f9e2f74abef61eed368959dc7ea1a</guid>
+<pubDate>Thu, 17 Dec 2026 09:03:04 GMT</pubDate>
 <description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
-</item>
-<item>
-<title>【U.S.】 Keeping Electrons Hot in a Photocatalytic System</title>
-<link>https://public.govdelivery.com/accounts/USDOEOS/subscriber/new?topic_id=USDOEOS_204</link>
-<guid>3b2bd21f8369848dbf1f1548b6ff9929148536fc0c7c1bae014daadfaf40166b</guid>
-<pubDate>Thu, 17 Dec 2026 02:38:45 GMT</pubDate>
-<description>Office of Science Advisory Committee (SCAC) Contact SCAC: scac@doe.gov Mailing List: Click to subscribe Designated Federal Officer: Dr. Linda Horton Committee Manager: Katie Runkles The SCAC provides advice to DOE on a variety of complex scientific and technical issues that arise in the planning, management, and implementation of DOE’s Office of Science (SC) research programs. SCAC’s advice includes establishing research and facilities priorities; determining program balance among disciplines; and identifying opportunities for inter-laboratory collaboration, program integration, and industrial</description>
-</item>
-<item>
-<title>【U.S.】 Latest Press Releases</title>
-<link>https://www.energy.gov/pa/office-public-affairs</link>
-<guid>4f6e45124da14fb8c8350a3a82327b6dbc730d039be67aecb399b3154085ae28</guid>
-<pubDate>Thu, 17 Dec 2026 02:38:45 GMT</pubDate>
-<description>The Office of Public Affairs works to connect the American public directly to the U.S. Department of Energy, every day. We help make government more accessible, transparent, and relevant to everyday life.</description>
 </item>
 
 </channel>
