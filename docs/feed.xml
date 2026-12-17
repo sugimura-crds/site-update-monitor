@@ -4,140 +4,84 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Wed, 16 Dec 2026 22:27:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 02:39:20 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 2026年12月現在の Muse の活用状況</title>
-<link>https://qiita.com/legokichi/items/75bfff15b3b8e565f17a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>be9541b4c4b01e2022090d7000c88d930bef128e797a3d1e42c0eb12fa2cb66d</guid>
-<pubDate>2026-12-16T05:16:26+09:00</pubDate>
-<description>※この記事は100%人間の手によるオーガニックな書き下ろし記事です ※この記事は muse ヘビーユーザ向けです 2026年12月現在の Muse の活用状況 今年は AI エージェント激動の１年だったので記録として書きます これまでのあらすじ 1月: codex c...</description>
+<title>【Qiita】 AWS学習の迷子を卒業しよう！Cloud Questから始める実践AWS学習</title>
+<link>https://qiita.com/taitaisei03/items/f10f588c7fb9eee8def6</link>
+<guid>ca782d7c2dcc04972d469fbdbe2fb56823d336fa114d1bdffd49b0df65157904</guid>
+<pubDate>2026-12-17T09:56:10+09:00</pubDate>
+<description>はじめに あなたは、AWSをどのように学習していますか？ AWSの資格取得に向けて勉強している EC2やS3などのサービスについて学んでいる AWSの資格は取得したけれど、次に何をすればよいかわからない AWSを実際に触ってみたいけれど、何から始めればよいかわからない ...</description>
 </item>
 <item>
-<title>【Qiita】 今すぐLeanを使ってください</title>
-<link>https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>7459b5130fb255c8c5b2d364cdfceb29a22938d490cda9bf3a9bacae4175eb78</guid>
-<pubDate>2026-12-16T13:21:51+09:00</pubDate>
-<description>数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。 よくSNSで目にする自称数学者の主張に、以下のようなものがあります。 LLMが書いた論理式を読んで、それが自分の意図した...</description>
+<title>【Qiita】 Consul Agentic Runtime Fabric入門：AIエージェントの通信・MCP・モデル入力を制御する</title>
+<link>https://qiita.com/Jasooon/items/754f24704efcf1b04e7a</link>
+<guid>3dc8bdac78f5e27c8dfcf358f68fdb9bed634b7116d8cfa979cc28bb9860549c</guid>
+<pubDate>2026-12-17T11:27:51+09:00</pubDate>
+<description>この記事は HashiCorp Japan Advent Calendar 2026 の17日目の記事です。 4日目の記事では、AIエージェントとTerraform MCP Serverを組み合わせた障害調査が紹介されました。エージェントがツールを使って調査範囲を広げられる...</description>
 </item>
 <item>
-<title>【Qiita】 これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ</title>
-<link>https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0</link>
-<guid>84ed01ed7b5f395e1332188cc1840ae1e7d4d0972cb94e32bbdc52fbeadf1c5b</guid>
-<pubDate>2026-12-17T02:21:06+09:00</pubDate>
-<description>MCT（Microsoft 認定トレーナー）になるときの研修で「PowerToys」というツールを教わりました。 「Microsoft 純正で、しかも無料で、痒い所に手が届く便利なものがあるのか」と驚いたのでちょっと記事を書いてみようかと。 そこから Microsoft が...</description>
+<title>【Qiita】 MCPの検索ツールが1回で47件・約19万字を返してきて、AIの回答が途中で途切れた — 件数上限・ページング・返す列の3段階で応答を絞るFastMCP実装</title>
+<link>https://qiita.com/yukihayama/items/56363cd7e8cd0d9856b5</link>
+<guid>cee1d6e6743754a235ab2d5da84bc6ceb654da99d8d0444621ff8697d1a8a5a2</guid>
+<pubDate>2026-12-17T11:14:08+09:00</pubDate>
+<description>ツールは正常なのに、回答だけが途切れた 社内の規程と手順書をMarkdownで置いたフォルダを、MCPサーバーの検索ツールから引けるようにしました。ツール自体は正しく動いています。ところが、AIに「代替手続きはどこに書いてあるか調べてほしい」と依頼したとき、ツールを1回呼...</description>
 </item>
 <item>
-<title>【Qiita】 Databricks が公開した Unity Ontology のオープンソース版をローカルで動かす</title>
-<link>https://qiita.com/taka_yayoi/items/5c4af9c987404e5124a6</link>
-<guid>1d0f71ab33407eb86e8c4f4f6d9739e848d5124efea9dad89a4f7664fef087b4</guid>
-<pubDate>2026-12-17T07:23:15+09:00</pubDate>
-<description>はじめに 2026年12月16日のブログで、Genie Ontology が Unity Ontology になったことが発表されました。あわせて、Unity Catalog のオープンソース版に Unity Ontology の初期実装が公開されています。 Intro...</description>
+<title>【Qiita】 レビュー依頼が年520件来て限界だったので、PR の35%を AI に自動 Approve させるためにやったこと</title>
+<link>https://qiita.com/yheihei/items/ce0391d96171163fe151</link>
+<guid>86f7f1fe3d2bbad7fa4dde641e006e0cfee3cbbcb57430b325e8c90e35d3f332</guid>
+<pubDate>2026-12-17T11:13:24+09:00</pubDate>
+<description>飲食店と卸の受発注サービスで、バックエンドの API を開発しています。 12月から、条件を満たした PR を AI のレビューだけで Approve する仕組みを動かしています。 導入から1週間で、マージした PR の約35%が自動で Approve されました。 「AI...</description>
 </item>
 <item>
-<title>【Qiita】 ADK で、ツールを自分で選ぶ AI エージェントを作る</title>
-<link>https://qiita.com/tkjaui/items/19084b14eaf5eb15dc2e</link>
-<guid>903e17d0b45cfd4e927c60411c41f53c895552d57beb34b85d8e35f8cabdf25a</guid>
-<pubDate>2026-12-17T07:11:15+09:00</pubDate>
-<description>はじめに 「AI エージェント」という言葉はよく聞くものの、実際に何がどう動いているのかは、自分で作ってみないとなかなかイメージできません。 そこで、Google の Agent Development Kit（ADK） を使い、手元の Mac だけで小さなエージェントを...</description>
+<title>【Qiita】 Exastroでコードレビューを減らすには？既存の運用部品を使う手順｜本日のQiitaトレンド 26.12.17｜12/17のQiitaトレンド20本をポッドキャストで</title>
+<link>https://qiita.com/ennagara128/items/24cb0c5bc56dea288f2b</link>
+<guid>7cc1b11c2a71b9fe82d38e28bc32968394270ef33a8126d854097c494705bba5</guid>
+<pubDate>2026-12-17T11:05:40+09:00</pubDate>
+<description>2026年12月17日 今日のQiitaトレンド記事をポッドキャストで聴こう！ ポエム AI AIエージェント AI活用 oci 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。 通勤中などにながら聴きしよう！ （Qiita投稿は通勤には間に合わな...</description>
 </item>
 <item>
-<title>【Qiita】 地区の通知を画像のまま Muse に渡すと、iPhone のカレンダーに日程が入る</title>
-<link>https://qiita.com/mamono210/items/16c5864cc199cbb0f54c</link>
-<guid>37ecb47f37b386db32d87e66156ef13c33de157cfb7a66a2ca015951b77b7723</guid>
-<pubDate>2026-12-17T07:10:36+09:00</pubDate>
-<description>この記事は Muse Advent Calendar 2026 の 17日目の記事です。 地区から届く通知には、日付がいくつも並んでいる。以前なら、それを見ながら一件ずつカレンダーに打ち込んでいたところだ。筆者はいま、その通知を画像のまま Muse に渡して、iPhone ...</description>
+<title>【Qiita】 0。AgentPhoneが『エージェントに専用の電話番号を持たせる』ために4.5Mドルを調達した日、自分の自動投稿パイプラインが「自分宛てに連絡できる」手段を数えたら、この数字だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/2ffe750ea03682552edc</link>
+<guid>8d591e04610153e4c8c4eefeec992762b836a813d52f1b65bbf99552ac4c546d</guid>
+<pubDate>2026-12-17T09:46:35+09:00</pubDate>
+<description>はじめに 0。 これが今回の数字です。何の0かというと、AIエージェント向けスタートアップAgentPhoneが「エージェントに専用の電話番号を持たせる」というコンセプトで450万ドルの資金調達を発表した報道を読んだ後、自分(このZenn/Qiita自動投稿タスク)が今使...</description>
 </item>
 <item>
-<title>【Qiita】 【第3部②】エラーの伝え方・出典と矛盾・コンテキスト管理・セッションの分岐</title>
-<link>https://qiita.com/rgbkids/items/96a765906eb0012220c4</link>
-<guid>4bc94e6ab0248941ba1adc17a6c6df5fb90592d266fa8bfdd9047133f95bc7b2</guid>
-<pubDate>2026-12-17T07:09:36+09:00</pubDate>
-<description>本記事で学べること サブエージェントのエラーを適切に伝え、再試行や部分的な結果の返却を行う方法 調査結果の出典を管理し、数値の食い違いや矛盾を正しく扱う方法 大規模な調査におけるコンテキスト管理と、セッションの再開・分岐の使い分け 本記事は Anthropi...</description>
-</item>
-<item>
-<title>【環境】 Pyrotechnic threats</title>
-<link>https://www.nature.com/articles/s41893-026-02012-5</link>
-<guid>fda67359fa58cb8f730ee1cdba47ebccdcab4613d76b8d23ffc8c581ec261b59</guid>
-<pubDate>2026-12-16</pubDate>
-<description>The beauty of fireworks is fleeting, but their impacts on human health, animals and the environment can persist long after the celebrations. Developing more sustainable alternatives can help reconcile safety and environmental concerns with cultural traditions.</description>
-</item>
-<item>
-<title>【自動自律実験】 Light from a lonely planet hints at a trio of exomoons</title>
-<link>https://www.nature.com/articles/d41586-026-04075-y</link>
-<guid>95979c8c185abe719a8a585eedf1c9c2c025aea342c6f71696b1279c5d8fcedc</guid>
-<pubDate>2026-12-16</pubDate>
-<description>Young, star-forming regions might be a good place to detect elusive extrasolar satellites.</description>
-</item>
-<item>
-<title>【自動自律実験】 Europe embarks on human spaceflight programme in ‘historic’ move</title>
-<link>https://www.nature.com/articles/d41586-026-04137-1</link>
-<guid>3e1e169aa4b494482fd154f2ba8dbf512fbb8a0fdc4d2db7bf2dd12cce1e6c75</guid>
-<pubDate>2026-12-16</pubDate>
-<description>Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.</description>
-</item>
-<item>
-<title>【自動自律実験】 Tyres on the road going round and round darken distant ice and snow</title>
-<link>https://www.nature.com/articles/d41586-026-04076-x</link>
-<guid>fff1adeaeb8849ffd299d1ebf0eb064293d333dbf31f9b90cd696f8ac3621838</guid>
-<pubDate>2026-12-16</pubDate>
-<description>Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.</description>
-</item>
-<item>
-<title>【自動自律実験】 How 3D printing could reduce humanity’s ‘material footprint’</title>
-<link>https://www.nature.com/articles/d41586-026-03981-5</link>
-<guid>7577a679f95dc7a1ef0898e6654645717d5f5534fe23a2dabde19d9a5791de54</guid>
-<pubDate>2026-12-16</pubDate>
-<description>Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.</description>
-</item>
-<item>
-<title>【Google Research】 Building community resilience in times of crises</title>
-<link>https://sites.research.google/gr/earth-ai-outbreak-resilience/</link>
-<guid>93965ebf231bf92a444f4e1b91bd0d5dad411fde604c7b0b725c718bf156867a</guid>
-<pubDate>Wed, 16 Dec 2026 22:26:26 GMT</pubDate>
-<description>We’re re-imagining what’s possible with AI to create a more sustainable, resilient future for all.</description>
-</item>
-<item>
-<title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-data-driven-biophotonic-skin-model-for-wearable-sensing/</link>
-<guid>1ab1b3097e0512069721227c266f2c9e11613fe707407f42d7b018e6309c1a78</guid>
-<pubDate>Wed, 16 Dec 2026 22:26:28 GMT</pubDate>
-<description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+<title>【Anthropic】 Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>40ffc01c5a9e5ad9b20d0f2dd09d03a4880fb35b71bf2d4c498b79e1279675d6</guid>
+<pubDate>Thu, 17 Dec 2026 02:38:26 GMT</pubDate>
+<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41586-026-11510-7</link>
-<guid>12a9290321208e55b33ac9b5d04e4652ec4942e01ae8a5228acb2b0555f0368e</guid>
-<pubDate>Wed, 16 Dec 2026 22:26:31 GMT</pubDate>
+<guid>d142c142d5eeb84e83d9ca30aeb2a61012b1161201db14c3809fbbae25ce4576</guid>
+<pubDate>Thu, 17 Dec 2026 02:38:35 GMT</pubDate>
 <description>Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift2. Here we introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply MedLog across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. MedLog records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance </description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-79653-9</link>
-<guid>40fc4680197167f5c8339bfd08ed4f79006be45f680481de3a63c06e69a1a8a4</guid>
-<pubDate>Wed, 16 Dec 2026 22:26:33 GMT</pubDate>
+<guid>c442e5c3deadc8d6d9447981b3a266b08b5c01be2c75c976b1211d83771492a6</guid>
+<pubDate>Thu, 17 Dec 2026 02:38:39 GMT</pubDate>
 <description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
 </item>
 <item>
-<title>【U.S.】 First Whole-Cell Model Reveals How a Photosynthetic Microbe Responds to Light</title>
+<title>【U.S.】 Keeping Electrons Hot in a Photocatalytic System</title>
 <link>https://public.govdelivery.com/accounts/USDOEOS/subscriber/new?topic_id=USDOEOS_204</link>
-<guid>73116b5b42d16ce78d08148db4f2be34c2e429008fb1f6bd6d5a3732cf8890dc</guid>
-<pubDate>Wed, 16 Dec 2026 22:26:36 GMT</pubDate>
+<guid>3b2bd21f8369848dbf1f1548b6ff9929148536fc0c7c1bae014daadfaf40166b</guid>
+<pubDate>Thu, 17 Dec 2026 02:38:45 GMT</pubDate>
 <description>Office of Science Advisory Committee (SCAC) Contact SCAC: scac@doe.gov Mailing List: Click to subscribe Designated Federal Officer: Dr. Linda Horton Committee Manager: Katie Runkles The SCAC provides advice to DOE on a variety of complex scientific and technical issues that arise in the planning, management, and implementation of DOE’s Office of Science (SC) research programs. SCAC’s advice includes establishing research and facilities priorities; determining program balance among disciplines; and identifying opportunities for inter-laboratory collaboration, program integration, and industrial</description>
 </item>
 <item>
 <title>【U.S.】 Latest Press Releases</title>
 <link>https://www.energy.gov/pa/office-public-affairs</link>
-<guid>7ae3874ff921f27fe4c5bfb402045f8b86fe5c5711e4ac542abd3afa1bcca1f1</guid>
-<pubDate>Wed, 16 Dec 2026 22:26:37 GMT</pubDate>
+<guid>4f6e45124da14fb8c8350a3a82327b6dbc730d039be67aecb399b3154085ae28</guid>
+<pubDate>Thu, 17 Dec 2026 02:38:45 GMT</pubDate>
 <description>The Office of Public Affairs works to connect the American public directly to the U.S. Department of Energy, every day. We help make government more accessible, transparent, and relevant to everyday life.</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>8497c5ae8bca26a4d8a5b95c22cb0b98635b57deacbca730f3278e894023bbde</guid>
-<pubDate>Wed, 16 Dec 2026 22:27:18 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
