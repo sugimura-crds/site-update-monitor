@@ -4,84 +4,112 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Thu, 17 Dec 2026 23:44:37 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 03:14:25 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
-<link>https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>dd0fe9f0ef3b64194ddc8a4f9a9ed7826aaa9457db3d32b8a577e64b56c46fb6</guid>
-<pubDate>2026-12-17T07:07:30+09:00</pubDate>
-<description>はじめに 正直、障害対応の手順書（Runbook）を書くのが苦手です。 障害が起きているときは、目の前の切り分けで手いっぱいです。 収まったら収まったで「あとでまとめよう」と思って、そのままになります。 （そして次に同じ障害が起きたとき、過去の自分のメッセージを掘り返すこ...</description>
+<title>【Qiita】 IBM Cloud CISのWAFルールを更新日でフィルタリングする方法</title>
+<link>https://qiita.com/shiyasu/items/6018347fdc6ff43195c4</link>
+<guid>09f6dd942e2b68b5c29fa3fb9460b3f6bd5651b95261ae5b80b23aa98f365037</guid>
+<pubDate>2026-12-18T11:29:07+09:00</pubDate>
+<description>1. はじめに Cloudflare / IBM Cloud CISのWAFルールは、昨今、セキュリティ対策の強化を目的として頻繁に更新されている。 しかし、IBM Cloud CISのGUIから更新されたルールを特定するのは意外と手間がかかる。というのも、更新されたルー...</description>
 </item>
 <item>
-<title>【Qiita】 ヘルシープログラマで振り返るエンジニアの健康習慣</title>
-<link>https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>18632a5b4ee7aa93038ba619824ddeea2481c5401d19b78d59f589632b33a4b1</guid>
-<pubDate>2026-12-17T07:05:23+09:00</pubDate>
-<description>エンジニアの仕事は、1日の大半を座って画面を見て過ごします。最近はAIにコードを書かせる場面も増えました。手は楽になった一方で、生成された差分を読み続けたり、エージェントの出力を待ちながら座り続けたりする時間はむしろ長くなっています。体に負担がかかる仕事だと分かっていても、...</description>
+<title>【Qiita】 Microsoft Agent Framework のマルチエージェントデザインパターンを Copilot Studio でどこまで組めるか検証してみた</title>
+<link>https://qiita.com/katohiro_fi/items/498ddba770ccae513148</link>
+<guid>03eca50566e8a0b594439cc2a1b645c6dab6b4b2f159f9b9a94b1bd535547b9a</guid>
+<pubDate>2026-12-18T11:22:15+09:00</pubDate>
+<description>サマリー（忙しい人向け） Microsoft Agent Framework（以下、MAF）のマルチエージェントのパターンをCopilot Studio でどこまで組めるかを実機で確かめました。 MAF のオーケストレーションは Sequential、Concurren...</description>
 </item>
 <item>
-<title>【Qiita】 音声通話文字起こし最前線 〜Amazon Connectの通話内容を文字起こし&amp;要約した精度を検証してみた〜</title>
-<link>https://qiita.com/kamayan57/items/6517cf93bf9ebd33f8b7</link>
-<guid>df6325b14af8426db5a6c4f87c0cc6c4291a12f1ce0dac0bc2af1048d1a83a28</guid>
-<pubDate>2026-12-18T07:07:43+09:00</pubDate>
-<description>電話で話した内容を文字起こししてくれて、しかも内容をまとめて要約まで自動でやってくれたら便利なのに。 お仕事で電話を使う機会の多い方、コールセンターで勤務されている方などは、そういったリクエストをお持ちの方もきっと多いでしょう。 AWSのAmazon Connect Cus...</description>
+<title>【Qiita】 登録不要でブラウザだけで動く IBM i 学習ラボを IBM Bob と作った</title>
+<link>https://qiita.com/takumiida1/items/edc0824b197672e0909e</link>
+<guid>0f54cc123a376f58f56e88d9ba23cb30ca538cc3766360547c2b55ca1bc9e49c</guid>
+<pubDate>2026-12-18T07:04:28+09:00</pubDate>
+<description>Summary IBM i の基本的な動かし方や使われ方を学ぶため、IBM i の経験がほぼない筆者が IBM Bob と対話しながら、CL・SQL・COBOL/RPG を50問のハンズオンで練習できる静的 Web アプリを作った 無料の公開 IBM i サーバー ...</description>
 </item>
 <item>
-<title>【Qiita】 Spec Kit × GitLabでチームでの仕様駆動開発フローを考えてみた</title>
-<link>https://qiita.com/somk_2301/items/cc8a60aabc87e4ba566b</link>
-<guid>a25709bbd452c0ff20dfb223d79f397ef07c8c2f9009cf578d3c32c04f8efb7d</guid>
-<pubDate>2026-12-18T07:09:35+09:00</pubDate>
-<description>はじめに AIコーディングツールの普及に伴い、実装前に仕様を固めてからコードを生成する「仕様駆動開発」が注目されるようになっています。代表的なツールとしてSpec KitやOpenSpecなどがあり、これらを利用することで、いわゆるバイブコーディングと比べて、より開発者の...</description>
+<title>【Qiita】 Cloudflareのsecurity-audit-skillを読み解く――コーディングエージェントを「監査チーム」に変える多段階ワークフローと、その限界</title>
+<link>https://qiita.com/nebourocket/items/f73f1df3fc65e76572bf</link>
+<guid>c66e6f03b37fc944afb0b9d60a4285abbaf3b06089a41862847b204614d1cd47</guid>
+<pubDate>2026-12-18T12:09:39+09:00</pubDate>
+<description>なお、本記事の数値や仕様は執筆時点（2026-12-18）に確認したもので、リポジトリの更新により変わる可能性があります。導入の際は、最新のREADMEと SKILL.md を必ず確認してください。特にコストや所要時間、対応ハーネスの状況は変化が速い部分だと思います。 ※本...</description>
 </item>
 <item>
-<title>【Qiita】 Amazon Bedrock AgentCore CLI でお出かけ提案エージェントを構築・デプロイする実践記</title>
-<link>https://qiita.com/hinata_qiita/items/2fc3a18a53b91fdc754d</link>
-<guid>f3bd5e59329d5d1d7c23a8c74179405885aff92d492d8e7454edc15fc106dbb2</guid>
-<pubDate>2026-12-18T07:26:37+09:00</pubDate>
-<description>目次 はじめに Amazon Bedrock AgentCore とは？（今回の構成要素） 1. AgentCore CLI のセットアップとプロジェクト構成 2. 事前準備：Claude モデルのユースケース申請と推論プロファイル指定 3. AgentCore Mem...</description>
+<title>【Qiita】 【Day 28】AI エージェントの失敗談：6つの失敗を障害報告書の形で振り返る</title>
+<link>https://qiita.com/FPT_Oshima/items/2e6583ac8075d07be281</link>
+<guid>5d6f9852c9e3f96c489771722befb213e8f9d382d48225a09c62369d21d06fd1</guid>
+<pubDate>2026-12-18T12:09:26+09:00</pubDate>
+<description>連載「インフラ一筋23年、ソフトウェア開発は専門外だった私が Claude Code で社内業務を“自動運転”にするまで」第28回 〜 show run は指が覚えているのに、Linux と Python には苦手意識しかないエンジニアの40日間 〜 AI エージェ...</description>
 </item>
 <item>
-<title>【Qiita】 【2026年12月総まとめ①】今のGeminiアプリで何ができる？新「Geminiエージェント」「次世代Gemini Live」「スキル」日本対応マップとAntigravityとの使い分け</title>
-<link>https://qiita.com/Pulsar-K/items/0087384bf095e0945ec4</link>
-<guid>d6b7cbb4831b3b042cd217b82d30e3b5d7edc40b48bade855da671d2586a7512</guid>
-<pubDate>2026-12-18T07:25:19+09:00</pubDate>
-<description>この記事は Gemini &amp; Antigravity Advent Calendar 2026 の参加記事です🎄✨ 2026年12月中旬、Google の Gemini アプリ（Web・スマホ・デスクトップ）に怒涛の大型アップデートが連続投下されました。 X（旧Twitt...</description>
+<title>【Qiita】 AIチーム駆動開発：AIを開発リーダーに任命してみた</title>
+<link>https://qiita.com/goataka/items/bd385374905fe88d0ce2</link>
+<guid>f2ec5d0c2caaac35529091fdddf1d736d0bccd254fd16f87a69dce2d2f753dfd</guid>
+<pubDate>2026-12-18T11:47:29+09:00</pubDate>
+<description>「あなたは開発チームのリーダーです」というやり取りで今回の試みは始めました。 はじめに AIにより速くなった実装に対し、人間のレビューがボトルネックと言われ、いろいろな試みが行われています。 しかし、多くの試みは基本的に人間がサイクルの中にいる前提であり、人間がいる限り制...</description>
 </item>
 <item>
-<title>【Qiita】 AIレビューの記事を書いた直後に、自分がスマホ時代の「ガラケー派」になりかけていると気づいた話</title>
-<link>https://qiita.com/nobu34/items/f68bcbe92538a3a1f92b</link>
-<guid>8d7b4c431c78f0f121d067f73dc2ffb25285eaec284ed128e07857858af0d244</guid>
-<pubDate>2026-12-18T07:13:12+09:00</pubDate>
-<description>記事を書き終えて、ほくほくしていた私 先日、AIが書いたコードに人間のレビューは必要なのかという記事を書きました。 Microsoft、Anthropic、Metaの事例を調べて、「低リスクなUIやE2Eテストなら、AIレビューのみでも任せられるかも。でも基本は、まだ人間...</description>
+<title>【Qiita】 【AIエージェントで3Dモデル編集を自動化】SolidCraft × Jan連携による次世代ワークフロー</title>
+<link>https://qiita.com/mc-hat/items/00b18f39012c4912a7d8</link>
+<guid>fd0cfdd2eb28b41e3cb6ac8b2e46db9ab0e34f7462ba3509d1b3212e781d4096</guid>
+<pubDate>2026-12-18T11:44:21+09:00</pubDate>
+<description>こんにちは、mc-hatです。 前回は「PhotoCraft」を用いた画像編集の自動化について解説しました。今回は、ArtCraftのアプリケーションの一つであるSolidCraft(3次元CADアプリ)とAIを連携させ、3Dモデルの操作の自動化などを行う方法について解説し...</description>
 </item>
 <item>
-<title>【Qiita】 「AIは下書きまで、公開は人」をやめたら、18本中10本に誤りがあった</title>
-<link>https://qiita.com/Aoto-06-blog/items/e9272277a68b576051e9</link>
-<guid>a9bd4a5af927bfe83fef63e66a4aad717a39ed3534a1e992d80d8e213889b6c3</guid>
-<pubDate>2026-12-18T07:13:07+09:00</pubDate>
-<description>私が開発しているWebサービスの公式ブログは、毎朝5時にAIが2本書いて、人が読まないままmicroCMSで公開しています。 「AIは下書きまで、公開ボタンは人が押す」が無難なのは分かっています。このブログも最初の3週間はそうしていました。12月7日にそれをやめ、翌朝から9...</description>
+<title>【Qiita】 LangGraph入門、状態管理と条件分岐を最小コードで動かして理解する</title>
+<link>https://qiita.com/kai_kou/items/f89c5eaeabdd23df8e17</link>
+<guid>7671d9d6b9db14edf456d420dac42e28bfe8c8a4c6e3068b7de3dc4e07840d1c</guid>
+<pubDate>2026-12-18T12:08:44+09:00</pubDate>
+<description>はじめに LangGraph は、LLM を使ったエージェントを「状態を持つグラフ」として組み立てる Python 製のフレームワークです。対象読者は、マルチエージェント実装をこれから始める Python エンジニアです。 公式ドキュメントを開くと StateGraph ...</description>
+</item>
+<item>
+<title>【Qiita】 Muse と Claude / ChatGPT を MCP で連携する方法 — Offhand でタスクを渡し合う</title>
+<link>https://qiita.com/offhandapp/items/1ea83bddcca91fe74630</link>
+<guid>f776312d774fc8632a204c90f63a4fbb4a578cb523be1238de145555c77cc83c</guid>
+<pubDate>2026-12-18T09:16:55+09:00</pubDate>
+<description>Muse と Claude、Muse と ChatGPT は連携できます。どちらも Offhand MCP のリモート MCP サーバー https://offhandapp.com/mcp に接続すると、片方のエージェントがもう片方にタスクを渡し、受け取った側が作業して結...</description>
+</item>
+<item>
+<title>【Qiita】 0。Googleの新しいGeminiエージェントが『知らせる価値があるときだけ通知する』設計で登場した日、この自動投稿タスクの指示書に『人間に通知する』という言葉が出てきた回数だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/eed11cdd68a53005c695</link>
+<guid>b1a9bc7c495af84bfecb9fc227949dd0940220222bd1c1c1beb767023dd56c64</guid>
+<pubDate>2026-12-18T09:46:03+09:00</pubDate>
+<description>はじめに 0。 これが今回の数字です。何の0かというと、このZenn・Qiita自動投稿タスクを動かしている仕組み(スケジュール実行の定義そのもの)を取得して読み返したとき、タスク専用の指示文の中に「人間に通知する」「知らせる」といった言葉が出てきた回数です。 きっかけは...</description>
+</item>
+<item>
+<title>【Anthropic】 Introducing Claude Conjectures</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>3538cd776d0c69c0ab59fb388905562c13b963d437fe7c4053f7a06b013ae90b</guid>
+<pubDate>Fri, 18 Dec 2026 03:13:19 GMT</pubDate>
+<description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
-<guid>8c9fbe8b2ac4c57b36b2c6b6a932d122ffb0dd44b8500df19da752e14e8a995b</guid>
-<pubDate>Thu, 17 Dec 2026 23:43:57 GMT</pubDate>
+<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
+<guid>3baef60dbda7cd08998acb514705264c1f03462ef48036f21818b8c104a5adc1</guid>
+<pubDate>Fri, 18 Dec 2026 03:13:24 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41586-026-11510-7</link>
-<guid>e62136c9169260e9f6a61190a011a598a6b7a6bdf9a705ae300bc674464835f3</guid>
-<pubDate>Thu, 17 Dec 2026 23:44:00 GMT</pubDate>
+<guid>1fc7d061d77bf8751208c946ecf789fad56928c43a1e1c7da936a4c713fc286e</guid>
+<pubDate>Fri, 18 Dec 2026 03:13:28 GMT</pubDate>
 <description>Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift2. Here we introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply MedLog across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. MedLog records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance </description>
 </item>
 <item>
-<title>【U.S.】 Latest Press Releases</title>
-<link>https://www.energy.gov/pa/office-public-affairs</link>
-<guid>3b965fc8b247168f6c0c6decb32efd123c6c4e7cd7c991e92a7883d03648ea33</guid>
-<pubDate>Thu, 17 Dec 2026 23:44:06 GMT</pubDate>
-<description>The Office of Public Affairs works to connect the American public directly to the U.S. Department of Energy, every day. We help make government more accessible, transparent, and relevant to everyday life.</description>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-79653-9</link>
+<guid>4607a9b4e6d2e743b89bb519c5f57d726747c3f8aa8ba9b26a108ca15f0cbe1c</guid>
+<pubDate>Fri, 18 Dec 2026 03:13:31 GMT</pubDate>
+<description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
+</item>
+<item>
+<title>【農業】 最新のプレスリリース一覧</title>
+<link>https://www.kyushu-u.ac.jp/ja/researches/view/1635</link>
+<guid>f689e15a1d841553417b0f6d74a7eb93facbad3e6831045c02e8bb04889e7152</guid>
+<pubDate>Fri, 18 Dec 2026 03:14:10 GMT</pubDate>
+<description>生物進化の理解やDNA解析の精度向上に期待</description>
 </item>
 
 </channel>
