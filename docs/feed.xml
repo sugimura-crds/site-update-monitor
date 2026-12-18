@@ -4,119 +4,119 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Fri, 18 Dec 2026 09:55:30 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:00:14 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話</title>
-<link>https://qiita.com/nagatsuka_sapeet/items/2e3a47da2b8a4e62ed55?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>ab83d734085198a3b6472791c69ae2589e962a61621d5bd55f89686fda999d64</guid>
-<pubDate>2026-12-18T16:08:58+09:00</pubDate>
-<description>この記事は Sapeet Advent Calendar 2026 の 18日目の記事です。 本記事は個人の趣味で開発したサービスの紹介で、株式会社Sapeetの事業・サービス・見解とは関係ありません。 はじめに AI のおかげで、個人でもサービスがすぐ作れるよう...</description>
+<title>【Qiita】 Muse が止まったら、まず「権限」「認証」「指示」の3つを疑う。症状から引く早見表</title>
+<link>https://qiita.com/mamono210/items/f6d94393c90e2a4a5828</link>
+<guid>0c69c0f7deb6d17fcd91d58e98c67a0d6450bc21756ff6b5558ee5de73ec7ca8</guid>
+<pubDate>2026-12-18T23:43:29+09:00</pubDate>
+<description>この記事は Muse Advent Calendar 2026 の 19日目の記事です。 買い物関係のメール17通を整理していた Muse が、途中で止まる。原因は権限の不足で、追加の許可を出すと再開し、期限切れの10通をアーカイブした。利用者の体験記が報告している例だ（Q...</description>
 </item>
 <item>
-<title>【Qiita】 ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順</title>
-<link>https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>b3b01c66d672011e832a04fa2c6e944282d882999889d41962012b897ba63ce5</guid>
-<pubDate>2026-12-17T18:44:44+09:00</pubDate>
-<description>本記事について 対象読者は、次のような方です。 Ansible の Playbook は書けるが、設定値を Exastro のパラメータシートで管理する設計に慣れておらず、単一値とリスト型の判断や、代入値自動登録設定までの手順の多さで手が止まっている方 Ansible...</description>
+<title>【Qiita】 AI にテストを作らせる指示が長くなりすぎたら: 全体のノウハウと、アプリ・環境ごとのルールを分けて管理する</title>
+<link>https://qiita.com/mfunaki/items/a1b621bba44b6d2af1cc</link>
+<guid>43181f90654cfaf036b5b57714bd867ecae2a3ffbad7955dd99e39234b3e730e</guid>
+<pubDate>2026-12-18T22:52:19+09:00</pubDate>
+<description>はじめに AI エージェントに E2E テストを作らせていると、プロンプトがだんだん長くなります。「テスト名はアプリの略称で始める」「固定時間の待機は使わない」「最後に後片付けをする」「このアプリはログイン後も URL が変わらない」「この環境では DB に届かない」。テ...</description>
 </item>
 <item>
-<title>【Qiita】 管理者主導の Copilot オンボーディング（Learning Agent）を試してみた</title>
-<link>https://qiita.com/katohiro_fi/items/b879e8d034bb315b84d1</link>
-<guid>dd42b72bde93f878822625de9750dc59233df2ce3b43b4a6cec7ca6b093f04e0</guid>
-<pubDate>2026-12-18T15:03:08+09:00</pubDate>
-<description>1. はじめに 社内で Copilot の利活用を進める立場にいるので、Frontier で使えるようになった「管理者主導の Copilot オンボーディング」がどんなものなのか気になったので検証してみました。 MS Learn の Practice Assessment...</description>
+<title>【Qiita】 AnthropicのWAGを調べて気になったこと：Microsoft Entra Agent IDとの使い分けと、ID-JAG for WAGの可能性</title>
+<link>https://qiita.com/windagecat/items/6eb57266a7c86e46453c</link>
+<guid>e57252bbcc25bc565ef84582a6830fcdec627e435858b0793696d60b86449d09</guid>
+<pubDate>2026-12-18T22:19:34+09:00</pubDate>
+<description>はじめに 2026年12月8日、Anthropicが「Workload Authorization Grant（WAG）」への対応を発表しました。 WAGは、AIエージェントが個別のアイデンティティを使って外部サービスへアクセスするための、OAuthベースの認可グラント仕...</description>
 </item>
 <item>
-<title>【Qiita】 「IBM Cloud 構成パターン」集 （26年12月版）</title>
-<link>https://qiita.com/dicekm-i/items/4e4870c0eda8c056d73b</link>
-<guid>46d333bb4d6848862e147dbdc7dece5c64241b0184e5701d3777d34ad566c4c7</guid>
-<pubDate>2026-12-18T12:20:24+09:00</pubDate>
-<description>「IBM Cloud 構成パターン」 集とは IBM Cloud は、ウェブサイト・ウェブアプリケーションとしてはもちろん、基幹系業務アプリケーションからファイルサーバー、社内業務アプリケーション、IoT、AI/機械学習、災害対策までにいたるまで、非常に多くのお客様に数多...</description>
+<title>【Qiita】 米国の大手テック企業で新卒・若手採用が65%減少 ── なぜiOSエンジニアからAIエージェントアーキテクトへ転換したのか【2026年12月最新データ】</title>
+<link>https://qiita.com/TakanobuSano/items/e49a89231b646bd36cdc</link>
+<guid>49567e111ad159b5ebceec3922107401fbae6472f886d2e037346a9088a72c1a</guid>
+<pubDate>2026-12-18T22:03:03+09:00</pubDate>
+<description>はじめに 米国のIT業界では、エンジニアの雇用構造に大きな変化が起きている。 2026年、米国のベンチャーキャピタルSignalFireが公表した人材調査では、新卒・若手採用の大幅な減少が明らかになった。 一方、日本では依然としてIT人材不足が叫ばれている。 しかし、重...</description>
 </item>
 <item>
-<title>【Qiita】 Lambda 関数 URL の CloudFront OAC は CSRF も止めるが、本文が空の POST は届いた話（2026年版）</title>
-<link>https://qiita.com/ntaka329/items/620c948d9508e8a2ea37</link>
-<guid>619d3f60b39676ef28df1f3867a133f47174e3cf587c8a2d8c5b9a54e1a42d65</guid>
-<pubDate>2026-12-18T17:29:26+09:00</pubDate>
-<description>はじめに GMOコネクトの永田です。 WebAPI で Lambda を使うなら CloudFront → API Gateway → Lambda だと思っていたので、CloudFront から Lambda の関数 URL を直接呼ぶ構成を知ったときは新鮮でした。ログ...</description>
+<title>【Qiita】 Claude Code フック入門、onFailure: block で3種の失敗を止める</title>
+<link>https://qiita.com/kai_kou/items/9cb3860b247043617d15</link>
+<guid>a483a9b4debdc8998c56a96ae9c0830bdce00f57b132971bf3798335031c033f</guid>
+<pubDate>2026-12-18T20:10:00+09:00</pubDate>
+<description>はじめに Claude Code のフックで「危ないコマンドは止める」ポリシーを書いたのに、そのフック自体がエラーで落ちたらどうなるでしょうか。スクリプトのパスを書き間違えた、依存コマンドが入っていない、処理が重くて時間切れになった。こうした「フックの失敗」は、これまで...</description>
 </item>
 <item>
-<title>【Qiita】 AWS全冠（13冠）達成！2027年の表彰要件と10種類のマイクロクレデンシャルへの挑戦</title>
-<link>https://qiita.com/reiju-fukushima/items/e08bc67470d506662620</link>
-<guid>aee45004b47f63777f56f48531d113414b46a87b61b07180b3fcd8658f0766db</guid>
-<pubDate>2026-12-18T14:26:46+09:00</pubDate>
-<description>はじめに はじめまして。2025年4月に新卒で入社し、現在2年目の福島と申します。 今回がQiitaへの初投稿です。 入社時からAWS認定資格の取得に取り組み、2026年12月に、目標としていたAWS全冠（13冠）を達成しました。 もう一つの目標である2027年の表彰に向...</description>
+<title>【農業】 Availability, consumption and inequality in access to calories during 2 years of war and food import restrictions in the Gaza Strip</title>
+<link>https://www.nature.com/articles/s43016-026-01477-z</link>
+<guid>0700559f1ff47fb507fed597055b944b63af6548d305754e1ecd448c1898de6b</guid>
+<pubDate>2026-12-18</pubDate>
+<description>Since the beginning of the Israel–Gaza war in 2023, the monitoring of food aid in the Gaza Strip has been highly contested. Combining information on food shipments and local production, this study quantifies the monthly average per capita daily availability and consumption of food energy from October 2023 to September </description>
 </item>
 <item>
-<title>【Qiita】 CodeRabbitのMCPサーバーを使ってみよう</title>
-<link>https://qiita.com/goofmint/items/fa4f63b9d71a3fee95ab</link>
-<guid>a129b2eb56849b779471e82422ab90e374d56f16e5896a009ee01f266d63755f</guid>
-<pubDate>2026-12-18T18:18:34+09:00</pubDate>
-<description>CodeRabbitはAI SDLCを安全かつ適切に推進・管理する基盤を提供します。AIコーディングエージェントが生成する大量のコードに対して、コードレビューや理解負債の解消、優先順位付け、そしてリポジトリ全体のスキャンなど、アプリケーションのセキュアな状態を維持します。 ...</description>
+<title>【環境】 Artificial intelligence scaling competes with the clean energy transition for critical minerals</title>
+<link>https://www.nature.com/articles/s41558-026-02812-9</link>
+<guid>847499c39ac89e67b161beb8dcacdb4751d0aad891887a9fd60da5bfaf4e5008</guid>
+<pubDate>2026-12-18</pubDate>
+<description>Data centres’ race for critical minerals threatens the energy transition, risking new mineral and energy lock-ins. We call for demand-oriented management of artificial intelligence infrastructure that enables policymakers to align its growth with planetary boundaries, and corporations to implement industry-sp</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェント運用には呪術が足りない</title>
-<link>https://qiita.com/Ayase00/items/01bdc77ab19b06ec6194</link>
-<guid>06f8e67f5d6cee61df69bac89c92f582322afed2ae49ba3740a1918b5c99ffa4</guid>
-<pubDate>2026-12-18T18:06:33+09:00</pubDate>
-<description>結論 (たぶん皆N回見たやつ) 同じセッションへの連投（修正指示の往復）をやめる 直前のプロンプトに修正内容を加筆し、新規セッションに投げる あ、いまブラウザバックしようとしましたね？ ちなみにエージェントにキレそうになったご経験は？ 結構。ではこれを読めばます...</description>
+<title>【環境】 William Nordhaus (1941–2026)</title>
+<link>https://www.nature.com/articles/s41558-026-02841-4</link>
+<guid>f3208e8e03895fbe732a786a3973e81aff2fe2e437394b6f4faf8b077568f242</guid>
+<pubDate>2026-12-18</pubDate>
+<description>William Nordhaus (1941–2026)</description>
 </item>
 <item>
-<title>【Qiita】 AIが同じミスを繰り返すとき、プロンプトを直す前に3層を切り分ける</title>
-<link>https://qiita.com/yuu_ai_lab/items/ec53db41468f3477fdde</link>
-<guid>51681f5e8d1e202ea86cda792f12589e3661108b74e8f32a987690e8f0a9489a</guid>
-<pubDate>2026-12-18T17:39:38+09:00</pubDate>
-<description>はじめに AI コーディングエージェント（Claude Code、Cursor、Copilot など）を使っていて、こんな光景に覚えはないだろうか。 同じ指摘を何度もしている。「またこのエラー処理の書き方を忘れた」と感じる。 新しいセッションを開くたびに、プロジェクト...</description>
+<title>【自動自律実験】 Magical leaves and dug-up poetry: Books in brief</title>
+<link>https://www.nature.com/articles/d41586-026-04046-3</link>
+<guid>c5cd2c72e2d8969dfc2291a6dc7a44a6cb35a2b24740ce06aad7b503efb57f1b</guid>
+<pubDate>2026-12-18</pubDate>
+<description>Andrew Robinson reviews five of the best science picks.</description>
 </item>
 <item>
-<title>【Qiita】 Akamai MCP ServerでAIエージェントからAkamaiの設定を確認してみよう</title>
-<link>https://qiita.com/kabe-akam/items/b0acac164e8d485aae16</link>
-<guid>aca1f6b22965e29391c6175df7ad259b4ace9031a6e821e0bc0a4553cd605057</guid>
-<pubDate>2026-12-18T17:12:02+09:00</pubDate>
-<description>はじめに Akamaiが提供している主要なサービスの設定を扱う場合、Webベースの統合管理用インターフェースであるAkamai Control Center（ACC）を利用するほか、APIやAkamai CLIを利用する方法があります。最近ではClaudeなどのAIエージ...</description>
+<title>【自動自律実験】 The nostalgia trap</title>
+<link>https://www.nature.com/articles/d41586-026-04091-y</link>
+<guid>d3ae5da96cf3eb7a8e211af05e91ef6189e9ad71bed3e4bd4cbdf4d1dbce35c6</guid>
+<pubDate>2026-12-18</pubDate>
+<description>Better by design.</description>
 </item>
 <item>
-<title>【Qiita】 Why RAG pilots look better than they are</title>
-<link>https://qiita.com/nithiyadharshiniv2006/items/e268d25cd759455b2d7f</link>
-<guid>751948c3d809628859ec4309d1d2ec34815fb4bf29d935d53e1d4a3901924cda</guid>
-<pubDate>2026-12-18T18:27:51+09:00</pubDate>
-<description>A retrieval-augmented generation (RAG) pilot usually runs under ideal conditions: a few hundred hand-picked documents, a single service a...</description>
+<title>【自動自律実験】 Developing your grant-proposal playbook</title>
+<link>https://www.nature.com/articles/d41586-026-03778-6</link>
+<guid>520955d067a830cdc3cff01cbf85ce592bd10c018a8edfc6214fbfa4c753afa3</guid>
+<pubDate>2026-12-18</pubDate>
+<description>Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.</description>
+</item>
+<item>
+<title>【自動自律実験】 The super El Niño is spurring an ‘unprecedented’ surge of CO&lt;sub&gt;2&lt;/sub&gt; in Earth’s atmosphere</title>
+<link>https://www.nature.com/articles/d41586-026-04094-9</link>
+<guid>b4a3c6746fc23cfddb1518707671bc235d1dd0265986d11908fe8e3a6bc67d26</guid>
+<pubDate>2026-12-18</pubDate>
+<description>Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.</description>
+</item>
+<item>
+<title>【自動自律実験】 Five AI discoveries from the world’s biggest machine-learning conference</title>
+<link>https://www.nature.com/articles/d41586-026-04106-8</link>
+<guid>f54e826d93005350e211dfb2d0d94970736c32d2744ffa9db7f8b90581523012</guid>
+<pubDate>2026-12-18</pubDate>
+<description>The inclusion of watermarking or random characters can change the accuracy of model outputs.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
-<guid>8d6aec98b9115f2c0ebae0d2e9ae34b7111f3318bec72e15eb73f4cfd51cdbbb</guid>
-<pubDate>Fri, 18 Dec 2026 09:54:44 GMT</pubDate>
+<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
+<guid>4b9dfc377603a1c29ff84d7fb52ce63d8e976138be83566c1ec1dce4d536d28a</guid>
+<pubDate>Fri, 18 Dec 2026 15:59:29 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41586-026-11510-7</link>
-<guid>650479f0326e1a87f62808109019db42270064d852e65496022a0cd729ac9004</guid>
-<pubDate>Fri, 18 Dec 2026 09:54:48 GMT</pubDate>
+<guid>664a22c1d7dd1bc021745dcf50b7749c2b6b3496c056e6cd655cad0cce1ee6cd</guid>
+<pubDate>Fri, 18 Dec 2026 15:59:33 GMT</pubDate>
 <description>Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine’s rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift2. Here we introduce MedLog, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MedLog creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply MedLog across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. MedLog records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance </description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-79653-9</link>
-<guid>680e50e3f76ee6c31fe9e2c976a77e5d03606bf401f1b0c8fc4977a8769ac76c</guid>
-<pubDate>Fri, 18 Dec 2026 09:54:50 GMT</pubDate>
+<guid>cccb1a2be2efe0085fe6a3f4d0278f2ea73d6ad738aacc630be7d794049fd4c4</guid>
+<pubDate>Fri, 18 Dec 2026 15:59:35 GMT</pubDate>
 <description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
-</item>
-<item>
-<title>【Self-driving laboratories】 Search v0.5.6 released 2020-02-24</title>
-<link>https://github.com/arXiv/arxiv-search/releases</link>
-<guid>9b208fb466952334053053eaeabaa80ff524dc5877ecc3295fae6f942fa44bff</guid>
-<pubDate>Fri, 18 Dec 2026 09:54:52 GMT</pubDate>
-<description>arXiv:2612.29426 [ pdf , ps , other ]</description>
-</item>
-<item>
-<title>【U.S.】 Latest Press Releases</title>
-<link>https://www.energy.gov/pa/office-public-affairs</link>
-<guid>904da3ce8b9686d0502bf3fd46122959145b16ee1aac409e1221092c26a40d46</guid>
-<pubDate>Fri, 18 Dec 2026 09:54:54 GMT</pubDate>
-<description>The Office of Public Affairs works to connect the American public directly to the U.S. Department of Energy, every day. We help make government more accessible, transparent, and relevant to everyday life.</description>
 </item>
 
 </channel>
