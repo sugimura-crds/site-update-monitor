@@ -4,90 +4,55 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 19 Dec 2026 09:30:10 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:07:18 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Sakana AIは3大AIの海で流れを変えるか ── Sakana CodeをClaude Codeと比べてみた</title>
-<link>https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>83cd0d69a4604ed2b11f323fc25b4a8acf87b72f9a0478694b21085bda1f005c</guid>
-<pubDate>2026-12-18T10:09:18+09:00</pubDate>
-<description>はじめに コーディングエージェントといえば、Claude Code（Anthropic）、Codex（OpenAI）、Gemini CLI（Google）あたりが定番ですよね。 私が所属するAI駆動開発を行う部署でも、ほぼこの3社で回っています。 そこに2026年12月...</description>
+<title>【Qiita】 Muse に打ち込んだパスワードは、Muse 本人には見えない作りになっている</title>
+<link>https://qiita.com/mamono210/items/d3876ed6c630f6592ad6</link>
+<guid>83198d1837f2688011c0d94783fec84c68d2ae35780596216c94303497e7b319</guid>
+<pubDate>2026-12-19T23:58:53+09:00</pubDate>
+<description>この記事は Muse Advent Calendar 2026 の 20日目の記事です。 Muse の作業場のブラウザでサイトにログインするとき、入力した情報は専用の保管場所に直行し、会話している Muse からは見えない。Meta の安全設計の解説は、「エージェントは本物...</description>
 </item>
 <item>
-<title>【Qiita】 AIで自分の仕事は速くなった。でもチームの仕事は？</title>
-<link>https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>595b168d5313f6a7bb7f2229196d22ffb2cf0a2806010c06853db2dd3f3ded5b</guid>
-<pubDate>2026-12-19T07:06:54+09:00</pubDate>
-<description>Sapeetでエンジニアをしている小濱です。 普段は、AIやIT技術を活用してお客様の業務課題の解決に取り組んでいます。 はじめに 文章が長い 結局、何が言いたいの？ 何をしてほしいのか分からない AIの回答は分かったけど、あなた自身はどう考えているの？ 皆さんは、こ...</description>
+<title>【Qiita】 【検証】ヒアドキュメントで JSON を書いたら、8項目中3項目が黙って別の値になった。&#x27;EOF&#x27; と囲むと0件</title>
+<link>https://qiita.com/hashito/items/5f30b222c2c10bbdb25b</link>
+<guid>5a43475d0f82b4ae80bf131f443f802e5a61b551d8438520dc9af9ccf135a3c5</guid>
+<pubDate>2026-12-19T23:44:32+09:00</pubDate>
+<description>背景 対象読者は、シェルスクリプトや AI のコーディングツールで、cat &lt;</description>
 </item>
 <item>
-<title>【Qiita】 社内ツールを API 化するときに、使いやすさと安全のために設計で考えた4つのこと</title>
-<link>https://qiita.com/omillefeuillebot/items/7c5b1d6543ea545dfbec?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>4dc2407e78062ba8f890f558d6be2d9550b950f7884339f35f5fe351f0484ab6</guid>
-<pubDate>2026-12-17T07:05:32+09:00</pubDate>
-<description>はじめに こんにちは、インティメート・マージャーの @omillefeuillebot です。 弊社のサービス運用は、これまで主に社内ツールの管理画面から行っていました。一方で、日々の作業をスクリプトで自動化したい、AI に任せたいという要望も増えてきています。そこで現在...</description>
+<title>【Qiita】 Skydive体験記：もうタイピングは必要ない</title>
+<link>https://qiita.com/Kirei/items/5fc1f997920b67e6320c</link>
+<guid>ee00c4be3d7eaeab15a3c9c037d99beefa11e7eaa7e95d9a5f2e1593673d9fc9</guid>
+<pubDate>2026-12-19T22:33:04+09:00</pubDate>
+<description>はじめに OpenAIからSkydiveという機能が登場した。 どうやら、AIに話しかけるだけでPCを操作してくれるらしい。 ということで、技術調査をしてもらったり、ゲームをやらせてみたり、Qiitaのアカウント登録を手伝ってもらったりした。 ちなみに、この記事もAIに書...</description>
 </item>
 <item>
-<title>【Qiita】 S3 FilesはEFSの上位互換？そう思っていた時期がありました</title>
-<link>https://qiita.com/yuyu_wa/items/7b7efd5a0d72497cba5b</link>
-<guid>c461fbdd98fcb68df9e93457a1571bea2e45ea040a3be9333a46b0da184c88da</guid>
-<pubDate>2026-12-19T15:58:49+09:00</pubDate>
-<description>はじめに S3 Filesを知ったとき、最初に抱いた印象は「EFSの上位互換なのでは？」というものでした。 NFSでファイルを扱えて、データの保存先はS3。さらに、紐づくS3バケットにはS3 APIからもアクセスできる。S3 FilesはEFSの技術を基盤に構築されている...</description>
-</item>
-<item>
-<title>【Qiita】 Goでエージェント状態ボードを作る #2：CodexのJSONLログを読んで、追記を監視する</title>
-<link>https://qiita.com/zeropfac/items/25eb81d9294a7097f3c2</link>
-<guid>33d2b13b69cf7602f5aa9bb6c019509c14dabfd652829daa68c6db184198ff7a</guid>
-<pubDate>2026-12-19T18:19:28+09:00</pubDate>
-<description>はじめに 前回はWSLにGoを入れて、状態を表すstructなど 基礎文法を「状態ボードの部品」として書きました。 ただし表示していたのは、プログラム内に用意したサンプルデータです。 今回は実物のログを読みます。 対象はCodex CLIのセッション履歴です。 セ...</description>
-</item>
-<item>
-<title>【Qiita】 Gemini 4 Helium登場とSkydiveのWindows展開から考える、エージェント開発のコスト・検証境界設計</title>
-<link>https://qiita.com/yoxi957/items/c233b8e47fe8d15f7f3c</link>
-<guid>9a8dafaa54cddd0d5d41fe31909d8dd88cbc046c3882a0dc497ef84162508181</guid>
-<pubDate>2026-12-19T18:13:14+09:00</pubDate>
-<description>背景 2026年12月後半にかけて、軽量モデルの更新とデスクトップ操作系エージェントの広がりが同時に進んでいます。 直近の主な動きを整理すると、次の3点が現場のワークフローに直結します。 OpenAI Skydive の Windows 展開: リアルタイム画面操作モ...</description>
-</item>
-<item>
-<title>【Qiita】 Goでエージェント状態ボードを作る #1：WSLにGoを入れて、go.modにプログラムを書いて怒られた</title>
-<link>https://qiita.com/zeropfac/items/5712e461a576d69029a2</link>
-<guid>584f84d615dcd3bdbf117ac5defdd6e72e50fcfc54663310b0ef06a938231eb9</guid>
-<pubDate>2026-12-19T18:06:30+09:00</pubDate>
-<description>はじめに Claude CodeやCodexなど、複数のAIエージェントを並行して動かしていると、 「今どれが動いていて、どれが入力待ちなのか」が分からなくなります。 そこで、エージェントの状態（実行中／入力待ち／idle／完了／エラー）を 一目で分かる形に表示する監視盤...</description>
-</item>
-<item>
-<title>【Qiita】 MuseのVMへ外から送る――非公式WebSocket APIならポーリングを減らし即時性を上げる</title>
-<link>https://qiita.com/pitaspot/items/572fd564531c1f17dbc7</link>
-<guid>993061d61f8a656c4f5c6eb1aa8c13f44e4fa8c7a74f0e1c871b06dbf8a6a53d</guid>
-<pubDate>2026-12-19T18:05:51+09:00</pubDate>
-<description>📰 今日の注目記事 元記事：MuseのVMは外から受けられない――非公式WebSocket APIで直接送り込むという手（x.com） MuseのVMは外には出られるが、外から受ける方法がない――その制約をめぐるXの投稿。岩崎啓眞さんは、MuseのVMが外には出...</description>
-</item>
-<item>
-<title>【Qiita】 Fabric Agentic 開発環境をステップバイステップで構築する</title>
-<link>https://qiita.com/ryoma-nagata/items/e930a48fcffece6f6804</link>
-<guid>d1dd9f14b0940603f8a02b72da90263e7700b080cf503dda7f8067c08dc1d3cf</guid>
-<pubDate>2026-12-19T17:49:46+09:00</pubDate>
-<description>はじめに この記事ではエージェントに Fabric Skills を使わせて、Fabric の開発をするための事前準備事項を整理し、実際のそれを試します。 セットアップだけが目的の場合には以下の4つだけ確認してもらえればOKかと思います。 ソフトウェアのインストール V...</description>
+<title>【Qiita】 Museの限界（主にセキュリティ） 12/19更新</title>
+<link>https://qiita.com/Altiveil/items/7ac2704feb7068edd47f</link>
+<guid>7d39452f988e0fefbd10d131d3fe19df18fab99de6d75ac3692fef73e3e55ca6</guid>
+<pubDate>2026-12-19T22:27:03+09:00</pubDate>
+<description>はじめに Meta のパーソナル AI エージェント 「Muse」（主に Windows ネイティブ版）のセキュリティ上の限界・想定される攻撃手口・運用時の注意点を 随時追加していく備忘録 です 長文の読み物ではなく、後から見返しやすいリスト形式でまとめています ...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/whos-doing-the-thinking-now-reflexivity-and-oversight-in-genai-mediated-decision-making/</link>
-<guid>6172633486c027932437c5d6c748df1b2eea04a2ae0bb3ad86227b3adfe6f028</guid>
-<pubDate>Sat, 19 Dec 2026 09:29:27 GMT</pubDate>
+<link>https://research.google/pubs/two-fish-with-one-net-temporal-fair-division-and-reconfiguration/</link>
+<guid>9ab2929c6d3b9e53237c7b2046664159636d9a41b7797b50a07811869417d921</guid>
+<pubDate>Sat, 19 Dec 2026 15:06:34 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-80472-1</link>
-<guid>7797a3352053bbafcb1c56bee6f283384a470bb03ad1d9af259aabc103c028ec</guid>
-<pubDate>Sat, 19 Dec 2026 09:29:30 GMT</pubDate>
+<guid>e97c01ec10e5b52b7ee3826b10800e4bc464e66f08eaa4ae222a9d949280f581</guid>
+<pubDate>Sat, 19 Dec 2026 15:06:37 GMT</pubDate>
 <description>Comprehensive and high-fidelity multidimensional physiological monitoring is essential for complex cardiovascular disease management. However, existing monitoring technologies aiming to capture high-dimensional physiological signals are limited by physical monitoring capabilities. Here, we report an artificial intelligence-enhanced skin-conformal integrated patch for multimodal monitoring and autonomous diagnosis of cardiac diseases in intensive care units. A functional sensing adhesive layer maintains low-impedance skin coupling for up to 10 days, preserving high signal-to-noise ratios during vigorous activity or perspiration. To reduce incremental hardware complexity and wearer burden, our cross-modal generation framework reconstructs multidimensional respiratory waveforms from the physically acquired single-lead electrocardiogram, thereby avoiding the integration of an additional dedicated respiratory-sensing channel. These signals are fused via a Multimodal Residual Attention Network to capture complex, nonlinear cardiopulmonary coupling relationships. In cross-subject validation across 52 individuals, including patients in intensive care units, the system achieves an overall a</description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-79653-9</link>
-<guid>9ccf0e47a81b5c78d3db938d42b1eda6cd5f1621fe78bf9a825fcdd0431afc14</guid>
-<pubDate>Sat, 19 Dec 2026 09:29:32 GMT</pubDate>
+<guid>1a1d5485ce7572fb8b6d0469d2864b30e7c4d3bc2e23e2861e96ec1cde7b0ad4</guid>
+<pubDate>Sat, 19 Dec 2026 15:06:40 GMT</pubDate>
 <description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
 </item>
 
