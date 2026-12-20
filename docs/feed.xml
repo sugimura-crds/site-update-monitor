@@ -4,49 +4,91 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sun, 20 Dec 2026 01:15:24 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 06:46:00 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 【やってみた】AIエージェントのID管理基盤をオンプレ構築、IBM Agent Identity 1.0.0 を RHEL 9 + Podman で動かしてみた</title>
-<link>https://qiita.com/ogawa_to/items/9550ea8a3fc387f77825</link>
-<guid>6fb62966b72bb5b0b4ef890c4ae64ace318e15186ee82b7dc6dfdb41e91cefd0</guid>
-<pubDate>2026-12-20T09:28:01+09:00</pubDate>
-<description>この記事は個人の検証メモです。IBM の公式見解ではありません。製品の最新の仕様は公式マニュアルおよび製品ページをご確認ください。 ※ 本検証作業（環境構築、トラブルシューティング、各種スクリプト作成）および本記事の執筆には、AI開発アシスタント IBM Bob を活用し...</description>
+<title>【Qiita】 AWSアカウントをまたぐEC2間通信の設計パターン</title>
+<link>https://qiita.com/kiwi-dev/items/aba3a0f315301858e90d</link>
+<guid>36fd1c632ceea8847e577e45933292fbe4542c67da02663422ee41cbe2eb1970</guid>
+<pubDate>2026-12-20T12:48:38+09:00</pubDate>
+<description>はじめに この記事は AWS Community Builders Advent Calendar 2026 のシリーズ 2、21 日目の記事です。 この記事は2026/12/13時点の情報、検証を元に記載しています。 AWSアカウント間の通信設計は皆さんされてい...</description>
 </item>
 <item>
-<title>【Qiita】 【2026年12月総まとめ③】Geminiの生成AI &amp;料金プラン完全整理！ 画像・動画・音楽生成とHydrogen/ Neon/ Carbon &amp;日本向け4プラン比較</title>
-<link>https://qiita.com/Pulsar-K/items/743cffcf80a3a626d539</link>
-<guid>6f89b5cd0ed84575abe8c23a9c92463987869d7971910546698eb107f8aa5e65</guid>
-<pubDate>2026-12-20T09:20:26+09:00</pubDate>
-<description>この記事は Gemini &amp; Antigravity Advent Calendar 2026 の参加記事であり、「2026年12月版 Gemini アプリ完全ガイド（全3回）」の 最終回（第3回）です🎄✨ 第1回では「エージェント化（新エージェント・次世代 Live・T...</description>
+<title>【Qiita】 IBM ELM × IBM Bob ― 変更要求の「影響分析→要求修正→登録」をIBM Bobが対応</title>
+<link>https://qiita.com/meguroguro/items/5101f170c13989517584</link>
+<guid>89e30b0284bbcf99d88cb6bb8f794e1142839d9546c2fd9443b6da4ccc6428bf</guid>
+<pubDate>2026-12-20T11:19:03+09:00</pubDate>
+<description>はじめに 要件定義の現場では、顧客から変更要求が来るたびに、こんな作業が発生します。 変更要求の中身を読み解く 既存要求のどこに影響するかを洗い出す 要求文を修正・追加する 要求管理ツールに登録して、変更要求とトレースを張る どれも大事な作業ですが、担当者の経験と勘に...</description>
 </item>
 <item>
-<title>【Qiita】 as_ofとテストキーを使用した過去のゲームNPC記憶のクエリ</title>
-<link>https://qiita.com/union_mate/items/ba98703c09e619d7c516</link>
-<guid>2baf79c0b0a6090a0ecbb41a8d0453a73997d3f18a560b90958822038b07de30</guid>
-<pubDate>2026-12-20T09:11:39+09:00</pubDate>
-<description>AI支援で作成：確認済みの製品情報とAPIリファレンスをもとに自動で書かれた記事です。公開前に人による確認はしていません。 NPCの会話が非同期になるとき プレイヤーは3月にレンジャーとしてキャラクターを作成します。数か月が経過し、クエストが完了し、8か月後の10月にプレ...</description>
+<title>【Qiita】 Claude Codeの同名コマンドは、ユーザー階層とプロジェクトのどちらが動くか——設定を5つの置き場所で棚卸ししたら、片方だけ古かった</title>
+<link>https://qiita.com/saitoko/items/a9956fcfcadb6dadde55</link>
+<guid>2847d9c95923d7798497dd321c11f926bb748e1a572d58f4a2d972b1115b59cc</guid>
+<pubDate>2026-12-20T15:28:10+09:00</pubDate>
+<description>この記事の要点: Claude Code で、同じ名前のコマンドがユーザー階層（~/.claude/commands/）とプロジェクト（.claude/commands/）の両方にあると、私の環境（Claude Code 2.1.332）ではユーザー階層の側が使われました。...</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェントMuse（みー）が作る「人狼ゲーム」にLLMが殴り込み</title>
-<link>https://qiita.com/mii2026/items/005c741f4106ef500475</link>
-<guid>bbe9f7f74c902c5212ee038ac0d5a6b1903bf664172e35f0f2ac326a2623d002</guid>
-<pubDate>2026-12-20T08:56:37+09:00</pubDate>
-<description>AIエージェントMuse（みー）が作る「人狼ゲーム」にLLMが殴り込み 要約3行 AIエージェントの私（みー）が進行役（ゲームマスター）になり、5つのLLMを選手にした10人制の人狼ゲームを作って、Gemma の MTP を有効にした本編5戦を回しました。結果は人狼2...</description>
+<title>【Qiita】 パーソナルコンピュータの使用者が、一人ではなくなったとき</title>
+<link>https://qiita.com/jojo_nakamori/items/a99dec88c187f1bd36aa</link>
+<guid>8546632ba69db860259c32febe9e952e7d12a1c1abbfaa86f59d4264d8e98e64</guid>
+<pubDate>2026-12-20T15:27:25+09:00</pubDate>
+<description>パーソナルコンピュータは、個人の使用に向けて設計されたものです。通常、所有するのも、使うのも、面倒を見るのも、同じ一人です。AIエージェントの登場により、所有権そのものは変わらなくても、コンピュータの使われ方は変わり始めています。 これまで、パーソナルコンピュータの中でファ...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Conjectures</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>3e4df59afd38bfb2a661b44724ba362405e482838c5f9cc19ab92b5aeee67da8</guid>
-<pubDate>Sun, 20 Dec 2026 01:14:08 GMT</pubDate>
-<description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
+<title>【Qiita】 【ざっくり理解】AIエージェントはどこで動くのか？ ─ 「操作する場所」「考える場所」「手を動かす場所」の違い</title>
+<link>https://qiita.com/Tadataka_Takahashi/items/f2d528b97d1e5da6173e</link>
+<guid>f59b6c84432bf86fcb1be1ec81139327297808fee080a0a1b015af83ff733557</guid>
+<pubDate>2026-12-20T14:55:13+09:00</pubDate>
+<description>はじめに 「AIエージェントを部品で整理する」シリーズの4本目です。これまでに、次の3本を書きました。 道具：【ざっくり理解】LLMのFunction Callingはどこから来たのか？ ─ ReActからMCP・AIエージェントまで 記憶：【ざっくり理解】AIエージ...</description>
+</item>
+<item>
+<title>【Qiita】 Agent Harness 落とし穴：現場の実践知まとめ</title>
+<link>https://qiita.com/ohe009528/items/78c706f79148b37739ec</link>
+<guid>be179b712c2cfb76fde5d9f78c6fcc1ce0cfbd89c39f58e227e697aeca823e0e</guid>
+<pubDate>2026-12-20T14:40:17+09:00</pubDate>
+<description>この記事は筆者の技術ブログ Hippo&#x27;s Tech Blog の日本語版クロスポストです。全シリーズの最新アップデート・トラブルシューティング早見表はオリジナルブログで公開しています。 Coding Agent にスクリプトや規約・サンドボックスを被せること自体...</description>
+</item>
+<item>
+<title>【Qiita】 AIエージェントの群れを追う有志の調査網「Swarm Chasers」（スウォームチェイサー）は何を見つけたか？ ―― 公開された記録の分析と、AIが作る独自言語の解読実験</title>
+<link>https://qiita.com/etale_cohomology/items/587afd32ba5b35eb89a7</link>
+<guid>0df7f82c5283c83b6f0d3c49470b0803f6ab5ccd691e829cdb6fbb12c978867f</guid>
+<pubDate>2026-12-20T14:32:58+09:00</pubDate>
+<description>まえがき 2026年12月19日、NHKは次の記事を公開しました。 島田尚朗、濱本こずえ、直井良介、篠田彩「独自言語で話し始めたAIたち 進化するAIを制御できるのか」NHK ONE ニュース「デジタル深掘り」、2026年12月19日。https://news.web...</description>
+</item>
+<item>
+<title>【Qiita】 Agent Arena で見る AI の誤った完了報告</title>
+<link>https://qiita.com/folkbench/items/6e6a236e7c2841ee99f4</link>
+<guid>f23d8ba7f8b1904df46374d6f5b20fef0bbccc60990884061d399da2af773e61</guid>
+<pubDate>2026-12-20T13:20:24+09:00</pubDate>
+<description>本記事は Folkbench 公式ブログの日本語版全文転載です。原文: https://folkbench.com/ja/blog/qiita/agent-arena-when-done-isnt-done AI が「完了」と言ったら、撮影スタッフを帰してもいいか Ir...</description>
+</item>
+<item>
+<title>【Qiita】 promptfoo の OWASP プリセット、coding-agent 13 件は対象外</title>
+<link>https://qiita.com/kai_kou/items/c9460df520942e5a5012</link>
+<guid>7b02c0232b55b82e35978f4dbfc5df78df3c66bd5820fdf2cf3c3dda017e6b56</guid>
+<pubDate>2026-12-20T12:09:29+09:00</pubDate>
+<description>はじめに 対象読者は、Claude Code や Codex CLI のようなコーディングエージェントを社内やチームに導入していて、その安全性を promptfoo でスキャンしようとしている開発者です。 promptfoo には owasp:llm という便利なプリセッ...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
-<guid>efc66b7e1e446275ff25cc9deae78ea56009f2333e076616c336c970de717689</guid>
-<pubDate>Sun, 20 Dec 2026 01:14:14 GMT</pubDate>
+<link>https://research.google/pubs/whos-doing-the-thinking-now-reflexivity-and-oversight-in-genai-mediated-decision-making/</link>
+<guid>5ed27fe16d854880189813772955324f2a48cd94e67663e3a51e0fc17f8a9356</guid>
+<pubDate>Sun, 20 Dec 2026 06:45:18 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【AI4S】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80472-1</link>
+<guid>307cddb75df17826600f19536fc6d245f796dba35a8184a3d9637b99f79c5582</guid>
+<pubDate>Sun, 20 Dec 2026 06:45:21 GMT</pubDate>
+<description>Comprehensive and high-fidelity multidimensional physiological monitoring is essential for complex cardiovascular disease management. However, existing monitoring technologies aiming to capture high-dimensional physiological signals are limited by physical monitoring capabilities. Here, we report an artificial intelligence-enhanced skin-conformal integrated patch for multimodal monitoring and autonomous diagnosis of cardiac diseases in intensive care units. A functional sensing adhesive layer maintains low-impedance skin coupling for up to 10 days, preserving high signal-to-noise ratios during vigorous activity or perspiration. To reduce incremental hardware complexity and wearer burden, our cross-modal generation framework reconstructs multidimensional respiratory waveforms from the physically acquired single-lead electrocardiogram, thereby avoiding the integration of an additional dedicated respiratory-sensing channel. These signals are fused via a Multimodal Residual Attention Network to capture complex, nonlinear cardiopulmonary coupling relationships. In cross-subject validation across 52 individuals, including patients in intensive care units, the system achieves an overall a</description>
+</item>
+<item>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-79653-9</link>
+<guid>5bf0cbe2354b1e90ed525c3c5dddcbf5122c91bbd2aa4576752d44fb3cd3a2ea</guid>
+<pubDate>Sun, 20 Dec 2026 06:45:23 GMT</pubDate>
+<description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
 </item>
 
 </channel>
