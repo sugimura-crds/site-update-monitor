@@ -4,105 +4,112 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Mon, 21 Dec 2026 00:02:26 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 06:00:04 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 IBM i でパスワードエラー 時に発生するエラーコードを調べてみる</title>
-<link>https://qiita.com/gomAnomalocaris/items/fb510bf853ed1565c49c</link>
-<guid>1e91ced421aabfc0e6a943280d2c929bf5ee17dfcfd9c62a7fbcb4db0461f895</guid>
-<pubDate>2026-12-21T08:51:20+09:00</pubDate>
-<description>IBM i のユーザーIDでログイン（サインオン）する際にパスワードが正しくないと、CPF4AA7 パスワード値が正しくない 、というエラーメッセージが出力されます。 具体的なパスワードエラーの理由は様々で、それは、CPF4AA7メッセージ内の理由コードを確認する事で判断で...</description>
+<title>【Qiita】 新製品IBM DataPower Interact Gateway（IDIG）を触ってみた【前編】API Connectとの違いと基本機能</title>
+<link>https://qiita.com/Ayumi_Kumagai/items/d5a02e3e2a37fc778b6e</link>
+<guid>6bbcf3a96322759bb38a25c053cc1f4a1632eaf2b645c7321c8f574d4134dd58</guid>
+<pubDate>2026-12-21T09:38:32+09:00</pubDate>
+<description>はじめに 生成AIの活用が広がり、AIエージェントが外部のツールや企業システムと連携する仕組みとして、MCP（Model Context Protocol）が注目されています。 こうしたAIエージェントとMCPツール、LLM、APIの間の通信を管理する製品が、IBM D...</description>
 </item>
 <item>
-<title>【Qiita】 AIX iostat -D のキュー統計を理解する：avgsqsz・avgwqsz・sqfull と queue_depth</title>
-<link>https://qiita.com/c_u/items/664dbb9b9be452d5ae04</link>
-<guid>1c9dac27859fb6c873b437ffb7cb691bd579cbc1ed61f6038f61d2b29523b11c</guid>
-<pubDate>2026-12-21T08:09:17+09:00</pubDate>
-<description>はじめに 本記事は、AIXのディスクI/Oのキューイング（queueing）の仕組みと、iostat の値が示す状態を、図で視覚化して理解しやすくすることを目的としています。 AIX環境でディスクI/Oの状況を確認するとき、iostat -D コマンドを使用すると、ディス...</description>
+<title>【Qiita】 製造業の設計プロセスにおけるオントロジー【理解編】：設計情報を「意味」でつなぐ考え方と構築手順</title>
+<link>https://qiita.com/komiyasa/items/14c98f4c1145a1778702</link>
+<guid>1979678b4590d59a36fc851e6adab20bbfe9cf05514e1b56c089977fab9a9cce</guid>
+<pubDate>2026-12-21T14:26:33+09:00</pubDate>
+<description>はじめに 製造業の設計部門では、次のような問いにすぐに答えられない場面が少なくありません。 ある材料の調達が止まった場合、どの製品のどの要求に影響が出るのか ある部品の形状を変更した場合、どの試験をやり直す必要があるのか 同じ機能を持つ部品で、過去にどのような不具合が発...</description>
 </item>
 <item>
-<title>【Qiita】 WRKACTJOBの画面を自動リフレッシュする</title>
-<link>https://qiita.com/gomAnomalocaris/items/43b8c9588a94a1c70e82</link>
-<guid>3f191ee538a41d81e76317ad1be7d37687bad3251c3c1c8ae123a0f1a02fc819</guid>
-<pubDate>2026-12-21T08:08:56+09:00</pubDate>
-<description>WRKACTJOBの画面を一定間隔でリフレッシュできます。 AS/400時代はこのような標準機能はありませんでしたが、いつ頃からできていたのか記憶にありません・・・(^^; 設定方法 まず WRKACTJOB コマンドを実行します。 PF24キー(Shift + F12...</description>
+<title>【Qiita】 OpenAI「Skydive」とは？ 話しかけるだけで ChatGPT がパソコンを操作する新機能を、仕組み・料金・安全策から解説</title>
+<link>https://qiita.com/Takuya__/items/5258e1dfcdb3d67c9f9a</link>
+<guid>69e4ffcc7279c1612edef2835035ce697c8db843b7cbd68c8ab8122e80814ba2</guid>
+<pubDate>2026-12-21T14:57:02+09:00</pubDate>
+<description>はじめに：AI にパソコン操作を「頼んで待つ」時代の終わり AI にパソコンを操作させる機能（コンピューター操作、Computer Use）は、ここ 1〜2 年で珍しいものではなくなりました。ただ、実際に使ってみると「頼んだら、終わるまで待つ」という使い方になりがちです...</description>
 </item>
 <item>
-<title>【Qiita】 Azure Virtual WANのルーティングインテント機能でAzure Bastionが接続できなかった話</title>
-<link>https://qiita.com/takumiida1/items/dd363dcae0edcf89081d</link>
-<guid>77b61adf089d9b896d65b31cb9b55bfa05a49091b316d06f590757c60369b601</guid>
-<pubDate>2026-12-21T07:06:54+09:00</pubDate>
-<description>こちらは IBMer有志のMicrosoft技術カレンダー Advent Calendar 2026 の21日目の記事です。 Summary Virtual WANハブでインターネット トラフィックのルーティングインテントを有効にすると、スポークVNetへ既定...</description>
+<title>【Qiita】 コーディングエージェントに「開発手法」ごと渡す superpowers を読み解く ― スキル15個の中身と、素の運用との違い</title>
+<link>https://qiita.com/nebourocket/items/0a305dcd5143e75019ed</link>
+<guid>808bde12988709b3482fb2c22c7ace9ecfda89af458fc2bbdb050505c770e01f</guid>
+<pubDate>2026-12-21T14:47:32+09:00</pubDate>
+<description>※PR: この記事にはAmazonアソシエイトリンクが含まれます。 こんにちは。コーディングエージェントを使っていると、こんな場面に心当たりはないでしょうか。「ログイン画面を作って」と頼んだら、要件を確認する前にいきなりコードが書き始まる。バグを直してほしいのに、原因を調べ...</description>
 </item>
 <item>
-<title>【Qiita】 Frontier Transformation Engineer バッジとは? 3 つの必須試験と、おすすめの勉強順🚀</title>
-<link>https://qiita.com/aktsmm/items/83403ba9a7c26b3fa241</link>
-<guid>7cc9ec749c07dc6c19cb88e3c55ed0b398728e52e3e7853523889652cdf7609a</guid>
-<pubDate>2026-12-21T07:07:50+09:00</pubDate>
-<description>この記事は Microsoft Azure Tech Advent Calendar 2026🎄 の 21 日目の記事 です。 こんにちは、3 試験のうち AI-103 だけ未受験のアーキテクトのやまぱん！です 😅 補足コメントや質問、いいね、拡散、ぜひお願いします 🥺！...</description>
+<title>【Qiita】 AI に「それ、モグラ叩きじゃない？」と言い続けている話</title>
+<link>https://qiita.com/r-mizuno/items/db9a516a92b0c94bf983</link>
+<guid>774ba32d4a31493770029df619f36d9afb4be2b10d40a8eef8fad31fd3356953</guid>
+<pubDate>2026-12-21T14:45:00+09:00</pubDate>
+<description>この記事は NEC イノベーション コミュニティ Advent Calendar 2026 の 21 日目の記事です。 はじめに 最近、仕事でよく使っている言葉は何だろうと考えてみたら、たぶん「モグラ叩き」でした。言っている相手はAIです。 この記事では、私がなぜAIに「...</description>
 </item>
 <item>
-<title>【Qiita】 論文を読み、解析を再現するAIエージェント：データサイエンス・アシスタント（DSA）</title>
-<link>https://qiita.com/keiji_ai_japan/items/9d9e2f7ed0f908233100</link>
-<guid>5a1894aaab9a9a4336dc26029d527016f65230c8e4863915622ee78422c4bb3b</guid>
-<pubDate>2026-12-21T08:38:48+09:00</pubDate>
-<description>概要 NeurIPS 2025 の GenAI for Health ワークショップで発表されたデータサイエンス・アシスタント（DSA）は、研究者が論文から直接、科学的な結果を再現できるよう支援するAIエージェントです。 DSBenchで示したこと ベンチマーク DSB...</description>
+<title>【Qiita】 環境を予測させるほどエージェントが下手になる？損失の正規化とターゲット整合が決める多ターンLLMの制御</title>
+<link>https://qiita.com/nebourocket/items/807e3c74b09ba197df58</link>
+<guid>806c05f76c3542405db767d3d406e7d39ab8bfafd0190f3d276250d72973a96a</guid>
+<pubDate>2026-12-21T14:35:12+09:00</pubDate>
+<description>※PR：本記事にはAmazonアソシエイトリンクが含まれます。 はじめに――「世界を予測できれば、行動も上手くなるはず」という素朴な期待 こんにちは。私は普段、マルチモーダルなAIやエージェントの研究まわりを追いかけながら、論文を読んでは自分の言葉で整理することを続けてい...</description>
 </item>
 <item>
-<title>【Qiita】 未経験でSAPコンサルタントになって1年、私はまだ生き残っています。</title>
-<link>https://qiita.com/Naotaka_Kawata/items/74445ab1d9582d26121f</link>
-<guid>fe71f3009460370c2d243c07dd78b022e5809d18fe40e3addd29f9199ee6126f</guid>
-<pubDate>2026-12-21T07:54:25+09:00</pubDate>
-<description>この記事は、SAP Advent Calendar 2026の12月21日分の記事として執筆しています。 はじめに SAPを一度も触ったことのない30代の未経験人材が、SAPコンサルタントになって1年が経ちました。 この1年は、「SAPを知らない自分が、組織で生き残るため...</description>
+<title>【Qiita】 GASライブラリの型管理CLI構想を捨てて、Agent Skillに作り直した話（dgs v0.2）</title>
+<link>https://qiita.com/luth/items/57eb1a486222b02649c9</link>
+<guid>557f5fcbca13fe6038d2d4f220bde8694562ee687dcb9571760aa33f7d254dea</guid>
+<pubDate>2026-12-21T13:29:09+09:00</pubDate>
+<description>こんにちは、luthです。 Google Apps Script（GAS）をローカルでTypeScript開発していると、だいたいどこかのタイミングで「GASの外部ライブラリ、型がなくてツラい問題」にぶつかりますよね。 私も以前、この課題を解決しようとして@ciderjs/...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code を環境構築作業へ適用した効果【連載：Claude Code で環境構築 8】</title>
-<link>https://qiita.com/dsol_y_matsuda/items/24100d0420c125ad9df3</link>
-<guid>55290370f39cbf216432496f449c9d5408ea8e9d6ee976dfb2a2a0380a9b91e1</guid>
-<pubDate>2026-12-21T07:19:47+09:00</pubDate>
-<description>はじめに この記事は はじめてのアドカレ 21 日目の記事です。 NTT ドコモソリューションズの松田と申します。 自社アドカレ には AI を使ったアレっぽい動画をこさえてみる というものも投稿してみましたが、一般のものは初参戦になります。連載最終回をアドカレに投稿する...</description>
+<title>【Qiita】 MCPとSkillsを置き換える新しいアーキテクチャ：企業のAIエージェントで、なぜCLIが標準になるのか</title>
+<link>https://qiita.com/connectonion/items/69c9fa6139c82c0975c1</link>
+<guid>87fe2af6a4588552707a18418a5f73edb5aa94e63bb563769f96d09f13d16fc7</guid>
+<pubDate>2026-12-21T11:24:45+09:00</pubDate>
+<description>企業の中で AI エージェントを組むとき、あるいは顧客のシステムに自動化を載せる FDE（Forward Deployed Engineer）として動くとき、紙の上では妥当に見えて、実際には高くつくやり方が二つあります。 一つは、MCP サーバーやコネクタを積み上げる方法で...</description>
 </item>
 <item>
-<title>【Qiita】 Grok Bot で Bot を作る Bot（dr eggbot）を使ってみた</title>
-<link>https://qiita.com/zumi0/items/77791abf46f085d6cd05</link>
-<guid>28e1a5e41dba2756f1930c7621e5c0621247fd2ddb7891061884bca4c47e1a01</guid>
-<pubDate>2026-12-21T07:12:42+09:00</pubDate>
-<description>はじめに 僕は Grok Bot で Bot を作るとき、基本的に dr eggbot を使っています。その後継として dr eggbot v2 が出たので、そもそも dr eggbot ってどんな Bot なのかと、v1 と v2 で何が違うのかを書いておこうと思います...</description>
+<title>【Qiita】 Gemini × Neo4j の共有コンテキストレイヤーを ADK と AuraDB Free で再現する</title>
+<link>https://qiita.com/maarai/items/23bf35f8d8df789b9305</link>
+<guid>2aac5ac1c3d375ffb037c0158475e89f944bced4cccd8578d36b62e7b7f1acf4</guid>
+<pubDate>2026-12-21T09:42:08+09:00</pubDate>
+<description>はじめに 2026年12月に公開された Google Cloud 公式ブログ「Neo4j エージェントを使用して Gemini にナレッジとコンテキストのレイヤーを追加する」では、複数システムにまたがるエージェント連携でナレッジグラフを共有コンテキストレイヤーとして使う構...</description>
 </item>
 <item>
-<title>【Qiita】 MuseがMacをポチポチ操作して、Hermes Agent × Discord × ローカルLLM環境を構築した話</title>
-<link>https://qiita.com/hamham/items/48800dd60e91e643726f</link>
-<guid>9174b3510053f394c355d474aa8f36bc25d423ec8940cce6b43015444ae353a7</guid>
-<pubDate>2026-12-21T07:59:42+09:00</pubDate>
-<description>はじめに ちょっと感動する体験をしたので共有します。 Muse（MetaのパーソナルAIエージェント）に、Hermes Agent（ローカルで動くAIエージェント）の環境構築をまるごとやらせてみた話です。 いわば「AIエージェントに、AIエージェントを作らせる」体験でした...</description>
-</item>
-<item>
-<title>【Qiita】 生成役と批評役のAIでコードを相互レビューさせ、ループを止める条件を作る</title>
-<link>https://qiita.com/k-keita/items/bf28dd776cfad6599d62</link>
-<guid>366727af76e8a2f3fd2b41fbf1fcdf90b45324e1b5ac229c9992e08706b62df7</guid>
-<pubDate>2026-12-21T07:09:59+09:00</pubDate>
-<description>はじめに AI にコードを書かせるとき、1 回の生成だけで終わらせず、別の AI にレビューさせて修正を繰り返す手法があります。 Anthropic の設計ガイドでは、この構成を Evaluator-Optimizer（評価役と改善役）パターンと呼んでいます。 ただし、自...</description>
+<title>【Anthropic】 Introducing Claude Conjectures</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>6052d16066ef43bafddc1b2b155f2a5693d13f1af00f5ee86f852704f4cdac1f</guid>
+<pubDate>Mon, 21 Dec 2026 05:58:43 GMT</pubDate>
+<description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/two-fish-with-one-net-temporal-fair-division-and-reconfiguration/</link>
-<guid>6845e2042d58b3c7af8c3448da03e249869b93204be7222c77c12161d31aa4c0</guid>
-<pubDate>Mon, 21 Dec 2026 00:01:25 GMT</pubDate>
+<link>https://research.google/pubs/the-power-of-sampling-for-finding-far-apart-bases-in-matroids/</link>
+<guid>b679701bb44caf5341e1c30cf9b37b8abf921f12343c204bbe4f1bb83aff11e9</guid>
+<pubDate>Mon, 21 Dec 2026 05:59:17 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
-<title>【AI agent】 Filter By:</title>
-<link>https://www.nature.com/articles/s41598-026-82871-2</link>
-<guid>5508269cb26b70cbae568a6cc382126ffe89e48f857c9c1d9a8bedd885b687e3</guid>
-<pubDate>Mon, 21 Dec 2026 00:01:34 GMT</pubDate>
-<description>Artificial intelligence has significantly advanced recommender systems, particularly in supporting personalized item ranking and conversational interaction. However, most existing approaches focus on prediction and ranking while relying on users for final decision making and task execution, limiting their effectiveness in complex, multi-constraint shopping scenarios. This paper presents DealAgent, an agentic AI framework for deal optimization within recommender systems, designed to bridge the gap between recommendation and actionable decision support. We formulate deal-oriented recommendation as a constrained sequential decision problem and propose a layered architecture integrating semantic task understanding, hybrid planning, multi-attribute deal optimization, and dynamic preference learning, with an explicit human payment boundary. The framework evaluates candidate items using a multi-attribute utility model that considers price structure, seller reliability, delivery conditions, and user preferences, including group-buy, subsidy, and coupon dependencies. We evaluated DealAgent in a 100-task field study on the Pinduoduo marketplace, where it brought 91.0% of the tasks to a check</description>
+<title>【AI4S】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80472-1</link>
+<guid>34a1ba4e6fb9aa8bd6c27f9c80101323eb38e66dffde8da1d830e4df34cbc032</guid>
+<pubDate>Mon, 21 Dec 2026 05:59:21 GMT</pubDate>
+<description>Comprehensive and high-fidelity multidimensional physiological monitoring is essential for complex cardiovascular disease management. However, existing monitoring technologies aiming to capture high-dimensional physiological signals are limited by physical monitoring capabilities. Here, we report an artificial intelligence-enhanced skin-conformal integrated patch for multimodal monitoring and autonomous diagnosis of cardiac diseases in intensive care units. A functional sensing adhesive layer maintains low-impedance skin coupling for up to 10 days, preserving high signal-to-noise ratios during vigorous activity or perspiration. To reduce incremental hardware complexity and wearer burden, our cross-modal generation framework reconstructs multidimensional respiratory waveforms from the physically acquired single-lead electrocardiogram, thereby avoiding the integration of an additional dedicated respiratory-sensing channel. These signals are fused via a Multimodal Residual Attention Network to capture complex, nonlinear cardiopulmonary coupling relationships. In cross-subject validation across 52 individuals, including patients in intensive care units, the system achieves an overall a</description>
 </item>
 <item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>e6b4ed3ed9aa556ba0005a7c45aecba70f05f1811523b6566f39a6070f451b10</guid>
-<pubDate>Mon, 21 Dec 2026 00:02:03 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-79653-9</link>
+<guid>dc936a8dd0746906748ac461cca99ae4df253ae208ba3465edf5c7f0c36b0df1</guid>
+<pubDate>Mon, 21 Dec 2026 05:59:24 GMT</pubDate>
+<description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
+</item>
+<item>
+<title>【AI agent】 A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings.</title>
+<link>https://www.nature.com/search?q=agentic+AI</link>
+<guid>d50a142cd17a3563edc1b461806bad30de157176e4586f6f56dd6f6b9b46e77e</guid>
+<pubDate>Mon, 21 Dec 2026 05:59:25 GMT</pubDate>
+<description>A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.</description>
+</item>
+<item>
+<title>【農業】 最新のプレスリリース一覧</title>
+<link>https://www.jircas.go.jp/ja/release/2026/press202624</link>
+<guid>212d166ff7b0b7f68f55e7201946343b5133be56ae76bf789a28e2e6fbdaa763</guid>
+<pubDate>Mon, 21 Dec 2026 05:59:51 GMT</pubDate>
+<description>研究所別一覧</description>
 </item>
 
 </channel>
