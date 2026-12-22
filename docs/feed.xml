@@ -4,112 +4,84 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Mon, 21 Dec 2026 22:10:30 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:25:06 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Claude Codeの「スキル」でテストケース作成を自動化したら、1機能あたり2人日ほど工数削減できた話</title>
-<link>https://qiita.com/over_/items/6bd29478efe91356ec42?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>14758bde454fa1975cd54213a27900a0decee60653ed46d7de42fc2dc40c7980</guid>
-<pubDate>2026-12-21T07:07:53+09:00</pubDate>
-<description>▼はじめに ゲーム開発のQAを担当しています、over_ です。 普段はテスト設計 / スケジュール管理といったタスクを担当しています。 昨今、社内ではAIの話題で持ちきりになっています。 そんな中、テストケース作成にAIを活用しているQAメンバーがいることを知りました...</description>
+<title>【Qiita】 Open Libertyでアプリとインフラのログをつなぐと、なぜかセキュリティ対策ができそう</title>
+<link>https://qiita.com/TSA2019/items/0f41338a4d78a87966cf</link>
+<guid>0bb05aaefda7d66a20e4f6c7b5218400032183515989cc2948f379644d29f579</guid>
+<pubDate>2026-12-22T12:12:45+09:00</pubDate>
+<description>「備品の登録画面が開けないんですけど……」 利用者に聞いた時刻でインフラ担当がアクセスログを調べると、備品登録画面へのアクセスは HTTP 403。直前には、同じ秒にログイン画面への POST が2件あり、応答は順に200、302でした。 一方、アプリ担当の手元には、認証に...</description>
 </item>
 <item>
-<title>【Qiita】 AIで楕円曲線暗号は危ないのか：ドイツBSIの勧告と2027年3月の期限</title>
-<link>https://qiita.com/satokan3/items/a19e4f4307fb25b39761</link>
-<guid>ab4f11e249d539bed62e3098886fd6048dea63a9fb74e2f3e509d45508181857</guid>
-<pubDate>2026-12-22T00:20:15+09:00</pubDate>
-<description>はじめに こんばんは！ GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 みなさん、PQC移行捗ってますか？ 2026年12月15日、ドイツ連邦情報セキュリティ庁（BSI）が「Auswirkungen fortschrittlicher KI-Mo...</description>
+<title>【Qiita】 若手3人で振り返るCheck Pointセキュリティ ～IDS/IPSのPoCからERM・AEVの活用まで～</title>
+<link>https://qiita.com/mscis_intellilink/items/a3439ec77cab6101f94e</link>
+<guid>07d0e10eb20ee8112cb2a395f2fa80d18291720270bd4e68ddde1867f1518e73</guid>
+<pubDate>2026-12-22T07:08:54+09:00</pubDate>
+<description>1．はじめに こんにちは！ 今回、Check PointのAdvent Calendarに、NTTデータ先端技術の若手3名で参加させていただくことになりました。 私たちは普段の業務の中で、Check Point製品の保守・運用をはじめ、製品を活用したセキュリティに関する検...</description>
 </item>
 <item>
-<title>【Qiita】 抜けのない文書を作るハーネスエンジニアリング ― 試験書づくりでスクリプト・サブエージェント・人の分担を試した話</title>
-<link>https://qiita.com/sho_sininen/items/19b8562e0648e9e58875</link>
-<guid>560c5c884497f5482e8a937bf502e76c5f887c5e20a3a9f71bd8730c592bc0f9</guid>
-<pubDate>2026-12-22T07:09:25+09:00</pubDate>
-<description>AI に作らせた試験書に自信を持てなかった リリース前の検証で使う試験書を Claude Code で作っていたのですが、確認すべき項目を網羅できているのかに自信を持てずにいました。結局は自分が仕様と試験書を読み比べていました。 そこでハーネスエンジニアリングを実験的に試...</description>
+<title>【Qiita】 【図解】3分でわかる！IPA「AIセキュリティ短信」2026年12月号</title>
+<link>https://qiita.com/yamama_books/items/0715edd47723a4f8f29a</link>
+<guid>0900c5c07f3fc2b4d8c9c2bda5f42ea8db06ac27a79708f4d8a368ed9880dc95</guid>
+<pubDate>2026-12-22T12:11:13+09:00</pubDate>
+<description>はじめに AIを使ったサイバー攻撃だけでなく、AI基盤の脆弱性や開発端末のAIツールなど、AIを取り巻くセキュリティの話題が増えてきました。 IPAが公開した「AIセキュリティ短信 2026年12月号」を読んで、AIセキュリティの4つの観点と、注目されている6つの動向を...</description>
 </item>
 <item>
-<title>【Qiita】 個人開発のためのログの残し方</title>
-<link>https://qiita.com/QuQuLa89/items/f6908fe4fe13be75ecb5</link>
-<guid>83b2ac344bc8d428702b727ad1cac9eaff4e7cf2127bd90d27366f5d996d1ebf</guid>
-<pubDate>2026-12-22T07:09:01+09:00</pubDate>
-<description>はじめに 皆様初めまして！ QuQuLa89です。 「キュキュラ・ハチキュー」とお読みください。 なんと初のアドベントカレンダーに参加です！ こちらに参加いたしました！ この記事は個人開発者用の記事となっております。 今回はAIと一緒に開発する際「どんなログを残せば...</description>
+<title>【Qiita】 AgentCore IdentityにSlackのトークンを預けてAIエージェントから連絡してみた</title>
+<link>https://qiita.com/manaty/items/30503a43c85d9c756148</link>
+<guid>acefc2ef5cd4d88c4b1655f8624b388c1466a3b57357a96f704b7ea31dd6902a</guid>
+<pubDate>2026-12-22T12:10:48+09:00</pubDate>
+<description>この記事は「AIエージェントくん育成しちゃうぞ Advent Calendar 2026」の22日目の記事です。 はじめに こんにちは、マナティです！ バイト先の連絡って、店長さんからLINEとかのグループに「明日は棚卸しなので早めに来てください」みたいな業務連絡...</description>
 </item>
 <item>
-<title>【Qiita】 AI エージェント向けのエンドポイントを追加するときの IAP 設定</title>
-<link>https://qiita.com/Jumons/items/4ad12d1537d501fb998a</link>
-<guid>f6a3fee505b778258b9825e4b07928cef5e9ae89583e9b7d0bfbba99b117e47e</guid>
-<pubDate>2026-12-22T07:07:48+09:00</pubDate>
-<description>はじめに こんにちは、インティメート・マージャーの十文字です。 既存サービスにAI エージェント向けの API を足すとき、エンドポイントを分けただけでは足りない場面があると思います。新しい URL から呼んでも、CLI が取得した ID トークンが既存の API にも使...</description>
+<title>【Qiita】 【Day 32】ログと監査：AI の作業を後から説明するために残す4つの記録</title>
+<link>https://qiita.com/FPT_Oshima/items/e0eff328c73e8ceee7a7</link>
+<guid>59549e146180789eaaadaa2cc2c7599414f62507f106acc364b51a0be2a966ca</guid>
+<pubDate>2026-12-22T12:09:22+09:00</pubDate>
+<description>連載「インフラ一筋23年、ソフトウェア開発は専門外だった私が Claude Code で社内業務を“自動運転”にするまで」第32回 〜 show run は指が覚えているのに、Linux と Python には苦手意識しかないエンジニアの40日間 〜 AI に任せた...</description>
 </item>
 <item>
-<title>【Qiita】 人工と文芸 第4回 残るものには人の跡がある</title>
-<link>https://qiita.com/spumoni/items/ac2c6b9bbbbfb5987abf</link>
-<guid>651400268217bc63acab7fb85e00416c89fb4cc3024b643c70a83c3bd2476909</guid>
-<pubDate>2026-12-22T07:06:45+09:00</pubDate>
-<description>Ridley Scott監督の『ブレードランナー』（1982年）の終わり近くで、レプリカントのRoy Battyは、死ぬ直前に短い独白をする。自分が見てきたものを挙げ、その瞬間はやがて時の中に失われると言い、それを雨の中の涙にたとえる。この場面は、公開から40年以上たった今...</description>
+<title>【Qiita】 Anthropic が Claude Opus 5.6 と Sonnet 5.6 を公開など、12/22 の AI ニュース</title>
+<link>https://qiita.com/xdaily/items/d6475fae14bea7785bbd</link>
+<guid>068ef7d41b2bb617d9dc2407e367962cac94df83bd500e58d353fb4c8473395f</guid>
+<pubDate>2026-12-22T11:20:54+09:00</pubDate>
+<description>開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月22日更新。今日は 12 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Anthropic、Claude Opus 5.6 と So...</description>
 </item>
 <item>
-<title>【農業】 Famine projected in three areas of South Sudan as UN agencies call for urgent action</title>
-<link>https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en</link>
-<guid>d9366fb0225ae0431e6cd10be88dba276938266cb087d7457f63778077f62a89</guid>
-<pubDate>Mon, 21 Dec 2026 12:00:00 Z</pubDate>
-<description></description>
-</item>
-<item>
-<title>【自動自律実験】 Rest Ye Merry, Scientists: a song for this year&#x27;s science news</title>
-<link>https://www.nature.com/articles/d41586-026-04166-w</link>
-<guid>377051ead72afc3f805026a9e2e36bea486cfd2934d5b6dad059c838b992af9c</guid>
-<pubDate>2026-12-21</pubDate>
-<description>A scientific year in review, carol-style.</description>
-</item>
-<item>
-<title>【自動自律実験】 US NSF pushes for fast-track PhDs for science students</title>
-<link>https://www.nature.com/articles/d41586-026-04133-5</link>
-<guid>c96a054c19b46a145ff98b0b123c51cb6fa70a4593789a6b6cf15cd3dac063d0</guid>
-<pubDate>2026-12-21</pubDate>
-<description>The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.</description>
-</item>
-<item>
-<title>【自動自律実験】 How to spot the career wins sitting in your inbox</title>
-<link>https://www.nature.com/articles/d41586-026-03968-2</link>
-<guid>9c6c1e51c885180f7c2ade8ccecba6f690f95b9d1709416b875d059e75dba4f4</guid>
-<pubDate>2026-12-21</pubDate>
-<description>Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.</description>
+<title>【Qiita】 AI Agentの階層・役割分担をPythonで動かし、HTMLで可視化する</title>
+<link>https://qiita.com/k-keita/items/58aa5596b1bdfdd467c8</link>
+<guid>5dda2d23f2ed646d3de76442d29cd16779f41b08ce249610c41889338c586b62</guid>
+<pubDate>2026-12-22T07:11:37+09:00</pubDate>
+<description>はじめに 複数の AI エージェントにタスクを分担させると、単一エージェントより複雑な処理を並列に進められます。 一方で、階層が深くなるほど「どのエージェントが誰に何を委譲したのか」「どこが処理時間のボトルネックになっているのか」がコンソールログだけでは追いにくくなります...</description>
 </item>
 <item>
 <title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
 <link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>fff032c8b755f6c341dda319f8973e7cbc3d7c6e66a4ad8b64f1dc720eaa16c4</guid>
-<pubDate>Mon, 21 Dec 2026 22:09:40 GMT</pubDate>
+<guid>1cade6d8ba77218316a50921fe01ebe0b30b4217cbc04e86af87f259c15a530f</guid>
+<pubDate>Tue, 22 Dec 2026 03:24:07 GMT</pubDate>
 <description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-data-driven-biophotonic-skin-model-for-wearable-sensing/</link>
-<guid>762889262dfd2844a71cde22198215f550ab6647973d41aef2c69d6f7310bca5</guid>
-<pubDate>Mon, 21 Dec 2026 22:09:43 GMT</pubDate>
+<link>https://research.google/pubs/depth-cot-tradeoffs-in-transformers-a-look-at-path-following/</link>
+<guid>58c655803b511e637969ac7d6a2b000c09220a61ad433745280969b56c42594a</guid>
+<pubDate>Tue, 22 Dec 2026 03:24:15 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-80472-1</link>
-<guid>31de5bda5ab9dc336e4029404e7c786f682f8bb71155fb024fb599eb6e566da5</guid>
-<pubDate>Mon, 21 Dec 2026 22:09:46 GMT</pubDate>
+<guid>4afc74722e661e8acda35d7faeedd5941398ebfe4a47454a275fbfde275b56d8</guid>
+<pubDate>Tue, 22 Dec 2026 03:24:19 GMT</pubDate>
 <description>Comprehensive and high-fidelity multidimensional physiological monitoring is essential for complex cardiovascular disease management. However, existing monitoring technologies aiming to capture high-dimensional physiological signals are limited by physical monitoring capabilities. Here, we report an artificial intelligence-enhanced skin-conformal integrated patch for multimodal monitoring and autonomous diagnosis of cardiac diseases in intensive care units. A functional sensing adhesive layer maintains low-impedance skin coupling for up to 10 days, preserving high signal-to-noise ratios during vigorous activity or perspiration. To reduce incremental hardware complexity and wearer burden, our cross-modal generation framework reconstructs multidimensional respiratory waveforms from the physically acquired single-lead electrocardiogram, thereby avoiding the integration of an additional dedicated respiratory-sensing channel. These signals are fused via a Multimodal Residual Attention Network to capture complex, nonlinear cardiopulmonary coupling relationships. In cross-subject validation across 52 individuals, including patients in intensive care units, the system achieves an overall a</description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-79653-9</link>
-<guid>4b4777e7a991d32a0c565c48ea7d870908d145abe984019bf23bc62cad803b9c</guid>
-<pubDate>Mon, 21 Dec 2026 22:09:49 GMT</pubDate>
+<guid>b52da12855b7e12388809dc89023ec21735e69febfad951f7156961d69baed39</guid>
+<pubDate>Tue, 22 Dec 2026 03:24:22 GMT</pubDate>
 <description>Artificial intelligence (AI) is increasingly evaluated for its capacity to enhance expert human performance, yet the inverse paradigm, an AI agent supported by a human expert, is rarely studied. Here we investigate both directions of human-AI collaboration in brain tumour imaging assessment. Eleven board-certified radiologists assess 564 cases across ten datasets and four countries in a prospective, multi-reader randomised crossover reader study, predicting contrast enhancement from pre-contrast magnetic resonance imaging alone, with and without AI segmentation support. Accuracy and confidence, and their alignment, improve for both agents when each supports the other. AI support raises radiologist balanced accuracy from 0.698 to 0.743 and reduces reporting time from 45.6 to 30.6 seconds per case. Radiologist input raises the AI’s balanced accuracy from 0.824 to 0.842 and its confidence-accuracy correlation from −0.078 to 0.272. Synergistic gains arise when human and AI support one another, underscoring the value of bidirectional augmentation over replacement. The applications of human and AI collaboration in healthcare need significant evaluation. In this study of bidirectional hum</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>b90f31c72c4ae20eabc88e2b9bba67c695e50ae1c930b7f42730df971f540310</guid>
-<pubDate>Mon, 21 Dec 2026 22:10:13 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
