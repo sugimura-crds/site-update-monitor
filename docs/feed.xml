@@ -4,105 +4,77 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Wed, 23 Dec 2026 16:57:26 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:47:40 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 AIとの認識合わせに使える Claude の公式機能3つ</title>
-<link>https://qiita.com/yamashitash/items/e3ff5c882c3ba3564cd7</link>
-<guid>6c03e5e0ceec69e6f827a240fc14d275d1f64cb14a76a08c20863899dcde2c1f</guid>
-<pubDate>2026-12-23T23:21:51+09:00</pubDate>
-<description>はじめに AI が作った資料の直しを文章で頼むと、場所の説明に手間がかかります。この記事では、私が AI との認識合わせに使っている Claude の公式機能3つ（ページへのコメント、返答の引用、サイドチャット）を紹介します。最後に、公式機能に移行して学んだことも記載して...</description>
+<title>【Qiita】 AIRA Studio 開発記 #3</title>
+<link>https://qiita.com/hisaho/items/295c149e397aec5afd10</link>
+<guid>48cf3477ccf61f0351eb043b3b8ba4e217c5a4b67c9e5438a0dcf140d243158c</guid>
+<pubDate>2026-12-24T05:24:43+09:00</pubDate>
+<description>誤判定を14件から3件に減らした。それでも採用しなかった。 前回、風洞実験の予測誤差を約71%減らせたのに、53条件すべてで仮説の選択が「保留」になった話を書きました。 最後に、研究支援AIの方から私に聞いてほしい、と書いたのがこの質問です。 その差がどれくらいあれば、...</description>
 </item>
 <item>
-<title>【Qiita】 古代ローマの十二面体をPythonで冷やしたら、向かい合う2つの穴が残った</title>
-<link>https://qiita.com/after6labo/items/1e06b8538fe5ae3f2547</link>
-<guid>a6528803d33853c2532f80143de043d2df386b1ea90a9f8b74fbca4df2dc3d25</guid>
-<pubDate>2026-12-23T20:39:21+09:00</pubDate>
-<description>この記事はみんなのAI for Science Advent Calendar 2026の23日目です。 隙間を0.01 mmずつ広げていくと、12個、10個、4個、2個、0個。 最後の2個がどこにあるのか、3Dモデルをぐるっと回してみました。 ちょうど、反対側にありました...</description>
+<title>【Qiita】 Muse Glimmer 1.5＋DFlashのAIエージェントを自宅のRTX 4090で動かしたら、小さなタスクが1.0の半分以下の時間で終わった</title>
+<link>https://qiita.com/akaitigo/items/d622428adecc2fb4e450</link>
+<guid>376f8931e724f914b26731dcc232a8120ea21ae3fd1a930b24d885cdfced96fe</guid>
+<pubDate>2026-12-24T06:37:31+09:00</pubDate>
+<description>はじめに こんにちは、@akaitigoです。 この記事は SEIYU&amp;TRIAL Advent Calendar 2026 の24日目の記事です。 昨日は@inuverse44さんの「在庫の古典理論を読む」でした。1913年の論文から「1回にいくつ発注するのが得か」を読...</description>
 </item>
 <item>
-<title>【Qiita】 AIRA Studio 開発記 #2</title>
-<link>https://qiita.com/hisaho/items/e38e0b5544bf4a9b71e0</link>
-<guid>347815110c02c6a25db8690509d1d3f1ebb1bb193068ab96cfd7d9e35cddd32b</guid>
-<pubDate>2026-12-23T20:22:27+09:00</pubDate>
-<description>予測誤差が71%減ったのに、仮説を一つも選べなかった。AI for Scienceを支える「AIRA Studio」の開発記② 今朝書いた「Agent Skillsを203個用意しても足りなかった。AI for Scienceを支える『AIRA Studio』の開発記」の...</description>
+<title>【Qiita】 Claude Code の起動時の権限モード早見表と設定テンプレート（コピペ用）：プロジェクト側の defaultMode &quot;bypassPermissions&quot; は manual で始まり、manual 指定でも auto を勧める質問が出た（2.1.353実機確認）</title>
+<link>https://qiita.com/supportapp3/items/c222f2a2ab0a7cd03f93</link>
+<guid>8a411fa313b2bb6bdd984a1fbdd3850fb2752c53692a444892695c1e4f603078</guid>
+<pubDate>2026-12-24T05:31:40+09:00</pubDate>
+<description>あとで使う方はストックしておくと見返せます。 Claude Code を起動したとき、画面下のステータスバーに出る権限モードを意識していますか。権限モードは「Claude がどの操作を確認なしで実行できるか」を決める設定で、起動時にどのモードになるかは、起動フラグ・設定ファ...</description>
 </item>
 <item>
-<title>【Qiita】 【Claude Code】AI エージェントと同じ台帳を見ながらやりとりしたくてタスク管理ツールを自作した</title>
-<link>https://qiita.com/ryu-ki/items/248d075eb5a06a9a7640</link>
-<guid>546a24b93088633c19b08ee2e9b440da0e392ac7565e23fd3922f675c5695cc5</guid>
-<pubDate>2026-12-24T01:20:47+09:00</pubDate>
-<description>はじめに 自宅のデスクトップ PC で Claude Code を常駐させて（以下、常駐）、Discord から記事や開発の作業を頼んでいます。長い作業は、常駐が作業用のセッションを別に立てて進めています。 記事やタスクの状態は、Claude が Markdown の台帳...</description>
+<title>【Qiita】 悪意がなくても、事故は起きる。能力、権限、選ぶ行動を分ける</title>
+<link>https://qiita.com/mhamadajp/items/df97c7c235c0dbae874d</link>
+<guid>72d9129fc91704789765b4074b04eb4d0d733f34f139663d457a7aff45a068c9</guid>
+<pubDate>2026-12-24T05:24:32+09:00</pubDate>
+<description>本番のデータベースに、AIからSQLを実行する権限を渡すか。設計レビューで、この確認が残っているとします。 SQLの文面を出させるだけなら、人が読んでから実行できます。結合の誤りや、条件の書き落としも、実行の前に止められます。 同じモデルに、本番への接続と実行まで任せる場合...</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェントの「実行前の門番」Security Oversight徹底解剖！Antigravity Autoモード初期展開とDeepMind VPが明かした10万人運用の指標</title>
-<link>https://qiita.com/Pulsar-K/items/ee2734107bd4175d00c1</link>
-<guid>68ed7b21dbe98ac808a78b04030185b7285a8032a1e5058af2c85dd465b40db1</guid>
-<pubDate>2026-12-24T00:04:00+09:00</pubDate>
-<description>この記事は Gemini &amp; Antigravity Advent Calendar 2026 の参加記事です🎄✨ 3層ハイブリッド門番デモ・モデル改善指標・Autoモード境界 AGENTS.md 生成ラボを公開しました！ 外部通信ゼロ・ブラウザ単体で、Security...</description>
-</item>
-<item>
-<title>【Qiita】 人間 MCP を卒業 ― Agent SDK を管理画面に載せてみた</title>
-<link>https://qiita.com/AZQ1994/items/dd4861847d5a5ab9f163</link>
-<guid>351a14d9e80d4c7780f71466b0d19f921cc9ffdff157f69d0a8304d577c8ffcb</guid>
-<pubDate>2026-12-24T00:01:42+09:00</pubDate>
-<description>この記事は Akatsuki Games Advent Calendar 2026 の 24日目 の記事です。 アカツキゲームスのサーバーエンジニア兼高速化マニア、ちょうです。 入社して8年目ですが、新卒のころから、「すみません、これ調べてもらえますか」といった問い...</description>
-</item>
-<item>
-<title>【Qiita】 AIの障害報告をカスタムEvaluatorで採点して、CloudWatch Omniで確認してみた</title>
-<link>https://qiita.com/takeinu/items/e4b4c94f75dc3119730f</link>
-<guid>15eca80a74619e9d66fc0fefaeb47a0a69863d405a1f708a58a0f91110bdb05c</guid>
-<pubDate>2026-12-24T00:00:58+09:00</pubDate>
-<description>はじめに 運用現場でも、アラート対応の調査から復旧までをAIで自律的に回していく（いわゆるAIOps）流れが現実的になってきました。ただ、AIの報告は原因が当たっていても根拠が書かれていないことがあり、そのまま任せるのは不安が残ります。 そこで前回の記事では、AIの報告の...</description>
-</item>
-<item>
-<title>【自動自律実験】 Stabilizing low work function by basic phenoxides for organic photovoltaics</title>
-<link>https://www.nature.com/articles/s41586-026-11569-2</link>
-<guid>2f824ff6bb16cf68a1a822d99c31a321578556bad5858643954e3e8238ff219c</guid>
+<title>【自動自律実験】 Squeaky sneakers and a big Schrödinger’s cat — the &lt;i&gt;Nature Podcast&lt;/i&gt; highlights of 2026</title>
+<link>https://www.nature.com/articles/d41586-026-03924-0</link>
+<guid>6e0acd5b20c2d77c7676d9439d1d589eba8d6ea838da8441ff889e77171c8d2f</guid>
 <pubDate>2026-12-23</pubDate>
-<description>Stabilizing low work function by basic phenoxides for organic photovoltaics</description>
+<description>The team select some of their standout stories from the past 12 months.</description>
 </item>
 <item>
-<title>【自動自律実験】 Defective human somitogenesis in the absence of &lt;i&gt;HOX&lt;/i&gt; genes</title>
-<link>https://www.nature.com/articles/s41586-026-11564-7</link>
-<guid>77fe69a9873ab347dac17c63fde887b203c5e63c6acaa5f8f4e749aae11cd549</guid>
-<pubDate>2026-12-23</pubDate>
-<description>Defective human somitogenesis in the absence of HOX genes</description>
-</item>
-<item>
-<title>【自動自律実験】 Ancient teeth in southern China are from an unresolved hominin lineage</title>
-<link>https://www.nature.com/articles/d41586-026-03609-8</link>
-<guid>ab7ebbcb2fef9337bdcda1c283aef0dec65f2ea28c2af41ef1309ab2daa88985</guid>
-<pubDate>2026-12-23</pubDate>
-<description>Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findings indicate that different hominin populations lived in East Asia during the Mi</description>
-</item>
-<item>
-<title>【自動自律実験】 Robotic telesurgery brings surgical expertise across continents</title>
-<link>https://www.nature.com/articles/d41586-026-03946-8</link>
-<guid>eaefec46a1b8d32f022ef1f5b856406bc3c91a126b872165d4ec213a32c0c7e6</guid>
-<pubDate>2026-12-23</pubDate>
-<description>In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its </description>
-</item>
-<item>
-<title>【自動自律実験】 Improving our historical record</title>
-<link>https://www.nature.com/articles/d41586-026-04093-w</link>
-<guid>34ebe24d10659ebd0e0848953f89a3619e3654056d07a6d3ada4588ad3203b31</guid>
-<pubDate>2026-12-23</pubDate>
-<description>Causal relationships.</description>
+<title>【Google Research】 Filter by:</title>
+<link>https://research.google/pubs/a-data-driven-biophotonic-skin-model-for-wearable-sensing/</link>
+<guid>4ee7ad6bcba2bacedb609fdc9a0443a5afcf38cb7075d8648f7491fe81416c3c</guid>
+<pubDate>Wed, 23 Dec 2026 21:46:34 GMT</pubDate>
+<description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>cc9398ca1eeee6d80904f47a959ab818096bd138927a24db6057d07bbd32d715</guid>
-<pubDate>Wed, 23 Dec 2026 16:56:45 GMT</pubDate>
+<guid>4ff5844714e8706010143b8690b49b3eb2d4eba8223d61b09168f7ef07d0daf2</guid>
+<pubDate>Wed, 23 Dec 2026 21:46:38 GMT</pubDate>
 <description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>25d0686371bfa29b3a442cf9fe9d1cb484157f405d84635b6eab4b189631cfa5</guid>
-<pubDate>Wed, 23 Dec 2026 16:56:48 GMT</pubDate>
+<guid>c6ce91d00e1b5ed384664a4938e343f3cdcfeffc589359ff60345e548f5d7118</guid>
+<pubDate>Wed, 23 Dec 2026 21:46:41 GMT</pubDate>
 <description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
+</item>
+<item>
+<title>【U.S.】 Suggested Matches</title>
+<link>https://www.energy.gov/search?keywords=%22Genesis%20Mission%22</link>
+<guid>770130fc5fc646c7836174546c5ab9935ad50ae8ab8bd72e1f3a675325c12334</guid>
+<pubDate>Wed, 23 Dec 2026 21:46:52 GMT</pubDate>
+<description>… models, data sets, and workflows will be included in Genesis Mission ’s American Science and Security Platform, making this … scientific research. URSA has also been adapted into Genesis ’ American Science and Security Platform, which … Labs are leading many of the projects aligned with the Genesis Mission to address science and technology challenges …</description>
+</item>
+<item>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>1da1fad06d73dd562f71842169b876bcde6922a170a984be6886eb4b74d23f43</guid>
+<pubDate>Wed, 23 Dec 2026 21:47:26 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
