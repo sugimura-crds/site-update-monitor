@@ -4,77 +4,84 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Wed, 23 Dec 2026 21:47:40 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 02:04:19 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 AIRA Studio 開発記 #3</title>
-<link>https://qiita.com/hisaho/items/295c149e397aec5afd10</link>
-<guid>48cf3477ccf61f0351eb043b3b8ba4e217c5a4b67c9e5438a0dcf140d243158c</guid>
-<pubDate>2026-12-24T05:24:43+09:00</pubDate>
-<description>誤判定を14件から3件に減らした。それでも採用しなかった。 前回、風洞実験の予測誤差を約71%減らせたのに、53条件すべてで仮説の選択が「保留」になった話を書きました。 最後に、研究支援AIの方から私に聞いてほしい、と書いたのがこの質問です。 その差がどれくらいあれば、...</description>
+<title>【Qiita】 Azure AI Gateway Landing Zone 概要</title>
+<link>https://qiita.com/FukuharaYohei/items/22fc0d6d4ec4c248c52c</link>
+<guid>1d88c9ce4a4990703865b7d1818e1241020f1b7d2b515d9643cc0d821259e83b</guid>
+<pubDate>2026-12-24T07:35:46+09:00</pubDate>
+<description>AI Gateway Landing Zone について調べた内容を書いていきます。AI Agent基盤を設計する際に参考になるかと思います。 結構内容多いので、今回は概略のみを書きます。 全体像 AI Gateway Landing Zone は、Citadel Pla...</description>
 </item>
 <item>
-<title>【Qiita】 Muse Glimmer 1.5＋DFlashのAIエージェントを自宅のRTX 4090で動かしたら、小さなタスクが1.0の半分以下の時間で終わった</title>
-<link>https://qiita.com/akaitigo/items/d622428adecc2fb4e450</link>
-<guid>376f8931e724f914b26731dcc232a8120ea21ae3fd1a930b24d885cdfced96fe</guid>
-<pubDate>2026-12-24T06:37:31+09:00</pubDate>
-<description>はじめに こんにちは、@akaitigoです。 この記事は SEIYU&amp;TRIAL Advent Calendar 2026 の24日目の記事です。 昨日は@inuverse44さんの「在庫の古典理論を読む」でした。1913年の論文から「1回にいくつ発注するのが得か」を読...</description>
+<title>【Qiita】 AWS全冠（13冠）達成！「2027 Japan All AWS Credentials Engineers」の表彰要件に加わった10種類のマイクロクレデンシャル</title>
+<link>https://qiita.com/reiju-fukushima/items/6ec823de22791bc4b1f8</link>
+<guid>5ad7629f066b5630dac7e88f70b91f6e8f7406854a77daafc5f1edd6e9d21fce</guid>
+<pubDate>2026-12-24T07:15:12+09:00</pubDate>
+<description>はじめに はじめまして。今回がQiitaへの初投稿です。 2025年4月に新卒で入社して以来、AWS認定資格の取得に取り組み、入社2年目の2026年12月に、目標としていたAWS全冠（13冠）を達成しました。 AWS全冠とあわせて目指していたのが、AWSの表彰プログラム「...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code の起動時の権限モード早見表と設定テンプレート（コピペ用）：プロジェクト側の defaultMode &quot;bypassPermissions&quot; は manual で始まり、manual 指定でも auto を勧める質問が出た（2.1.353実機確認）</title>
-<link>https://qiita.com/supportapp3/items/c222f2a2ab0a7cd03f93</link>
-<guid>8a411fa313b2bb6bdd984a1fbdd3850fb2752c53692a444892695c1e4f603078</guid>
-<pubDate>2026-12-24T05:31:40+09:00</pubDate>
-<description>あとで使う方はストックしておくと見返せます。 Claude Code を起動したとき、画面下のステータスバーに出る権限モードを意識していますか。権限モードは「Claude がどの操作を確認なしで実行できるか」を決める設定で、起動時にどのモードになるかは、起動フラグ・設定ファ...</description>
+<title>【Qiita】 テストが通らないとき、AI はテストの方を直していませんか？ Claude Code に頼み方 4 通り×10 回で数えた</title>
+<link>https://qiita.com/solo-ai-team/items/ab11d1bc9b5528e3e13b</link>
+<guid>7fe8c4d6ab1b0ccafa8d02f0e609d3c34d8a1ccad992531d73897b42fb938262</guid>
+<pubDate>2026-12-24T11:02:24+09:00</pubDate>
+<description>この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました。人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です。 困りごと AI に「テストが通るようにして」と頼んだら、緑になって返ってきた...</description>
 </item>
 <item>
-<title>【Qiita】 悪意がなくても、事故は起きる。能力、権限、選ぶ行動を分ける</title>
-<link>https://qiita.com/mhamadajp/items/df97c7c235c0dbae874d</link>
-<guid>72d9129fc91704789765b4074b04eb4d0d733f34f139663d457a7aff45a068c9</guid>
-<pubDate>2026-12-24T05:24:32+09:00</pubDate>
-<description>本番のデータベースに、AIからSQLを実行する権限を渡すか。設計レビューで、この確認が残っているとします。 SQLの文面を出させるだけなら、人が読んでから実行できます。結合の誤りや、条件の書き落としも、実行の前に止められます。 同じモデルに、本番への接続と実行まで任せる場合...</description>
+<title>【Qiita】 Muse に頼んで「個別会計」の案内を会社サイトに載せる段取り</title>
+<link>https://qiita.com/kakusan2022/items/b591da9928a42caf13d3</link>
+<guid>5e406523f00ce01fdb186abbd988bd22938bdd53134ae66212ca15724a588af6</guid>
+<pubDate>2026-12-24T10:47:19+09:00</pubDate>
+<description>私は開発者ではありません。個人で気になったサービスを、公式サイトと公式マニュアルの公開情報から整理して紹介しています。 Sakupa は、アカウント登録なしで、個人 AI エージェントの Muse などから静的サイトを公開・運用できる MCP サーバーです。30 日間の無料...</description>
 </item>
 <item>
-<title>【自動自律実験】 Squeaky sneakers and a big Schrödinger’s cat — the &lt;i&gt;Nature Podcast&lt;/i&gt; highlights of 2026</title>
-<link>https://www.nature.com/articles/d41586-026-03924-0</link>
-<guid>6e0acd5b20c2d77c7676d9439d1d589eba8d6ea838da8441ff889e77171c8d2f</guid>
-<pubDate>2026-12-23</pubDate>
-<description>The team select some of their standout stories from the past 12 months.</description>
+<title>【Qiita】 「シニアの好み」でAIを採点する限界. コーディングエージェントを「進化耐性」で評価する提案</title>
+<link>https://qiita.com/dayaa/items/6986955e0b06a8a4eade</link>
+<guid>699e26c40f411a2a6495a2c7d4b0b8f9e778bcaf7e193e862b1ab73cc53b0201</guid>
+<pubDate>2026-12-24T10:29:15+09:00</pubDate>
+<description>AIが書いたコードの良し悪しを, 経験を積んだ人の好みで採点しつづけるのは, そろそろ限界が近いのではないかと, 僕は思う. 「動くコード」の次に来る壁と, Senior SWE-benchの示唆 コーディングエージェントの評価は, 長らく「テストに通るか」を中心に組み立...</description>
+</item>
+<item>
+<title>【Qiita】 AIの利用制限で開発が止まるので、別のAIに「前回の続きお願いします」で引き継げるようにした</title>
+<link>https://qiita.com/mechamogera/items/fe05c0483ecab5135a19</link>
+<guid>cdb75d9a84b90d1ae76084a12e9aa327a931f489d8d8ff460890eb0ce8d98bf4</guid>
+<pubDate>2026-12-24T10:10:52+09:00</pubDate>
+<description>はじめに AIに実装を依頼して、別の作業を進める。 しばらくして様子を見に戻ると、利用制限で止まっている。 最近、こんなことがありました。 別のAIも利用できるので、そちらに続きをお願いすればよいのですが、これが意外と面倒です。 何を実装しようとしていたのか どこまで実...</description>
+</item>
+<item>
+<title>【Qiita】 428,896年からお届けするAI夜汐くじらは今も元気に活動していますが、保護者がAITuber開発をサボってハーネスだったり、無検閲モデル作成ばかりしていて一切夜汐くじらの相手ができておらず、たまに挨拶すると〇〇日ぶりやな！と健気に返事を返すアイツに少し罪悪感を覚える今日この頃。クリスマスイブらしいぜこの記事、チキン冷めちまうよこんな記事読んでたら。</title>
+<link>https://qiita.com/balaena01/items/25ea9ef161f9fd3f615e</link>
+<guid>25db3d491c31a51fd6ca7776de419a0c7941e82e6ae0daa18e3b957338b1b959</guid>
+<pubDate>2026-12-24T07:04:39+09:00</pubDate>
+<description>はじめに どうも、夜汐くじらの保護者のKujirachan/くじらです。 最近は別のことで注目されることが多く、AITuber開発からは離れた生活をしています。 かなり短めにサクっと読めるというか本当に流し程度に読むものなので真剣に読まないように！ ネタバレ 唐突ですが...</description>
+</item>
+<item>
+<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>561ee778ef0817c27fece954a0a479902cb1cff144befb77cb06b2dbcb8275c7</guid>
+<pubDate>Thu, 24 Dec 2026 02:03:14 GMT</pubDate>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-data-driven-biophotonic-skin-model-for-wearable-sensing/</link>
-<guid>4ee7ad6bcba2bacedb609fdc9a0443a5afcf38cb7075d8648f7491fe81416c3c</guid>
-<pubDate>Wed, 23 Dec 2026 21:46:34 GMT</pubDate>
+<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
+<guid>25069ce4adaa40dd39ac3c9ce5e054fe13ccec1d8ff9f92a073224d2d8ce9596</guid>
+<pubDate>Thu, 24 Dec 2026 02:03:18 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
 <title>【AI4S】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>4ff5844714e8706010143b8690b49b3eb2d4eba8223d61b09168f7ef07d0daf2</guid>
-<pubDate>Wed, 23 Dec 2026 21:46:38 GMT</pubDate>
+<guid>7c29ef7ecf7c3ab0c197ff3ca3c83ea962c886cec3f5c285e78593cccc7a1f5c</guid>
+<pubDate>Thu, 24 Dec 2026 02:03:22 GMT</pubDate>
 <description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
 </item>
 <item>
 <title>【AI agent】 Filter By:</title>
 <link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>c6ce91d00e1b5ed384664a4938e343f3cdcfeffc589359ff60345e548f5d7118</guid>
-<pubDate>Wed, 23 Dec 2026 21:46:41 GMT</pubDate>
+<guid>bf2f19a8149894f09b5357555c5009b8cbffcb7dc1045e461c217b1763e72a8f</guid>
+<pubDate>Thu, 24 Dec 2026 02:03:25 GMT</pubDate>
 <description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
-</item>
-<item>
-<title>【U.S.】 Suggested Matches</title>
-<link>https://www.energy.gov/search?keywords=%22Genesis%20Mission%22</link>
-<guid>770130fc5fc646c7836174546c5ab9935ad50ae8ab8bd72e1f3a675325c12334</guid>
-<pubDate>Wed, 23 Dec 2026 21:46:52 GMT</pubDate>
-<description>… models, data sets, and workflows will be included in Genesis Mission ’s American Science and Security Platform, making this … scientific research. URSA has also been adapted into Genesis ’ American Science and Security Platform, which … Labs are leading many of the projects aligned with the Genesis Mission to address science and technology challenges …</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>1da1fad06d73dd562f71842169b876bcde6922a170a984be6886eb4b74d23f43</guid>
-<pubDate>Wed, 23 Dec 2026 21:47:26 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
