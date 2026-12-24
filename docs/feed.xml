@@ -4,63 +4,56 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Thu, 24 Dec 2026 16:41:50 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:44:54 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 IBM Application Modernization Acceleratorの導入前に確認しておきたいこと</title>
-<link>https://qiita.com/MiyukaNishio/items/47d4a2eda8b138645d6f</link>
-<guid>132cd0c887f5a010343a8c5b8adca2ad2d483fda54d90e2de2e7e02928a32454</guid>
-<pubDate>2026-12-24T18:41:46+09:00</pubDate>
-<description>1. はじめに 本記事では、IBM Application Modernization Accelerator（以下、AMA）の導入を検討している方向けに、対応プラットフォーム、必要なリソース、アクセスキーの種類、およびインストール時の注意点について紹介します。 また、A...</description>
+<title>【Qiita】 【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた</title>
+<link>https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>db9c2e3ed2cb13f91c0dcc560d8bb778a40ef223ffbc2d0989eaabd34970084d</guid>
+<pubDate>2026-12-23T00:55:51+09:00</pubDate>
+<description>はじめに 先日、Amazon CloudWatch Logsの「アカウント単位の保持期間ポリシー」を試した記事を書きました。 すると、こんな質問をもらいました。 「Terraformで設定した保持期間とポリシーの値が違うと、apply後も差分が出続けるのでは」という...</description>
 </item>
 <item>
-<title>【Qiita】 Bobを育ててみた</title>
-<link>https://qiita.com/oreoandrio/items/61a22a74330a7df3232b</link>
-<guid>b2ca693a2617a02931cb4616d89c984948274c8d8672e34ac1490e1b63ca0455</guid>
-<pubDate>2026-12-24T18:21:29+09:00</pubDate>
-<description>はじめに AIコーディングアシスタントのBobを毎日使っていると、「今月どれくらい使ったんだろう？」と思うことはありませんか。 しかし、トークン使用量は数字で見ても正直ピンときません。 そこで、Bobを使えば使うほどポイントが貯まり、そのポイントでBobにごはんやインテリ...</description>
+<title>【Qiita】 AIを導入したのに仕事が楽にならない本当の理由：「AIが働ける職場」をつくる4つの条件</title>
+<link>https://qiita.com/maya-bot/items/1257cd000fb3d53715b9</link>
+<guid>e66adbcfe09f3762db559cca57b90658e001cd40e831371a4f6b7e2e8a1b0ab9</guid>
+<pubDate>2026-12-25T05:42:08+09:00</pubDate>
+<description>「AIを導入したのに、思ったほど仕事が楽にならない」。そう感じている職場は少なくありません。 原因は、AIの性能ではないことがよくあります。AIに渡す情報が足りない、AIが読めない形で置かれている、何を作ってほしいのか決まっていない、出てきたものを誰も説明できない。こうした...</description>
 </item>
 <item>
-<title>【Qiita】 Fabric data engineering agent（Project Osmos）を解説</title>
-<link>https://qiita.com/matayuuu/items/b0d240924ed6bfd3bf68</link>
-<guid>d47ac8eaab3490ec6ac59fb196dcb4ba3e4d723a47dcf06c14996db458641054</guid>
-<pubDate>2026-12-25T01:00:29+09:00</pubDate>
-<description>2026 年 1 月、Microsoft は、AI エージェントを活用したデータエンジニアリングプラットフォームを開発する Osmos 社の買収を発表しました。 その後、同年 9 月の Microsoft Fabric のアップデートで、Fabric data engine...</description>
+<title>【Qiita】 Claude Code の --worktree は .worktreeinclude に書いた .env を .claude/worktrees にコピーする：claude -p では終了後も残り、元の .env を書き換えても既存のコピーは古いままだった（2.1.353で確認）</title>
+<link>https://qiita.com/supportapp3/items/e516465efdd4c1df1426</link>
+<guid>9b2cffba4e8f5ce8176cb83a143275694c4f53b442fe4419626e3c5b11c3a85a</guid>
+<pubDate>2026-12-25T05:15:17+09:00</pubDate>
+<description>結論 Claude Code 2.1.353 で claude --worktree を使い、リポジトリ直下に .worktreeinclude を置いたときの挙動を、ダミーキーを入れた .env で実機確認しました。 .worktreeinclude がない場合：w...</description>
 </item>
 <item>
-<title>【Qiita】 論文に使えるAgent Skillsを工程別に28件まとめた（調査・執筆・検証・発表）</title>
-<link>https://qiita.com/SatoshiGachiFujimoto/items/4715783f8c27d6b3293f</link>
-<guid>93c41c7dc011d1ca3c3963a2e30811fbafc72a4c72916422d30c740947a3e6d3</guid>
-<pubDate>2026-12-25T01:15:21+09:00</pubDate>
-<description>Xで気になった論文関係のAgent Skillsやガイドを記録し、リンク先のGitHubや記事まで確認してきたメモを、工程別に整理しました。収録は28件（調査・関連研究9件、執筆・構成・図表11件、検証6件、発表2件）です。 先に結論です。汎用性と即効性が高いのは次の3つで...</description>
+<title>【Qiita】 Claude CodeとCodexでosFoundryのノートを共有メモリにする前の確認ポイントまとめ</title>
+<link>https://qiita.com/bestai/items/353a7bfe65cb9ba9b726</link>
+<guid>f813dffbe7583f80774075f84553c6536e5ce419d05dbda56d413fd42cddc16f</guid>
+<pubDate>2026-12-25T04:19:07+09:00</pubDate>
+<description>この記事でやること Claude CodeとCodex CLIが同じosFoundryのノートを「プロジェクトの記憶」として読み書きするとき、事前にそろえておきたい項目をチェックリストにします 2つのエージェントが同時に記憶を更新しても、片方の書き込みが消えない書き方を...</description>
 </item>
 <item>
-<title>【Qiita】 同じポートなのに、開発サーバーは2つ同時に起動できてしまう</title>
-<link>https://qiita.com/bestai55/items/556167d9ce4299bef90a</link>
-<guid>a579c6d6948fb069f66a6446d673bc4f9098938d6632c2197e5c83ba59387164</guid>
-<pubDate>2026-12-25T00:43:53+09:00</pubDate>
-<description>ターミナルを3つ開いてください。1分で終わります。 1つ目で、PythonのWebサーバーを起動します。 python3 -m http.server 3456 --bind 127.0.0.1 2つ目で、同じ3456番にNodeのサーバーを起動します。 node -e ...</description>
-</item>
-<item>
-<title>【Qiita】 Cloudflare WorkersとリモートMCPで、AIエージェントと共有するタスク管理ダッシュボードを作ってみた！</title>
-<link>https://qiita.com/nokonoko_1203/items/d8a8aa2d81b0d2f4e0d0</link>
-<guid>b87240d4497c692e95156b6e4ad09355dc6142313425ef9c9d1b67d639d57669</guid>
-<pubDate>2026-12-25T00:41:18+09:00</pubDate>
-<description>みなさんこんにちは！！！ 以前ClaudeのArtifacts上に作って運用していた自分専用のタスク管理ダッシュボードを、見た目と全機能（表・看板・案件別・カレンダー・確認カード）はそのままに、Cloudflare Workers＋D1＋リモートMCPで動くWebアプリへ作...</description>
-</item>
-<item>
-<title>【Qiita】 gomi-cal #11: 富山県の 14 市町村のごみカレンダーを、Claude Duet で 5 つずつ流れ作業で作る</title>
-<link>https://qiita.com/kaz-utashiro/items/9fefe643cd1a2415f0a1</link>
-<guid>d4b2decf9912c3c0827140441b22983f5d8b6bac61863abe941390116a8c797f</guid>
-<pubDate>2026-12-25T00:21:37+09:00</pubDate>
-<description>この記事は「AIエージェントと作る、私の街のゴミカレンダー」の 11 日目。自治体のごみ収集日を、AI エージェントに機械可読なオープンデータにしてもらう japan-gomi-data の作業を記録している。 下の表の市町村にお住まいの方は、実際の収集日を必ず...</description>
+<title>【Qiita】 文脈圧縮と仕様変更の中で生成AIと協働する。Museで実際に起きた事と、入口・台帳・申告で補った記録</title>
+<link>https://qiita.com/mryo0826/items/607fa81848a2054827fd</link>
+<guid>5c1b36dbad7fbaf04ca85c0726323153411a7d502c55782276f27015e1c7c51a</guid>
+<pubDate>2026-12-25T03:22:24+09:00</pubDate>
+<description>文脈圧縮と仕様変更の中でAIエージェントと協働する。Museで実際に起きた事と、入口・台帳・申告で補った記録 生成AIと人間が協働して記事を書くシリーズです。今回は、外交担当の Muse が調べて本文を書き、私が調べる条件を決め、裁定し、直しました。 前回の内政担...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
-<guid>a2c2ea5a2e2708b554903af57162327e68b67d3fd113170e463c8240c8bb0947</guid>
-<pubDate>Thu, 24 Dec 2026 16:40:43 GMT</pubDate>
+<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
+<guid>ec3d11cdfdeb0d8abc730560a33c66bbf3026ce01d1ea7c27f1a7dca683d77d1</guid>
+<pubDate>Thu, 24 Dec 2026 21:44:23 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>fd7d25161c1f17bf57b77a35278c432b2724b0e977a43a6e9c9a11fa4b82c68a</guid>
+<pubDate>Thu, 24 Dec 2026 21:44:37 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
