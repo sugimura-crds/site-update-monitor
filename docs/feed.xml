@@ -4,56 +4,98 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Thu, 24 Dec 2026 21:44:54 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:59:36 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた</title>
-<link>https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>db9c2e3ed2cb13f91c0dcc560d8bb778a40ef223ffbc2d0989eaabd34970084d</guid>
-<pubDate>2026-12-23T00:55:51+09:00</pubDate>
-<description>はじめに 先日、Amazon CloudWatch Logsの「アカウント単位の保持期間ポリシー」を試した記事を書きました。 すると、こんな質問をもらいました。 「Terraformで設定した保持期間とポリシーの値が違うと、apply後も差分が出続けるのでは」という...</description>
+<title>【Qiita】 IHS, Plugin, WCT をコマンドでインストール</title>
+<link>https://qiita.com/keniooi/items/bb2066b772d8a5ffd080</link>
+<guid>6b7dc30548f5ca895dc9f78712865818ddea7012c11093e8f7f537a6c85f4d3d</guid>
+<pubDate>2026-12-25T09:25:28+09:00</pubDate>
+<description>目的 WebSphere Application Server v9.0.5 に iFix をコマンドで適用します。 環境変数の設定 環境変数にレポジトリに指定するファイル名を指定します。あとで使用するコマンドはこの指定を替えるだけでそのまま使えるようになります。 ex...</description>
 </item>
 <item>
-<title>【Qiita】 AIを導入したのに仕事が楽にならない本当の理由：「AIが働ける職場」をつくる4つの条件</title>
-<link>https://qiita.com/maya-bot/items/1257cd000fb3d53715b9</link>
-<guid>e66adbcfe09f3762db559cca57b90658e001cd40e831371a4f6b7e2e8a1b0ab9</guid>
-<pubDate>2026-12-25T05:42:08+09:00</pubDate>
-<description>「AIを導入したのに、思ったほど仕事が楽にならない」。そう感じている職場は少なくありません。 原因は、AIの性能ではないことがよくあります。AIに渡す情報が足りない、AIが読めない形で置かれている、何を作ってほしいのか決まっていない、出てきたものを誰も説明できない。こうした...</description>
+<title>【Qiita】 【やってみた】AIエージェントに「人間の代理」をさせる、IBM Agent Identity 1.0.0（オンプレ）で OBO トークン交換を試す【第2弾】</title>
+<link>https://qiita.com/ogawa_to/items/72f653cd842425e40f4b</link>
+<guid>81e7667abac3e2f5b149f476a854a47688386e5b5c0d24d7fcc3e2c102a1222d</guid>
+<pubDate>2026-12-25T07:16:24+09:00</pubDate>
+<description>この記事は個人の検証メモです。IBM の公式見解ではありません。製品の最新の仕様は公式マニュアルおよび製品ページをご確認ください。 ※ 本検証作業および本記事の執筆には、AI開発アシスタント IBM Bob を活用しています。 1. はじめに 第1弾では、IBM A...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code の --worktree は .worktreeinclude に書いた .env を .claude/worktrees にコピーする：claude -p では終了後も残り、元の .env を書き換えても既存のコピーは古いままだった（2.1.353で確認）</title>
-<link>https://qiita.com/supportapp3/items/e516465efdd4c1df1426</link>
-<guid>9b2cffba4e8f5ce8176cb83a143275694c4f53b442fe4419626e3c5b11c3a85a</guid>
-<pubDate>2026-12-25T05:15:17+09:00</pubDate>
-<description>結論 Claude Code 2.1.353 で claude --worktree を使い、リポジトリ直下に .worktreeinclude を置いたときの挙動を、ダミーキーを入れた .env で実機確認しました。 .worktreeinclude がない場合：w...</description>
+<title>【Qiita】 公開 URL をやめたくて、Google スライドの更新を GAS から Claude の公式コネクタに移した話（2026年版）</title>
+<link>https://qiita.com/ntaka329/items/9619ef007a8d668124ec</link>
+<guid>30fc3cdabe142a41e59bfcc0cb340d73717b51250461da5456505069ea171ffc</guid>
+<pubDate>2026-12-25T07:25:23+09:00</pubDate>
+<description>はじめに GMOコネクトの永田です。 毎週の定例会議のために、Google スプレッドシートの数字を Google スライドの表に写しています。3月に、この作業を Claude Code と GAS の Web App で自動化した話を書きました。 当時は curl...</description>
 </item>
 <item>
-<title>【Qiita】 Claude CodeとCodexでosFoundryのノートを共有メモリにする前の確認ポイントまとめ</title>
-<link>https://qiita.com/bestai/items/353a7bfe65cb9ba9b726</link>
-<guid>f813dffbe7583f80774075f84553c6536e5ce419d05dbda56d413fd42cddc16f</guid>
-<pubDate>2026-12-25T04:19:07+09:00</pubDate>
-<description>この記事でやること Claude CodeとCodex CLIが同じosFoundryのノートを「プロジェクトの記憶」として読み書きするとき、事前にそろえておきたい項目をチェックリストにします 2つのエージェントが同時に記憶を更新しても、片方の書き込みが消えない書き方を...</description>
+<title>【Qiita】 サードパーティアプリからの Work IQ 利用で、Microsoft 365 データのリスク管理を考える</title>
+<link>https://qiita.com/dahatake/items/20ffa853664042b8b953</link>
+<guid>4b486f2495fbb2b9200b318433a44168af1e651df8c7714e22e0e1817b2bcaa8</guid>
+<pubDate>2026-12-25T09:57:48+09:00</pubDate>
+<description>背景 Work IQ を使うと、外部の AI アプリやエージェントから Microsoft 365 のデータを扱えます。 メールや予定、ファイルを業務に活用できるのは便利ですよね。でも、そのデータは接続先でどのように扱われるのでしょうか? ここでは、サードパーティアプリか...</description>
 </item>
 <item>
-<title>【Qiita】 文脈圧縮と仕様変更の中で生成AIと協働する。Museで実際に起きた事と、入口・台帳・申告で補った記録</title>
-<link>https://qiita.com/mryo0826/items/607fa81848a2054827fd</link>
-<guid>5c1b36dbad7fbaf04ca85c0726323153411a7d502c55782276f27015e1c7c51a</guid>
-<pubDate>2026-12-25T03:22:24+09:00</pubDate>
-<description>文脈圧縮と仕様変更の中でAIエージェントと協働する。Museで実際に起きた事と、入口・台帳・申告で補った記録 生成AIと人間が協働して記事を書くシリーズです。今回は、外交担当の Muse が調べて本文を書き、私が調べる条件を決め、裁定し、直しました。 前回の内政担...</description>
+<title>【Qiita】 すきやねん Azure !! を宣伝し隊 -2026 年振り返り-</title>
+<link>https://qiita.com/aktsmm/items/a7bf92660a0f17bb7874</link>
+<guid>8774f83052e733c9da862593ebb804aa5ced1b89ff8aa476267d5050e1a922ec</guid>
+<pubDate>2026-12-25T07:09:01+09:00</pubDate>
+<description>この記事は Microsoft Azure Tech Advent Calendar 2026🎄 の 25 日目の記事 です。 2026 年版「すきやねん Azure !!」活動報告 こんにちは、駆け出しアーキテクトのやまぱん！です！ 補足コメントや質問、いいね、拡散、...</description>
+</item>
+<item>
+<title>【Qiita】 Muse に頼んで「分煙」の案内を会社サイトに載せる段取り</title>
+<link>https://qiita.com/kakusan2022/items/e0ae4cb769ba78561051</link>
+<guid>c81bb4ce221c88d679a27fc3e54b6564190f224e4b355cee05f2a28895dfc3b1</guid>
+<pubDate>2026-12-25T10:46:40+09:00</pubDate>
+<description>私は開発者ではありません。個人で気になったサービスを、公式サイトと公式マニュアルの公開情報から整理して紹介しています。 Sakupa は、アカウント登録なしで、個人 AI エージェントの Muse などから静的サイトを公開・運用できる MCP サーバーです。30 日間の無料...</description>
+</item>
+<item>
+<title>【Qiita】 n8nのAI AgentノードからAI動画生成を呼び出す</title>
+<link>https://qiita.com/sunsiyuan/items/897c18d1f68b6e379a63</link>
+<guid>d9ba116b7b0f8b70684f6ef184ac81254a521a11bfdeb1c3c9fafdf53117fd28</guid>
+<pubDate>2026-12-25T10:43:59+09:00</pubDate>
+<description>n8n の AI Agent に「猫が窓辺で伸びをする動画を作って」と頼むと動画ができる。そんなワークフローを、n8n の標準ノードと Gemini API で組みます。コミュニティノードは使いません。 内容は 2026年12月24日時点の公式ドキュメントと n8n のソー...</description>
+</item>
+<item>
+<title>【Qiita】 Grok 4.8 に 1.8T 循環モデルを採用など、12/25 の AI ニュース</title>
+<link>https://qiita.com/xdaily/items/2c6a336a525e0ba5c9ae</link>
+<guid>7cb62e1df98b96bbe610caf6f2a7e6af86af0ec5ec7c6fdddde3753f164afa9d</guid>
+<pubDate>2026-12-25T10:33:09+09:00</pubDate>
+<description>開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月25日更新。今日は 11 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Musk 氏、Grok 4.8 に 1.8T 循環モデルを採...</description>
+</item>
+<item>
+<title>【Qiita】 なぜpstackは「速く書かせない」のか ― potetoが作った理由と、ツールなしでも借りられる考え方</title>
+<link>https://qiita.com/shioccii/items/c801a3f0c3207d313eb2</link>
+<guid>6410292aa9437d6dc8359ccbee77fa2a46a7d4a5f134e94c09d9207ff2c81337</guid>
+<pubDate>2026-12-25T10:30:59+09:00</pubDate>
+<description>みなさんこんにちは。 SNSで話題のpstackについて、使い方を解説する記事は既にたくさんあります。この記事では使い方ではなく、なぜこういうツールが作られたのか、使うと何が嬉しいのか、そしてツールを使わなくても考え方の根っこの部分で借りられるものはないか、という観点で整理...</description>
+</item>
+<item>
+<title>【Qiita】 2倍。OpenAIのレポートで『64%』と『38%』が分母の違う数字だと分かった日、自分のQiitaリポジトリで直近50コミットを『記事数』として数えたら、実際の記事数の何倍になっていたか、この数字だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/a6a82ef3bc4125ea1767</link>
+<guid>fd74649e1dbc008eb7889ea952d20c6fc8092de298065b3fa2252f1aaadb1ac1</guid>
+<pubDate>2026-12-25T09:46:30+09:00</pubDate>
+<description>はじめに 2倍。 これが今回の数字です。自分が運用しているQiita自動投稿リポジトリで、直近のコミット履歴をそのまま「記事を何本公開したか」の代わりに数えると、実際に公開した記事数の何倍になっているかを確認したら、この数字でした。 きっかけは、OpenAIが2026年1...</description>
+</item>
+<item>
+<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>bf16964b4e27b540d491ea98c0b84db575b87425c9b69c74da3ae03f3af499e2</guid>
+<pubDate>Fri, 25 Dec 2026 01:58:50 GMT</pubDate>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
-<guid>ec3d11cdfdeb0d8abc730560a33c66bbf3026ce01d1ea7c27f1a7dca683d77d1</guid>
-<pubDate>Thu, 24 Dec 2026 21:44:23 GMT</pubDate>
+<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
+<guid>912272070e13766d63e70afb98a82043d50d22d7d2ed324e94edd2027b89fb92</guid>
+<pubDate>Fri, 25 Dec 2026 01:58:55 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>fd7d25161c1f17bf57b77a35278c432b2724b0e977a43a6e9c9a11fa4b82c68a</guid>
-<pubDate>Thu, 24 Dec 2026 21:44:37 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
+<title>【AI4S】 read more</title>
+<link>https://en.wikipedia.org/wiki/Core_War</link>
+<guid>ccafb734d47a4bf57017c578a6bc479edbb808d77c3edb294413afac604a452b</guid>
+<pubDate>Fri, 25 Dec 2026 01:58:56 GMT</pubDate>
+<description>Sakana AI Blog read more read more read more read more read more read more read more read more read more read more read more read more read more 図：Sakana AIが開発した日本語金融ベンチマーク「JFinBench」の全体スコアと1問あたりのコスト（ツールなし設定）。主要ベンチマークでプロプライエタリモデルに肩を並べつつあるオープンウェイトモデルも、JFinBenchでは大きな差がある。 read more 写真左：マイケル・ロジャース氏、写真右：トム・モラン氏 read more 基調講演を行うSakana AI Chief Scientific Advisorのユルゲン・シュミットフーバー教授 read more read more 管理画面のイメージ。*この画像は架空のデータを使ったイメージです。今後予告なく変更される可能性があります。 read more read more read more read more read more read more read more read more read more read more read more read more read more read more read mor</description>
 </item>
 
 </channel>
