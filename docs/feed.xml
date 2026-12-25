@@ -4,84 +4,56 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Fri, 25 Dec 2026 16:06:33 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 21:24:53 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Copilot Cowork や Claude Desktop の Computer Use で 技術検証を自動化</title>
-<link>https://qiita.com/katohiro_fi/items/e13fffc573fbaa22c485</link>
-<guid>d50007d43e41eb95c4c0abd13154845165eea2a724c06aa45737015d8c9cc3dd</guid>
-<pubDate>2026-12-25T23:29:44+09:00</pubDate>
-<description>今日はアドベントカレンダーの最終日ですね。 IBMer有志のMicrosoft技術カレンダー Advent Calendar 2026 では色々と技術検証の記事を投稿しましたが検証の操作はほぼ全て AI に任せていました。 使用したツールは Copilot Cowork と...</description>
+<title>【Qiita】 新卒2年目、決められない私が「判断」について考えたこと</title>
+<link>https://qiita.com/futomaru/items/0c03e518537d512d8212?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>9661a4ba6ae25b7f636ea9951039d8be8119422af14559bd20ca8552003d53ec</guid>
+<pubDate>2026-12-25T07:09:23+09:00</pubDate>
+<description>はじめに こんにちは！ 新卒2年目になり、仕事にも少しずつ慣れてきました。。と言いたいところですが、正直なところ、まだまだ未熟だなと感じております。 もちろん、知識や経験が足りないのは大きいです。ただ、最近になって、原因は別のところにもあるのでは、と思っています。 それは...</description>
 </item>
 <item>
-<title>【Qiita】 Copilot Cowork 1ヶ月1万クレジット生活（クレジット節約 と 品質の差異）</title>
-<link>https://qiita.com/katohiro_fi/items/142d09f75792e310c978</link>
-<guid>0e7973822071b4c16c7bcfa19ac489a4b53c362b72403add8db8789108d50e44</guid>
-<pubDate>2026-12-25T23:10:24+09:00</pubDate>
-<description>サマリー Copilot Cowork は便利ですが、使った分だけクレジットがかかります。 そこで、昔のテレビ番組の「1ヶ月1万円生活」にならって、クレジットを節約しながら 1か月1万クレジットで暮らせるのか を測ってみました。 例えば、PowerPoint のファイル作...</description>
+<title>【Qiita】 PMOはAIで消滅するのか？最新論文を調べて、PMOの仕事と組織の再設計を考える</title>
+<link>https://qiita.com/Iyugo/items/ad173cc7e016061d212a</link>
+<guid>af3a799ec79f07f8b264d38975b50f854f531362a9545776aa8c042b63ae7d62</guid>
+<pubDate>2026-12-26T06:21:25+09:00</pubDate>
+<description>はじめに 私はITコンサルの企業で働いているエンジニアで、現在はPMOに所属しています。 仕事をしているとPMOという役割を目にする機会が多いのですが、エンジニアの立場から見ると「これ、どこまで専門的な判断が必要なんだろう？」と疑問に感じることもあります。 特に弊社は...</description>
 </item>
 <item>
-<title>【Qiita】 要約対決！Amazon Connectのデフォルト要約とIBM Bobの要約はどちらがわかりやすいのか！？</title>
-<link>https://qiita.com/kamayan57/items/e3a85310110b9a5d1e4e</link>
-<guid>c786790b18db7873533d276f003685c6048154eb0e2e368568de05599b8e7bd2</guid>
-<pubDate>2026-12-25T22:22:04+09:00</pubDate>
-<description>はじめに Amazon Connectには、生成AIを活用して通話内容を自動的に要約する機能があります。 オペレーターが通話終了後に対応内容を振り返ったり、応対履歴を確認したりする際に便利な機能です。 ただ、実際に使ってみると、要約内容が少し淡白に感じることもあります。 ...</description>
+<title>【Qiita】 Claude Code の auto memory は MEMORY.md の先頭だけを次のセッションに載せる：オフにしてもファイルは残り、autoMemoryDirectory をリポ内にすると MEMORY.md が git status に出た（2.1.353で確認）</title>
+<link>https://qiita.com/supportapp3/items/73b6ee008f21894e1657</link>
+<guid>008884d856a28ea19d5a1d7f3f4429d4eb539bd005d9047af4b1b6fb9b8e17cc</guid>
+<pubDate>2026-12-26T05:17:26+09:00</pubDate>
+<description>結論 Claude Code 2.1.353 の auto memory（Claude が会話をまたいで自分用のメモを残す機能）について、保存場所に目印入りの MEMORY.md を置き、ローカルのモック API に届いたリクエストの中身で「読み込まれたか」を確かめました...</description>
 </item>
 <item>
-<title>【Qiita】 Bedrock の Claude Managed Agents を AgentCore Runtime でセットアップしてみた(最後は 403 で中断)</title>
-<link>https://qiita.com/duelist2020jp/items/3574b849797da760f6ee</link>
-<guid>29b90b0ab7d3803b6bdbc32ceef2745206a1e621af0fd488f26b0cd61ff22ad9</guid>
-<pubDate>2026-12-25T22:12:35+09:00</pubDate>
-<description>はじめに 今年のAWS re:Invent2026において、Amazon Bedrock に、Anthropic の Managed Agents と同じ API で動く「Claude Managed Agents」(プレビュー)が発表されました。 Claude Mana...</description>
+<title>【Qiita】 Google Antigravityの「Remote Agents」で実現する、セキュアな自律型開発とリモート運用の実践設計</title>
+<link>https://qiita.com/sauna_daisuki_engineer/items/bcc0a9ba36298b668c7a</link>
+<guid>4b811197e72cef16ccfd618e23f485d5458b6ff61bef81e1b153f92c363f76e9</guid>
+<pubDate>2026-12-26T03:29:42+09:00</pubDate>
+<description>はじめに お疲れ様です！サウナ大好きエンジニア（Google Cloud Partner Top Engineer 2027 Fellow）の嶋井謙太です。 以前の記事では、Google Antigravity（agy）の「Swarm」と「Orchestrator」を使...</description>
 </item>
 <item>
-<title>【Qiita】 osFoundryでClaude CodeとCodex CLIを使い分ける前の確認ポイントまとめ</title>
-<link>https://qiita.com/bestai/items/b106e7844edf60e1dcc5</link>
-<guid>06fa59e8db33a796f8689bf531e7041c1ce4660377528532e30c5a3052bde471</guid>
-<pubDate>2026-12-26T00:29:23+09:00</pubDate>
-<description>この記事でやること osFoundryのworkerやresearcherにClaude CodeかCodex CLIを割り当てる前に、確認しておくところを順番に並べます 「Codexを選んだらツールが出てこない」「回答が流れてこない」「チャット系の役割に置けない」の...</description>
-</item>
-<item>
-<title>【Qiita】 画像・動画生成AIを使わないアニメ制作：Devinと開発する2Dアニメーションツール「Aniframe」</title>
-<link>https://qiita.com/tenzylama/items/5c0da9752ddd224df284</link>
-<guid>68c5ba05beacb5d051cb626b1771a1c7e2dba9a12d774c75762c423cc697cf7a</guid>
-<pubDate>2026-12-26T00:08:43+09:00</pubDate>
-<description>この記事は、Devin Advent Calendar 2026の12月23日分の記事です。 はじめまして。個人開発者として、2Dアニメ制作に取り組んでいるTenzyです。 いまのAIアニメ制作というと、プロンプトを入力して、完成した画像や動画を生成する流れが中心です。速い...</description>
-</item>
-<item>
-<title>【Qiita】 AIに作業を任せたら、確認画面で止まった。確認の置き方は3点＋別枠1つ</title>
-<link>https://qiita.com/HirokiTorii/items/de35d395ea9fdf13cc0e</link>
-<guid>db61638b386ecf4487d6c2684620206017bc7726ffa7dc1138e10dd624ac9beb</guid>
-<pubDate>2026-12-26T00:07:33+09:00</pubDate>
-<description>朝起きたら、頼んでいた作業が途中で止まっていました。「許可しますか？」の確認画面に答える期限が切れていたためです。安全のための確認が、作業を止めていました。 結論は、日常の確認を3点に置くことです。始める前、金額が大きくなる瞬間、いつもと違うことが起きた瞬間。ただし削除・...</description>
-</item>
-<item>
-<title>【Qiita】 廃止した工程を、ツールがまだ勧めてくる — 消し忘れるのは「案内の文言」です</title>
-<link>https://qiita.com/nomurasan/items/92ba4d13cb083ef55166</link>
-<guid>9bd830bbcf524b67184e6eea3d3b28a57357168b8fe9552e6348af54639ad552</guid>
-<pubDate>2026-12-25T23:54:50+09:00</pubDate>
-<description>この記事は、Qiita Advent Calendar 2026 のプレゼント企画「その技術的負債、どう向き合っていますか？」（メシウス）の参加記事です。 仕上げは AI との協働でやっています。筆者の会話の記録と、AIの作業の記録をもとに、本文は AI と書いてい...</description>
-</item>
-<item>
-<title>【Qiita】 エージェント実行ログを1%ではなく100%評価する：LangChain raven-1の2段階アーキテクチャとコスト計算</title>
-<link>https://qiita.com/r3dtuxedo/items/8af9f655a446a687a11a</link>
-<guid>c3224b696f32a8ca5ecb32b8da3e9c44035ff163d12bb171c193518eb53d8b39</guid>
-<pubDate>2026-12-26T00:54:28+09:00</pubDate>
-<description>翻訳について: この記事は、筆者自身の英語オリジナル記事（Medium公開）を日本語に翻訳・ローカライズしたものです。 英語原文: Evaluating 100% of Agent Trajectories Instead of Sampling 1%: What Lan...</description>
-</item>
-<item>
-<title>【Qiita】 Agent Skills の AAIF 寄贈入門、SKILL.md 作成者が確認すべき仕様と自己点検スクリプト</title>
-<link>https://qiita.com/kai_kou/items/2aab4c59df79a8a924b5</link>
-<guid>411df3dba9b6eec83c23470b74f40d9a93c0bb04a177277c9be8da2c8e2ffcbf</guid>
-<pubDate>2026-12-25T20:09:08+09:00</pubDate>
-<description>はじめに 自分で書いた SKILL.md が「Agent Skills の仕様」に沿っているか、確かめたことはあるでしょうか。Claude Code で動いているから大丈夫だと考えがちですが、Claude Code で動くことと、仕様に沿っていて他のエージェントへ持ち出...</description>
+<title>【Qiita】 gomi-cal #14: かつて金山があった山あいに、もう 1 枚のごみカレンダーがある。滑川市と魚津市</title>
+<link>https://qiita.com/kaz-utashiro/items/16042cdf6f99afd371e8</link>
+<guid>64792f8dd79d53e7399d3d41b5088864ea37d27de2072efd7cfc6e1c194f67fb</guid>
+<pubDate>2026-12-26T02:15:09+09:00</pubDate>
+<description>できあがったカレンダー: 滑川市 ・ 魚津市 この記事は「AIエージェントと作る、私の街のゴミカレンダー」の 14 日目。自治体のごみ収集日を、AI エージェントに機械可読なオープンデータにしてもらう japan-gomi-data の作業を記録している。 滑川...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/two-fish-with-one-net-temporal-fair-division-and-reconfiguration/</link>
-<guid>0d81a645c78465bec3ae3f1074b060d904e5ee31eb9a8177f9e7403f342cfd51</guid>
-<pubDate>Fri, 25 Dec 2026 16:05:52 GMT</pubDate>
+<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
+<guid>432533192b9faeb78d923b35a9c3a3db1c2000d3d049f0de6756cebdd88e443e</guid>
+<pubDate>Fri, 25 Dec 2026 21:24:15 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>85b38bbd8d60e3d93a7855e2d4b9d62d35a0041815bd0d285ef4ca93a3ded392</guid>
+<pubDate>Fri, 25 Dec 2026 21:24:38 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
