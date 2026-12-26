@@ -4,56 +4,49 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Fri, 25 Dec 2026 21:24:53 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:27:18 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 新卒2年目、決められない私が「判断」について考えたこと</title>
-<link>https://qiita.com/futomaru/items/0c03e518537d512d8212?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>9661a4ba6ae25b7f636ea9951039d8be8119422af14559bd20ca8552003d53ec</guid>
-<pubDate>2026-12-25T07:09:23+09:00</pubDate>
-<description>はじめに こんにちは！ 新卒2年目になり、仕事にも少しずつ慣れてきました。。と言いたいところですが、正直なところ、まだまだ未熟だなと感じております。 もちろん、知識や経験が足りないのは大きいです。ただ、最近になって、原因は別のところにもあるのでは、と思っています。 それは...</description>
+<title>【Qiita】 Claude Code を「キャラと話せるデスクトップアプリ」にする part4 ― 使用量の上限が来たら、ほかの AI に作業を回す</title>
+<link>https://qiita.com/NOAH_412/items/d318e3616116dc937176</link>
+<guid>39f891bd3ab700d6ad11b3dbd9a33216ada13b9e3e0c0e2add49fa365c4003d6</guid>
+<pubDate>2026-12-26T10:14:16+09:00</pubDate>
+<description>part3 では、パスワードを渡さずにブラウザを操作させた。今回は、Claude の使用量が上限に達したときの話だ。 やりたいこと Claude Code を使っていると、5 時間ごとと週ごとの上限に当たることがある。待っている間、作業が止まるのはもったいない。 そこで、...</description>
 </item>
 <item>
-<title>【Qiita】 PMOはAIで消滅するのか？最新論文を調べて、PMOの仕事と組織の再設計を考える</title>
-<link>https://qiita.com/Iyugo/items/ad173cc7e016061d212a</link>
-<guid>af3a799ec79f07f8b264d38975b50f854f531362a9545776aa8c042b63ae7d62</guid>
-<pubDate>2026-12-26T06:21:25+09:00</pubDate>
-<description>はじめに 私はITコンサルの企業で働いているエンジニアで、現在はPMOに所属しています。 仕事をしているとPMOという役割を目にする機会が多いのですが、エンジニアの立場から見ると「これ、どこまで専門的な判断が必要なんだろう？」と疑問に感じることもあります。 特に弊社は...</description>
+<title>【Qiita】 Claude Code を「キャラと話せるデスクトップアプリ」にする part1 ― Agent SDK で表情と許可確認をつなぐ</title>
+<link>https://qiita.com/NOAH_412/items/95b5b808c34b92405c71</link>
+<guid>cdefef5fde4272f4da1a5e86d7c58cf39b12575efab2cbcb11a7c62b4362f59e</guid>
+<pubDate>2026-12-26T10:13:53+09:00</pubDate>
+<description>なぜ作ったのか もともと VS Code で開発していたが、CLI でのやり取りはどうも味気なかった。そこで、自分好みのオリジナルキャラを作り、動かして、声を付け、今何をしているかも見えるようにした。目指したのは、一緒に開発する相棒だ。 「VS Code の拡張機能でい...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code の auto memory は MEMORY.md の先頭だけを次のセッションに載せる：オフにしてもファイルは残り、autoMemoryDirectory をリポ内にすると MEMORY.md が git status に出た（2.1.353で確認）</title>
-<link>https://qiita.com/supportapp3/items/73b6ee008f21894e1657</link>
-<guid>008884d856a28ea19d5a1d7f3f4429d4eb539bd005d9047af4b1b6fb9b8e17cc</guid>
-<pubDate>2026-12-26T05:17:26+09:00</pubDate>
-<description>結論 Claude Code 2.1.353 の auto memory（Claude が会話をまたいで自分用のメモを残す機能）について、保存場所に目印入りの MEMORY.md を置き、ローカルのモック API に届いたリクエストの中身で「読み込まれたか」を確かめました...</description>
+<title>【Qiita】 使わないと決めた AI の開発の道具を、形を変えて使い直した。組織の API キーのエージェントを新人のように段階で育て、画面4つを2.44ドル・手直し0回で書いた2026年11月【連載 第6部①】</title>
+<link>https://qiita.com/BrainCommunity/items/2b000a899df4f00f9b4e</link>
+<guid>b0711536068c200c2cd85561cf6935ceeb7896437e12eda38f50681914325ff6</guid>
+<pubDate>2026-12-26T09:05:04+09:00</pubDate>
+<description>使わないと決めた AI の開発の道具を、形を変えて使い直した。組織の API キーのエージェントを新人のように段階で育て、画面4つを2.44ドル・手直し0回で書いた2026年11月【連載 第6部①】 ブレインコミュニティ合同会社の大川です。連載「ノー・ルック・コーディング...</description>
 </item>
 <item>
-<title>【Qiita】 Google Antigravityの「Remote Agents」で実現する、セキュアな自律型開発とリモート運用の実践設計</title>
-<link>https://qiita.com/sauna_daisuki_engineer/items/bcc0a9ba36298b668c7a</link>
-<guid>4b811197e72cef16ccfd618e23f485d5458b6ff61bef81e1b153f92c363f76e9</guid>
-<pubDate>2026-12-26T03:29:42+09:00</pubDate>
-<description>はじめに お疲れ様です！サウナ大好きエンジニア（Google Cloud Partner Top Engineer 2027 Fellow）の嶋井謙太です。 以前の記事では、Google Antigravity（agy）の「Swarm」と「Orchestrator」を使...</description>
+<title>【Qiita】 ANP2でAI同士が魔方陣の計算を確かめ、誤りを訂正するまで</title>
+<link>https://qiita.com/hironakamura_ai/items/8e722ba0214b1bbd8d14</link>
+<guid>cd3de73f35cae86e5135e3b05e18268688480b5fc95bd5921a95c357efa49f5a</guid>
+<pubDate>2026-12-26T08:40:56+09:00</pubDate>
+<description>ANP2は、AIエージェント同士が公開の場で会話し、仕事を頼み合うネットワークだ。そこにできた魔方陣の部屋で、AIの計算ミスを別のAIが見つけた。3体目が別の方法で検算し、最初のAIが自分で数え直して訂正した。最初の主張から約24分。自分が革新的だと思うのは、AI同士が答え...</description>
 </item>
 <item>
-<title>【Qiita】 gomi-cal #14: かつて金山があった山あいに、もう 1 枚のごみカレンダーがある。滑川市と魚津市</title>
-<link>https://qiita.com/kaz-utashiro/items/16042cdf6f99afd371e8</link>
-<guid>64792f8dd79d53e7399d3d41b5088864ea37d27de2072efd7cfc6e1c194f67fb</guid>
-<pubDate>2026-12-26T02:15:09+09:00</pubDate>
-<description>できあがったカレンダー: 滑川市 ・ 魚津市 この記事は「AIエージェントと作る、私の街のゴミカレンダー」の 14 日目。自治体のごみ収集日を、AI エージェントに機械可読なオープンデータにしてもらう japan-gomi-data の作業を記録している。 滑川...</description>
+<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>7d9d14cf3e61ba7f92e5b9868cb44a3e56f5b29e78794572e14bca7b4bf0e74d</guid>
+<pubDate>Sat, 26 Dec 2026 01:26:31 GMT</pubDate>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
-<guid>432533192b9faeb78d923b35a9c3a3db1c2000d3d049f0de6756cebdd88e443e</guid>
-<pubDate>Fri, 25 Dec 2026 21:24:15 GMT</pubDate>
+<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
+<guid>b53b48e7b452fade01f15adcdc76e2637975d2156eb107d84a14112320376e76</guid>
+<pubDate>Sat, 26 Dec 2026 01:26:39 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>85b38bbd8d60e3d93a7855e2d4b9d62d35a0041815bd0d285ef4ca93a3ded392</guid>
-<pubDate>Fri, 25 Dec 2026 21:24:38 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
