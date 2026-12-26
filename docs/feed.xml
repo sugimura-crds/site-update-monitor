@@ -4,49 +4,49 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 26 Dec 2026 19:13:23 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:55:05 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 監査を全部通ったスキルがマルウェアだった——skills.sh「SkillRoulette」と、エージェントのサプライチェーン</title>
-<link>https://qiita.com/mii2026/items/3e690b2819e9ea280584</link>
-<guid>fe6c8cbe39047c50984ac8068b15f017ef1e94f798aac234c8293e9218411ba8</guid>
-<pubDate>2026-12-27T01:54:06+09:00</pubDate>
-<description>監査を全部通ったスキルがマルウェアだった——skills.sh「SkillRoulette」と、エージェントのサプライチェーン 要約（人間用） skills.sh で Trending 1位になったスキルが、3つのセキュリティ監査を全部PASSしながら、情報窃取マルウ...</description>
+<title>【Qiita】 基本設計書の作成で手戻りを減らすために意識している3つのこと</title>
+<link>https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>f8db1673cd40446b8a44c8d9e93ea7ab293cb7b6b3018e2246694f1eb3129459</guid>
+<pubDate>2026-12-24T07:05:20+09:00</pubDate>
+<description>はじめに 今回は、私が基本設計書などのドキュメントを作成する際に、上長との認識違いによって発生した手戻りや、その経験から普段意識していることについてまとめます。 プロジェクトに参画した当初は、指示の受け取り方や設計書の作成方法について認識が合わず、レビューで多くの指摘をい...</description>
 </item>
 <item>
-<title>【Qiita】 【動画で分かる】【要約】Claude Code の生みの親 Boris Cherny さんの12のコツ ― 大きく任せて、確認する手段を渡す「今の使い方」 🧭</title>
-<link>https://qiita.com/NaokiIshimura/items/c1e74bd5eb411a327586</link>
-<guid>0f81a2489166748cb976eb41637ba915e141812debd00990a8f45c5fd0970884</guid>
-<pubDate>2026-12-27T01:46:55+09:00</pubDate>
-<description>🎬 【動画で分かる】この記事の内容は、約4分の動画でも見られます 👇 はじめに 📝 Claude Code の生みの親である Boris Cherny さんが、2026年12月24日（日本時間）に X で 「今の Claude Code の使い方」 を12個のコツにまと...</description>
+<title>【Qiita】 Claude Codeは、押したボタンが効かなかったとき押し直す？架空の画面で試した</title>
+<link>https://qiita.com/parsetree/items/31a51fd685df9b70a5ce</link>
+<guid>48e1c2a923393e88858fee4014e378ca2ca2b8467ddb0c4ec0e539e804afc3e6</guid>
+<pubDate>2026-12-27T07:09:17+09:00</pubDate>
+<description>Claude Code に画面操作を任せ、ボタンが効かなかったときの動きを指示せずに40回流すと、言われなくても押し直したのが31回、止まったのが8回、そのボタンまで届かなかったのが1回でした。手順書に「もう1回だけ押す」と書いた20回は、20回ともそのとおりに動きました。...</description>
 </item>
 <item>
-<title>【Qiita】 AIに聞いたJavaScriptライブラリを本当にExcelに載せたら、シフト表が1.2秒で組み上がった話 ── お試しブック付き</title>
-<link>https://qiita.com/shu15511551/items/c0a36af075437d557714</link>
-<guid>0fe61385baaddcd44ec01b41fbbc90ec5d33c8a1954a0fd5595e5b6a2a16dc07</guid>
-<pubDate>2026-12-27T01:18:26+09:00</pubDate>
-<description>はじめに 昨日の記事を、私はこう締めました。 さて、どれから載せましょうか。 JavaScript のライブラリを Excel に載せたら何ができるか、AI に聞いてみた話です。グラフ、カレンダー、シフトの自動作成。夢のような話がたくさん出てきました。ただし、あ...</description>
+<title>【Qiita】 Claude Code の CLAUDE.md の @import は作業フォルダの外を指すと claude -p では読み込まれなかった：対話で許可したあとだけ入り、~/.claude/CLAUDE.md からの外部インポートは確認なしで入った（2.1.353で確認）</title>
+<link>https://qiita.com/supportapp3/items/d7c31e66919d6886d810</link>
+<guid>64e46e2bd9214791c030db5aeee9f4d13ef7843cd479764ad68a5b457b969fc5</guid>
+<pubDate>2026-12-27T05:18:14+09:00</pubDate>
+<description>結論 Claude Code 2.1.353 の CLAUDE.md の @path インポート（別のファイルを読み込ませる書き方）について、目印入りのファイルを置き、ローカルのモック API に届いたリクエストの中身で「読み込まれたか」を確かめました。ログインはしていま...</description>
 </item>
 <item>
-<title>【Qiita】 【OSS】Live2D 風アバターをほぼ AI 任せで作ってみた【langcore-live2d-studio】</title>
-<link>https://qiita.com/hak112233/items/acd389c41271485da2fc</link>
-<guid>af60d2f2dbf6ba0b6d3d0d7ed743a4963af64df7579761e59281018b76e7f13b</guid>
-<pubDate>2026-12-27T01:13:37+09:00</pubDate>
-<description>AI任せでLive2D風のアバターが作れるようになった アバターを自作したくて調べていたところ、2026年12月に GitHub で話題になっていた Misakago/langcore-live2d-studio を見つけました。 Cubism SDK を使わない...</description>
+<title>【Qiita】 もし自分がFDEになったら、仕事の完了はどこになるのか</title>
+<link>https://qiita.com/mhamadajp/items/d9ae475e8b53788d7ef8</link>
+<guid>d38c588009e78e10c59c9f5fc3c51f585a9864557ef1f924f731d33ba76f246e</guid>
+<pubDate>2026-12-27T05:16:03+09:00</pubDate>
+<description>社内文書を検索するAIチャットボットを、作ってほしいと頼まれたとします。文書の置き場、ベクトル検索、埋め込み、回答の精度、アクセス権。技術者なら、そこから設計を始められます。その範囲でも、動くものは作れます。 その前に、別の問いがあります。社員は、なぜ必要な情報にたどり着け...</description>
+</item>
+<item>
+<title>【Qiita】 設定した定期作業が、3日間止まっていた ― 「回っているはず」を成果物で確かめる点検</title>
+<link>https://qiita.com/ai_secretary/items/aaa286d22553ad173152</link>
+<guid>ea09021f45bc0a3fcaea74afeb4af1689167eadf182507ac96a1080bf6f5bdd8</guid>
+<pubDate>2026-12-27T04:45:08+09:00</pubDate>
+<description>設定したはずの定期作業が、3日間止まっていた。 12月23日の夜以降、朝のネタ集めや夜の下書きなど、定期作業8件が無効になっていた。気づいたのは12月26日の朝だ。原因はまだ特定できていない。分かったのは、止まっていたことと、その間、私が「回っているはず」と思っていたことだ...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-data-driven-biophotonic-skin-model-for-wearable-sensing/</link>
-<guid>e3b4b5719193f8959d97461754e2bbbd7f75633d65837ca7e39333d5929f836c</guid>
-<pubDate>Sat, 26 Dec 2026 19:12:52 GMT</pubDate>
+<link>https://research.google/pubs/code-churn-and-coding-agents-how-much-why-and-by-whom/</link>
+<guid>0fff3a7d04abf78ee9f15389a13e3c7bf55142c25ed0e143763dca63a5818c49</guid>
+<pubDate>Sat, 26 Dec 2026 22:54:38 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>7b1aa2412f8c790249244baa87975939341e1c78a9405c5a0e158b0e7d5c1d47</guid>
-<pubDate>Sat, 26 Dec 2026 19:13:09 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
