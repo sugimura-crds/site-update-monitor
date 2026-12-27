@@ -4,70 +4,42 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sun, 27 Dec 2026 09:06:32 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 16:26:41 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
-<link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>28cee8802deda9eae1c502b4909afecd547d1c63e9683ed5de5348a488e2730d</guid>
-<pubDate>2026-12-27T10:25:29+09:00</pubDate>
-<description>週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ...</description>
+<title>【Qiita】 AI エージェントの許可外開示を伴わない達成率を Python で集計する</title>
+<link>https://qiita.com/ynakayama/items/410ff91fe2616eb31680</link>
+<guid>202186bdcaae318f5205373909dfed5823c6ebaf1ec7c5d61e31943d2b004bd3</guid>
+<pubDate>2026-12-28T00:01:27+09:00</pubDate>
+<description>AI エージェントの評価で課題達成率と許可外開示率を別々に集計すると、許可外開示を伴わずに課題を達成した割合は、上限と下限のある範囲として求まります。許可外開示は、許可されていない項目を開示することです。 Hans らは、利用者側とサービス側の言語モデルが対話する実験で、対...</description>
 </item>
 <item>
-<title>【Qiita】 クソなアーキテクチャ「クソーンアーキテクチャ」を作ってみた</title>
-<link>https://qiita.com/0ts_st/items/b363e7402b06f697fdfc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>c97495f4e0114961751284e88c7353f17418cd2d08beb400519a7c008381bc5f</guid>
-<pubDate>2026-12-24T22:18:43+09:00</pubDate>
-<description>こんにちは、わかとです。 ソフトウェアの設計について調べていると、クリーンアーキテクチャや関心の分離、依存性逆転の原則など、さまざまな考え方に出会います。 変更しやすくするために責務を分ける。 具体的な技術の詳細に振り回されないように依存関係を整理する。 どれも大切そうです...</description>
+<title>【Qiita】 「AIに資料を全部渡すと間違える」は本当か？最新AIで72回試したら全問正解、それでも資料を絞るべき理由</title>
+<link>https://qiita.com/maya-bot/items/beb0ef085e07780717d2</link>
+<guid>9a4110608e36960bbadddd11dafbd44c701e9fca27fc243c0a2e037a167817e3</guid>
+<pubDate>2026-12-27T23:40:07+09:00</pubDate>
+<description>「AIに資料を渡しすぎると、大事な情報を見落とす」。最近よく聞く話です。 実際、2023年の論文「Lost in the Middle」は、長い資料の真ん中に置いた情報をAIが見落としやすいことを示しました。2025年の研究でも、資料が長くなるだけで、GPT-4o の正答率...</description>
 </item>
 <item>
-<title>【Qiita】 「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践</title>
-<link>https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>d83de53f6a18e47e337c1ac842f7697fb65834c6d538b6f7a1ea4a9f15438589</guid>
-<pubDate>2026-12-27T14:34:38+09:00</pubDate>
-<description>この記事は約11分で読めます。 「ありがとう」を言えば心理的安全性が高まる、という話ではありません。感謝すべきことと指摘すべきことを切り分けること、そして「受け止める」と「受け入れる」を混同しないこと。この2点を外すと、感謝も対話も形だけのものになってしまいます。 本記...</description>
+<title>【Qiita】 RAGで社内データをAIに聞く前に、定義・鮮度・権限を文書側で決める理由</title>
+<link>https://qiita.com/data_arch_lab/items/10316fed9e75617f298e</link>
+<guid>e3e10b6b6f9a1666c0b61bfc42a52315e7f1dbe4a092ba8e653255f70a87a6b2</guid>
+<pubDate>2026-12-27T23:35:22+09:00</pubDate>
+<description>「社内文書を全部入れておけば、AIが何でも答えてくれるはず」 RAGや社内検索の話で、こうした期待をよく見かけます。質問に関連する文書を探し、その内容をもとにAIが答える仕組み自体は便利です。ただ、答えの質を決めるのは検索の仕組みだけではありません。元になる文書の定義が揃っ...</description>
 </item>
 <item>
-<title>【Qiita】 Zendesk vs. NocoSupport：B2B カスタマーサポートにはどちらが適しているか</title>
-<link>https://qiita.com/TianqiYuan/items/78ef559ba78bbca7dd5c</link>
-<guid>df5869f3425bc9311831f4938a19093444f6446f2980e3cc406f3213ef992c88</guid>
-<pubDate>2026-12-27T16:59:09+09:00</pubDate>
-<description>前回の「Zendesk に代わるオープンソースのセルフホスト型 AI チケット管理システム」では、自社で運用できる製品をいくつか取り上げ、チケット管理、権限、拡張性、AI 機能などを比較しました。 今回は、B2B サポートの具体例を通して Zendesk と NocoSup...</description>
+<title>【Qiita】 5年前のバージョンのままだったReact Nativeアプリを、AIエージェントと4か月でSwiftに作り直した。返せた負債と、残った負債</title>
+<link>https://qiita.com/i0ri/items/502cbd75281b9e9645b0</link>
+<guid>fd54aa763ac84fdd2e9c28e793811c97826ca98e4089dd6176cb10df473f0141</guid>
+<pubDate>2026-12-27T23:26:52+09:00</pubDate>
+<description>はじめに この記事は、その技術的負債、どう向き合っていますか？ by MESCIUS Advent Calendar 2026の参加記事です。 仕事で開発しているモバイルアプリは、React Nativeが約5年前のバージョンのままになっていて、バージョンアップを試みたも...</description>
 </item>
 <item>
-<title>【Qiita】 Claude CodeのSkillsとは？SKILL.mdだけで自分専用の機能を作ってみる</title>
-<link>https://qiita.com/YuukiYoshida/items/c5fe7f09377684a1d3b3</link>
-<guid>b79ae20aad0b587e6c5648897a486ea3f0c5fd93b1eda0c8cf8fd3cf2c05e111</guid>
-<pubDate>2026-12-27T16:25:46+09:00</pubDate>
-<description>はじめに Claude Codeを使っていると、毎回似たような指示を出していることがあります。 例えばQiitaの記事を書く際に文章の構成や改行、装飾などをチェックしてもらうことがあるのですが、そのたびに同じような指示を書くのは少々面倒です。 そこで気になったのが、Cla...</description>
-</item>
-<item>
-<title>【Qiita】 ACGWatch の音楽メタデータを AI エージェントやハーネスに組み込む方法</title>
-<link>https://qiita.com/ls4580000/items/9a736b2986171a83646e</link>
-<guid>7d30ad6917beceeb473a787f1f0dd9d5afaf3af74640890c9b37ecf80ff21a73</guid>
-<pubDate>2026-12-27T15:17:45+09:00</pubDate>
-<description>ACGWatch の音楽メタデータを AI エージェントやハーネスに組み込む方法 ACGWatch の音楽データベースからオーディオブックのメタデータを取得し、AI エージェントやハーネスと連携する方法を解説します。 この記事のポイント ACGWatch の音楽メ...</description>
-</item>
-<item>
-<title>【Qiita】 PythonでJSONの参照整合性を確認する：親IDの欠落・重複・孤立参照を検出</title>
-<link>https://qiita.com/riselabdigital/items/3572783909f696dea30a</link>
-<guid>a143a5f588afeb891ddc0788f7b8bca34263e071458554b1b8e1bcf33f2bf12e</guid>
-<pubDate>2026-12-27T15:15:17+09:00</pubDate>
-<description>やりたいこと APIやAIエージェントから返ったJSONを後続処理で使う前に、親IDが存在するか、IDが重複していないか、親に必要な子データが残っているかを確認したいケースがあります。 JSONの構文が正しいことや注文数・明細数が同じことだけでは、これらの関係は保証されま...</description>
-</item>
-<item>
-<title>【Qiita】 3つの自律AIエージェントに\：Decathlon・KeychronはUCP対応済み、Sony・B&amp;HはHTTP 403</title>
-<link>https://qiita.com/emirflux/items/6b4eadbaa8e57ad221d3</link>
-<guid>d28d18d9ce0ef273d028725608102ceb0abb9fea4695ecd7b728b7dc62af2ccb</guid>
-<pubDate>2026-12-27T16:57:49+09:00</pubDate>
-<description>従来の SEO や GEO は「AI が自社名に言及してくれたか？」を測定します。 私たちはその一歩先を検証するオープンソース CLI AgentCart Arena（MIT、npm 依存ゼロ、Node 18+） を公開しました。 3つの自律 AI エージェント（Buye...</description>
-</item>
-<item>
-<title>【Qiita】 GitSpawn入門、悪意ある.gitがAIエージェントに勝手にコマンドを実行させる</title>
-<link>https://qiita.com/kai_kou/items/8b77521ec9472d44c79d</link>
-<guid>e9b7032690349d9372cdaed151a180a873b580cd1a04f4a9951028e5909d3d4b</guid>
-<pubDate>2026-12-27T16:09:27+09:00</pubDate>
-<description>はじめに AI コーディングエージェントに渡したリポジトリの .git/config へ、エージェントが背後で git status を叩いた瞬間に動くコマンドが仕込まれていたら、という攻撃手法が「GitSpawn」として開示されました。本記事は、この仕組みを理解したう...</description>
+<title>【Google Research】 Filter by:</title>
+<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
+<guid>19f12a1afdd89ca5598fd6766476d354f3899d09d04dd5b7a129d4c61b024f27</guid>
+<pubDate>Sun, 27 Dec 2026 16:25:39 GMT</pubDate>
+<description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 
 </channel>
