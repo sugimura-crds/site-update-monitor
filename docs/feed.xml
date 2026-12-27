@@ -4,42 +4,77 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sun, 27 Dec 2026 16:26:41 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:52:03 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 AI エージェントの許可外開示を伴わない達成率を Python で集計する</title>
-<link>https://qiita.com/ynakayama/items/410ff91fe2616eb31680</link>
-<guid>202186bdcaae318f5205373909dfed5823c6ebaf1ec7c5d61e31943d2b004bd3</guid>
-<pubDate>2026-12-28T00:01:27+09:00</pubDate>
-<description>AI エージェントの評価で課題達成率と許可外開示率を別々に集計すると、許可外開示を伴わずに課題を達成した割合は、上限と下限のある範囲として求まります。許可外開示は、許可されていない項目を開示することです。 Hans らは、利用者側とサービス側の言語モデルが対話する実験で、対...</description>
+<title>【Qiita】 「人が書きました」っていいよね</title>
+<link>https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>90084e519c1d8640e9550b252cb0d82f50e0a0bc6832f160c5cb4733a04c0d42</guid>
+<pubDate>2026-12-27T09:18:53+09:00</pubDate>
+<description>はじめに 昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。 「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結局3〜4時間かけてしまいました。 まあ、...</description>
 </item>
 <item>
-<title>【Qiita】 「AIに資料を全部渡すと間違える」は本当か？最新AIで72回試したら全問正解、それでも資料を絞るべき理由</title>
-<link>https://qiita.com/maya-bot/items/beb0ef085e07780717d2</link>
-<guid>9a4110608e36960bbadddd11dafbd44c701e9fca27fc243c0a2e037a167817e3</guid>
-<pubDate>2026-12-27T23:40:07+09:00</pubDate>
-<description>「AIに資料を渡しすぎると、大事な情報を見落とす」。最近よく聞く話です。 実際、2023年の論文「Lost in the Middle」は、長い資料の真ん中に置いた情報をAIが見落としやすいことを示しました。2025年の研究でも、資料が長くなるだけで、GPT-4o の正答率...</description>
+<title>【Qiita】 配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計</title>
+<link>https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>21546e59a15f54cbfb11a3235197cb6dd4c37b38ccfc74bcebdf9b144175f378</guid>
+<pubDate>2026-12-25T09:00:14+09:00</pubDate>
+<description>配送ドライバーのスマホから送られるステータス更新は、電波が悪いと再送されたり、古い更新が後から届いたりします。この記事では、event_id と発生時刻を使って、二重送信と順序逆転で現在値が壊れないAPIを PostgreSQL と Express で作ります。 背景 私...</description>
 </item>
 <item>
-<title>【Qiita】 RAGで社内データをAIに聞く前に、定義・鮮度・権限を文書側で決める理由</title>
-<link>https://qiita.com/data_arch_lab/items/10316fed9e75617f298e</link>
-<guid>e3e10b6b6f9a1666c0b61bfc42a52315e7f1dbe4a092ba8e653255f70a87a6b2</guid>
-<pubDate>2026-12-27T23:35:22+09:00</pubDate>
-<description>「社内文書を全部入れておけば、AIが何でも答えてくれるはず」 RAGや社内検索の話で、こうした期待をよく見かけます。質問に関連する文書を探し、その内容をもとにAIが答える仕組み自体は便利です。ただ、答えの質を決めるのは検索の仕組みだけではありません。元になる文書の定義が揃っ...</description>
+<title>【Qiita】 装飾画像のaltは空（alt=&quot;&quot;）なんじゃなかったの？</title>
+<link>https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>eb5515cecacb6e9ef697951deec722a3f0bb7b9a24217d4540a2c5ef43b59335</guid>
+<pubDate>2026-12-27T17:25:45+09:00</pubDate>
+<description>デジタル庁デザインシステムβ版の代替テキストのページがアップデートされ、その内容が注目されています。 Twiter（X）では「ほとんど全ての場合に代替テキストを書くような内容になっている」という考察から、「装飾画像のaltは空（alt=&quot;&quot;）にするべきではなかったのか」とい...</description>
 </item>
 <item>
-<title>【Qiita】 5年前のバージョンのままだったReact Nativeアプリを、AIエージェントと4か月でSwiftに作り直した。返せた負債と、残った負債</title>
-<link>https://qiita.com/i0ri/items/502cbd75281b9e9645b0</link>
-<guid>fd54aa763ac84fdd2e9c28e793811c97826ca98e4089dd6176cb10df473f0141</guid>
-<pubDate>2026-12-27T23:26:52+09:00</pubDate>
-<description>はじめに この記事は、その技術的負債、どう向き合っていますか？ by MESCIUS Advent Calendar 2026の参加記事です。 仕事で開発しているモバイルアプリは、React Nativeが約5年前のバージョンのままになっていて、バージョンアップを試みたも...</description>
+<title>【Qiita】 列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装</title>
+<link>https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>be06484c838c0b83a4e1d2ca7a990b0df852e6b1ca9ca33dd36df6bd675afae9</guid>
+<pubDate>2026-12-26T09:00:17+09:00</pubDate>
+<description>複数のExcelを集計する自動化で一番壊れやすいのは、集計ロジックではなく「取り込み」です。列名の揺れ、金額の表記、同じファイルの二重投入で数字がずれます。この記事では、pandasとSQLiteでその3点を止める最小構成を、動くコードで示します。 背景 私は過去に、小売...</description>
+</item>
+<item>
+<title>【Qiita】 Claude Code の起動時に読み込まれる CLAUDE.md・ルール・@インポートの早見表と確認コマンド（コピペ用）：サブフォルダから起動すると @docs のインポートが入らなかった（2.1.353で確認）</title>
+<link>https://qiita.com/supportapp3/items/cac9cee5968da75c8fbb</link>
+<guid>a28847100cbf2739bd7bff3731211d6feb13a42b90f83123dd8690bb21dc427d</guid>
+<pubDate>2026-12-28T05:19:17+09:00</pubDate>
+<description>あとで使う方はストックしておくと見返せます。 Claude Code は起動するときに、CLAUDE.md やルールファイルなどの「指示ファイル」をまとめて読み込みます。どのファイルが入るかは、置き場所と「どのフォルダで起動したか」で変わります。 この記事では、起動時に読み...</description>
+</item>
+<item>
+<title>【Qiita】 Claude Codeの習熟度を11段階で分類してみた【2026年版】</title>
+<link>https://qiita.com/mnoguchi/items/67b1e16e126e2c58a064</link>
+<guid>f0d65c996209025d02f84c3da4901ab7c0108173a1702e55883b5092fe80643c</guid>
+<pubDate>2026-12-28T03:16:56+09:00</pubDate>
+<description>はじめに 昔、技術ブログ界隈で「HTMLのレベル」や「C++プログラマのレベル」といった記事が話題になった。 読んだ瞬間に「あ、自分これだ」とわかる、あの形式。 同じことを、Claude Codeでやってみた。 2026年、Claude Codeは単にコードを書いてくれる...</description>
+</item>
+<item>
+<title>【Qiita】 余っていた ThinkPad T470 を AI エージェント専用機にした。t3os を Windows から入れた記録</title>
+<link>https://qiita.com/naozi/items/744af0841cc3e184f27b</link>
+<guid>4c12500364d8d5eac6c0b694a79db76bb1e4fedbc01d0e3cce54c36f5f9c3f4d</guid>
+<pubDate>2026-12-28T02:24:53+09:00</pubDate>
+<description>使っていなかった ThinkPad T470 が、AI エージェント専用機になった。 入れたのは t3os。12 月に公開されたばかりの、AI エージェントのための環境だ。公式の README には、ノート PC は「未テスト」、Windows からの導入は「実機で試した人...</description>
+</item>
+<item>
+<title>【Qiita】 実在の日本の町を車で走れるブラウザゲームを、Claude Codeと会話しながら改造した</title>
+<link>https://qiita.com/poruruba/items/8c5c90881d557707a49f</link>
+<guid>19df90f565f29c213b20a4180378c303c19268ef9855688e77282970575d1eae</guid>
+<pubDate>2026-12-28T02:04:48+09:00</pubDate>
+<description>ことの発端 自分の家の周りを、3Dで再現して、徘徊してみたかった 今年の冬休みの題材を探していた ちょうど Blender と Three.js を勉強中だった そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
-<guid>19f12a1afdd89ca5598fd6766476d354f3899d09d04dd5b7a129d4c61b024f27</guid>
-<pubDate>Sun, 27 Dec 2026 16:25:39 GMT</pubDate>
+<link>https://research.google/pubs/how-much-is-inferred-measuring-lexically-grounded-inferential-distance-in-datasets-and-models/</link>
+<guid>98360ce9af9a47189960238e819c3fce90c37a9a9247864f52c8d023a4214536</guid>
+<pubDate>Sun, 27 Dec 2026 20:51:13 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>ed0b9ba2177934acd38612f9a763da2408e93810b84ecff41e4534e19e85ebfe</guid>
+<pubDate>Sun, 27 Dec 2026 20:51:50 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
