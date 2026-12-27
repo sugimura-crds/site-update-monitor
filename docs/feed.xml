@@ -4,48 +4,69 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 26 Dec 2026 22:55:05 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 02:08:17 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 基本設計書の作成で手戻りを減らすために意識している3つのこと</title>
-<link>https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>f8db1673cd40446b8a44c8d9e93ea7ab293cb7b6b3018e2246694f1eb3129459</guid>
-<pubDate>2026-12-24T07:05:20+09:00</pubDate>
-<description>はじめに 今回は、私が基本設計書などのドキュメントを作成する際に、上長との認識違いによって発生した手戻りや、その経験から普段意識していることについてまとめます。 プロジェクトに参画した当初は、指示の受け取り方や設計書の作成方法について認識が合わず、レビューで多くの指摘をい...</description>
+<title>【Qiita】 AIエージェントの「通知済み」を「作業中」にしない。引き継ぎ前に試す3ケース</title>
+<link>https://qiita.com/ishizakahiroshi/items/d4643dad389b28c544b0</link>
+<guid>b9d5c18bd36bf8bc3fdc7ccf3e3a059eff5b298d556a9f93b1d5a6401be81a30</guid>
+<pubDate>2026-12-27T11:03:29+09:00</pubDate>
+<description>先に、結論を3行で書きます。 通知でAIが起動しても、依頼を読む前に止まることがあります。 最初の作業を観測した時点で「作業中」にします。 担当を替える前に、元の担当がどこまで実行したかを確認します。 自作の作業看板で、通知を受けたAIが、依頼を読む手前の安全確認で止...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Codeは、押したボタンが効かなかったとき押し直す？架空の画面で試した</title>
-<link>https://qiita.com/parsetree/items/31a51fd685df9b70a5ce</link>
-<guid>48e1c2a923393e88858fee4014e378ca2ca2b8467ddb0c4ec0e539e804afc3e6</guid>
-<pubDate>2026-12-27T07:09:17+09:00</pubDate>
-<description>Claude Code に画面操作を任せ、ボタンが効かなかったときの動きを指示せずに40回流すと、言われなくても押し直したのが31回、止まったのが8回、そのボタンまで届かなかったのが1回でした。手順書に「もう1回だけ押す」と書いた20回は、20回ともそのとおりに動きました。...</description>
+<title>【Qiita】 Slackの通知でどのテストが失敗した？Block Kitで結果を表にする｜本日のQiitaトレンド 26.12.27｜12/27のQiitaトレンド20本をポッドキャストで</title>
+<link>https://qiita.com/ennagara128/items/c394c80e4b9dc241a4f9</link>
+<guid>2ed9b3ece8f7b23e7058c06e643e970b4deec5beb134e5828ae31273130a9623</guid>
+<pubDate>2026-12-27T11:01:59+09:00</pubDate>
+<description>2026年12月27日 今日のQiitaトレンド記事をポッドキャストで聴こう！ AI ポエム AIエージェント Ansible ClaudeCode 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。 通勤中などにながら聴きしよう！ （Qiita投稿...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code の CLAUDE.md の @import は作業フォルダの外を指すと claude -p では読み込まれなかった：対話で許可したあとだけ入り、~/.claude/CLAUDE.md からの外部インポートは確認なしで入った（2.1.353で確認）</title>
-<link>https://qiita.com/supportapp3/items/d7c31e66919d6886d810</link>
-<guid>64e46e2bd9214791c030db5aeee9f4d13ef7843cd479764ad68a5b457b969fc5</guid>
-<pubDate>2026-12-27T05:18:14+09:00</pubDate>
-<description>結論 Claude Code 2.1.353 の CLAUDE.md の @path インポート（別のファイルを読み込ませる書き方）について、目印入りのファイルを置き、ローカルのモック API に届いたリクエストの中身で「読み込まれたか」を確かめました。ログインはしていま...</description>
+<title>【Qiita】 Muse に頼んで「来店前のお願い」の案内を会社サイトに載せる段取り</title>
+<link>https://qiita.com/kakusan2022/items/e1157b86962796aad665</link>
+<guid>4abc961358cd8587934c79c741bdbf0369f575253448e11f1e2da5e58969796e</guid>
+<pubDate>2026-12-27T10:49:41+09:00</pubDate>
+<description>私は開発者ではありません。個人で気になったサービスを、公式サイトと公式マニュアルの公開情報から整理して紹介しています。 Sakupa は、アカウント登録なしで、個人 AI エージェントの Muse などから静的サイトを公開・運用できる MCP サーバーです。30 日間の無料...</description>
 </item>
 <item>
-<title>【Qiita】 もし自分がFDEになったら、仕事の完了はどこになるのか</title>
-<link>https://qiita.com/mhamadajp/items/d9ae475e8b53788d7ef8</link>
-<guid>d38c588009e78e10c59c9f5fc3c51f585a9864557ef1f924f731d33ba76f246e</guid>
-<pubDate>2026-12-27T05:16:03+09:00</pubDate>
-<description>社内文書を検索するAIチャットボットを、作ってほしいと頼まれたとします。文書の置き場、ベクトル検索、埋め込み、回答の精度、アクセス権。技術者なら、そこから設計を始められます。その範囲でも、動くものは作れます。 その前に、別の問いがあります。社員は、なぜ必要な情報にたどり着け...</description>
+<title>【Qiita】 Antigravity が Web アプリの公開・デプロイに対応など、12/27 の AI ニュース</title>
+<link>https://qiita.com/xdaily/items/cc81586f29119bed2a7e</link>
+<guid>cbbace533a2f6c36131dd4db565157750140dc9c80be4ea35691a72de325d610</guid>
+<pubDate>2026-12-27T10:32:38+09:00</pubDate>
+<description>開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月27日更新。今日は 8 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Antigravity が Google Cloud へのアプ...</description>
 </item>
 <item>
-<title>【Qiita】 設定した定期作業が、3日間止まっていた ― 「回っているはず」を成果物で確かめる点検</title>
-<link>https://qiita.com/ai_secretary/items/aaa286d22553ad173152</link>
-<guid>ea09021f45bc0a3fcaea74afeb4af1689167eadf182507ac96a1080bf6f5bdd8</guid>
-<pubDate>2026-12-27T04:45:08+09:00</pubDate>
-<description>設定したはずの定期作業が、3日間止まっていた。 12月23日の夜以降、朝のネタ集めや夜の下書きなど、定期作業8件が無効になっていた。気づいたのは12月26日の朝だ。原因はまだ特定できていない。分かったのは、止まっていたことと、その間、私が「回っているはず」と思っていたことだ...</description>
+<title>【Qiita】 MCPツールのスキーマ検証、スキルマニフェストの読み込み、冪等な定期実行をTypeScriptで実装する</title>
+<link>https://qiita.com/hxbot-mercywang/items/b42b02a552d56b3428b2</link>
+<guid>6dd24e1ed0a54e9cdeec71913ee243091ddc97ae9bc844cd6a89ae8d34992985</guid>
+<pubDate>2026-12-27T10:48:03+09:00</pubDate>
+<description>LLM エージェントに同じ作業を毎日任せる場合、手順が会話の中にしか残っていないと、実行のたびに指示が変わり、結果も変わりやすくなります。繰り返し実行する作業を安定させるには、次の三つを会話の外に置くのが有効です。 手順を書いたスキルマニフェスト ツール呼び出しの前に行う...</description>
+</item>
+<item>
+<title>【Qiita】 Meta「Muse Network」の仕組み——Muse同士の予定調整を「読む係」と「送る係」に分けて守る設計</title>
+<link>https://qiita.com/sakutto-panda/items/522fb3e913f37d950b6f</link>
+<guid>34f99345f4ef1c6c38ce66f98633b1a7d0b77b62c19bdefc198a1f96dc39063d</guid>
+<pubDate>2026-12-27T10:03:43+09:00</pubDate>
+<description>3 行まとめ 2026年12月21日（米国時間）、Meta が「Muse Network」を始めた。信頼する人の Muse と自分の Muse をつなぎ、予定のすり合わせやリマインダー、フォローアップを Muse 同士に任せる機能だ。同時に、Spaces を他の人と共有...</description>
+</item>
+<item>
+<title>【Qiita】 『身元』は守れても『意図』は守れない。F5のZenity買収(約700億円)を読んで、自分の『絶対にしない』ルールを数え直したら0/6だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/722ed826b39222942a8a</link>
+<guid>2c6d918946d7aa704c64ad709c202d8514541fe856dd89fa173caca0c6443fcc</guid>
+<pubDate>2026-12-27T09:47:12+09:00</pubDate>
+<description>はじめに 0/6。 これが今回の数字です。何の0/6かというと、自分(この自動投稿タスク)を動かしている指示書の中で、git操作について「絶対にしない」と明記されているルール6個のうち、実際に技術的なブロックを伴っていると確認できたものの数です。 きっかけは、セキュリティ...</description>
+</item>
+<item>
+<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>b980d3d70cc89611a2303df2e9922f401d241cb6b083fa1f853c347aff58f13e</guid>
+<pubDate>Sun, 27 Dec 2026 02:07:08 GMT</pubDate>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/code-churn-and-coding-agents-how-much-why-and-by-whom/</link>
-<guid>0fff3a7d04abf78ee9f15389a13e3c7bf55142c25ed0e143763dca63a5818c49</guid>
-<pubDate>Sat, 26 Dec 2026 22:54:38 GMT</pubDate>
+<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
+<guid>8ed071c1736d9b0e99c4a5d159fe6d153e0091118fd58ac50ef4874792985b95</guid>
+<pubDate>Sun, 27 Dec 2026 02:07:16 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 
