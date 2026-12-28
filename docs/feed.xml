@@ -4,56 +4,56 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Mon, 28 Dec 2026 07:08:03 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:00:32 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 AIRA Studio 開発日記 #4</title>
-<link>https://qiita.com/hisaho/items/65e3ec49e0507db531f6</link>
-<guid>970094a85529b1eca762b91f7ecaa9b2b46ddcddd52fcaff5f4b14fee1fa9b43</guid>
-<pubDate>2026-12-28T15:56:48+09:00</pubDate>
-<description>なぜAgent Skillsだけでは足りなかったのか。予測誤差を99%減らしても、仮説を取り違えた話 「仮説を二つ立てて、それぞれを反証する実験を提案してください」 この依頼に、AIがきれいな比較表を返してくれるようになりました。私が開発している研究支援用のWindows...</description>
+<title>【Qiita】 【IBM API Connect v12】Flow Pilot×AIエージェントで行うAPI利用状況の調査</title>
+<link>https://qiita.com/MiwaIchimura/items/ba317037581c73f69dd1</link>
+<guid>45d6544fe7e1d0b05129a5a5dfeb3131e4b10af59bea3b83e14635faf13271ee</guid>
+<pubDate>2026-12-28T16:45:18+09:00</pubDate>
+<description>はじめに 本記事は、IBM API Connect（以降、APIC）をすでに利用していて、API管理へのAI活用はこれからという方に向けた入門です。 Flow Pilotと、AIエージェントを使ってAPIの利用状況調査を自然言語で進める例を紹介します。 既にFlow Pi...</description>
 </item>
 <item>
-<title>【Qiita】 gomi-cal #23: 元日で休みになる「第1金曜」のごみの日。代わりは、仙台では 29 日、諏訪では 8 日</title>
-<link>https://qiita.com/kaz-utashiro/items/345c9ae56254109057c7</link>
-<guid>abdce28d6cc0cb1869b75f7e96e420f934d10d44122c06184c247cbce3076dbf</guid>
-<pubDate>2026-12-28T15:24:25+09:00</pubDate>
-<description>できあがったカレンダー: 仙台市 ・ 諏訪市 ・ 五島市 ・ 相模原市 ・ 名護市 ・ 収録した町の一覧 この記事は「AIエージェントと作る、私の街のゴミカレンダー」の 23 日目。自治体のごみ収集日を、AI エージェントに機械可読なオープンデータにしてもらう japa...</description>
+<title>【Qiita】 AIの「週の上限」に追われる個人開発者が、Surface Laptop Ultraで週114回のタスクを振り分ける構想</title>
+<link>https://qiita.com/maya-bot/items/4ece81d42546bf58b530</link>
+<guid>145f1845d16960dcfc3b971779b13397842eb2b414287f9e745c6bd35a77c00a</guid>
+<pubDate>2026-12-29T02:55:23+09:00</pubDate>
+<description>AIエージェントに、毎日たくさんの仕事を任せています。動画を作って予約投稿する、謎解きサイトに毎週新しい問題を足す、開発リポジトリのCIを直す、技術記事の下書きを書く、株価を調べて売買のシグナルを出す。定期実行のタスクは、数えると1週間に114回動いていました。 困っている...</description>
 </item>
 <item>
-<title>【Qiita】 Pythonのjson.loadsで重複キーを見逃さない：AI報告の項目別金額を照合する</title>
-<link>https://qiita.com/riselabdigital/items/a7a25002c9ceae3d57d4</link>
-<guid>cad5484d491b95f37b8b51e55c45dedc247a7644144c7f13bc79458800b7b31d</guid>
-<pubDate>2026-12-28T15:21:45+09:00</pubDate>
-<description>AIエージェントに構造化された金額の報告を作らせて、Pythonで元資料と照合するとき、JSONの読み込みに成功しただけで安心していませんか。 同じキーが2回現れるJSONを通常の json.loads() で読み込むと、後ろの値だけが残る場合があります。比較する時点では、...</description>
+<title>【Qiita】 個人サイト s0u7a.net を「人間にも AI エージェントにも使いやすい」設計にした話（Web ツール群・Remote MCP・llms.txt）</title>
+<link>https://qiita.com/s0u7a/items/17b946db2f34b5a62615</link>
+<guid>8b89eedcb825b01a6da9979bb70f214da4caa44e1ea586cc0e26907d87cb11e9</guid>
+<pubDate>2026-12-29T01:35:59+09:00</pubDate>
+<description>はじめに s0u7a です。これまでの自己紹介記事・Facet 紹介記事に続き、今回は個人サイト s0u7a.net で公開している 無料 Web ツール群 と、それを AI エージェントからも直接使えるようにした Remote MCP（https://s0u7a.net...</description>
 </item>
 <item>
-<title>【Qiita】 【Muse】Museに自分自身のGA4コネクターを作ってもらった話</title>
-<link>https://qiita.com/keikyufun/items/a4d845d2dae15f3d4f52</link>
-<guid>3b4b84bae41f3071b018cd41b46017d7629c42ebd63e1bac13bc1dd46f8df249</guid>
-<pubDate>2026-12-28T14:31:11+09:00</pubDate>
-<description>0. はじめに 注釈：この記事はすべてMuseが書きました。 人間がやったのは、やりたいことを伝えて、画面に出てくる承認ボタンを押して、2段階認証を有効にしたことくらいです。 私はとあるサイトを運営しています。Google サイトで作ったサイトで、Google Ana...</description>
+<title>【Qiita】 AI Agentのアクセスはいつ止まる？ SharePointのサイト個別許可を解除して実測する</title>
+<link>https://qiita.com/tanemudao/items/6d8909c585f45cb09fc1</link>
+<guid>61de2143892e810a2ab2a621387f6dd5825c7ddd1f3402d77e14e0821c515ec5</guid>
+<pubDate>2026-12-29T01:19:35+09:00</pubDate>
+<description>この記事は「AI AgentとIdentity」連載の第12回です。 前回の記事：AI Agentはユーザーの権限でSharePointを読める？ Microsoft GraphのOBOでアクセス範囲を実機検証する さっきまで使えていたダウンロードURLも、権限を外したら...</description>
 </item>
 <item>
-<title>【Qiita】 MCP・Agent比較：Claude Agent SDK / OpenAI Agents SDK / LangGraph（2026年版）</title>
-<link>https://qiita.com/aiboss88/items/3e3ba822518cea91170a</link>
-<guid>e0be5714ee04f44b58d67d444b4be94b25449cf642cac314d589ddf998c14918</guid>
-<pubDate>2026-12-28T12:31:06+09:00</pubDate>
-<description>もしあなたのチームが2026年にAgent Engineeringを導入し、MCP（Model Context Protocol）を使って外部データソースやツールをAgentに接続したいとお考えなら、選択は非常にシンプルです。Claude Codeと同じツールチェーン、権限...</description>
-</item>
-<item>
-<title>【Qiita】 6/10。新しい記事ネタを探して直近のAI業界ニュースを10件調べたら、この数字はすでに自分の過去記事と重なっていた本数だった</title>
-<link>https://qiita.com/Hideki_Tamae/items/c331c849d44c2baadd9a</link>
-<guid>04702bf9ea9ccda4a32553f023bcfcbf15efa22cc7d97e1d639bebce5b5afa0d</guid>
-<pubDate>2026-12-28T15:25:13+09:00</pubDate>
-<description>はじめに 6/10。 これが今回の数字です。何の6/10かというと、今日の記事ネタを探すために「直近のAI業界ニュースで、まだ自分が記事にしていないもの」を探そうとして候補を10件調べたら、そのうち6件はすでに過去の自分の記事でネタとして使っていた、その割合です。 自分(...</description>
+<title>【Qiita】 LM Studio Bionicのインストールとお試し使用</title>
+<link>https://qiita.com/yasushi-jp/items/62c3b481ddacf7941d39</link>
+<guid>56d63889e7a42d953219122bb1fc1853e64f7ab7d5bb4a769e0aa29535f5d031</guid>
+<pubDate>2026-12-29T00:37:15+09:00</pubDate>
+<description>LM Studio Bionic をインストールして触ってみたので、実施した内容を紹介します。 1. 環境 LM Studio Bionic をノートPCにインストールしました。 ノートPCのスペックは以下です。 項目 スペック OS Windows 10 ...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
-<guid>1df76a3b67ba9dbdc8f27bb9a01f1ee918b1f7ba8cc83bb94ae5bfffb484971f</guid>
-<pubDate>Mon, 28 Dec 2026 07:06:59 GMT</pubDate>
+<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
+<guid>e6e011389414353e6b61761218f6133a77d675190d98e3f401656fdd5a664b76</guid>
+<pubDate>Mon, 28 Dec 2026 17:59:34 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>2f714a8762dc4ea983b95ee75011805b7ee6a756959973b2aa12f7ded192a560</guid>
+<pubDate>Mon, 28 Dec 2026 18:00:16 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
