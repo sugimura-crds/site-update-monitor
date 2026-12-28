@@ -4,70 +4,56 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Mon, 28 Dec 2026 00:26:05 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 07:08:03 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 AIX 7.3 に Trend Micro Deep Security Agent を導入</title>
-<link>https://qiita.com/c_u/items/4e16cb45c013664aa39a</link>
-<guid>49ef7eca6e411251990a93d869f881c3af5e8f6a5eaa0b6d1aab3efa47500eff</guid>
-<pubDate>2026-12-28T08:10:51+09:00</pubDate>
-<description>はじめに AIX 7.3 に Trend Micro Deep Security Agent（以下 DS Agent）20.0.3 を installp でインストールした実機ログです。 DS Agent の AIX 向けパッケージは .bff.gz 形式で、gunzi...</description>
+<title>【Qiita】 AIRA Studio 開発日記 #4</title>
+<link>https://qiita.com/hisaho/items/65e3ec49e0507db531f6</link>
+<guid>970094a85529b1eca762b91f7ecaa9b2b46ddcddd52fcaff5f4b14fee1fa9b43</guid>
+<pubDate>2026-12-28T15:56:48+09:00</pubDate>
+<description>なぜAgent Skillsだけでは足りなかったのか。予測誤差を99%減らしても、仮説を取り違えた話 「仮説を二つ立てて、それぞれを反証する実験を提案してください」 この依頼に、AIがきれいな比較表を返してくれるようになりました。私が開発している研究支援用のWindows...</description>
 </item>
 <item>
-<title>【Qiita】 止まっている Chat を AI が裏で起こす形を作り、2週間で「私が指示した時だけ」に狭めた。使った量の41%は裏で動いた分だった2026年11〜12月【連載 第6部③】</title>
-<link>https://qiita.com/BrainCommunity/items/c0347446f7e77e4418fb</link>
-<guid>aef459d61d68f5cd3c05fde3b06fb203a7250c9551af85fd3d8e0a899b67fad8</guid>
-<pubDate>2026-12-28T09:05:03+09:00</pubDate>
-<description>止まっている Chat を AI が裏で起こす形を作り、2週間で「私が指示した時だけ」に狭めた。使った量の41%は裏で動いた分だった2026年11〜12月【連載 第6部③】 ブレインコミュニティ合同会社の大川です。連載「ノー・ルック・コーディングから卒業まで」の第6部（A...</description>
+<title>【Qiita】 gomi-cal #23: 元日で休みになる「第1金曜」のごみの日。代わりは、仙台では 29 日、諏訪では 8 日</title>
+<link>https://qiita.com/kaz-utashiro/items/345c9ae56254109057c7</link>
+<guid>abdce28d6cc0cb1869b75f7e96e420f934d10d44122c06184c247cbce3076dbf</guid>
+<pubDate>2026-12-28T15:24:25+09:00</pubDate>
+<description>できあがったカレンダー: 仙台市 ・ 諏訪市 ・ 五島市 ・ 相模原市 ・ 名護市 ・ 収録した町の一覧 この記事は「AIエージェントと作る、私の街のゴミカレンダー」の 23 日目。自治体のごみ収集日を、AI エージェントに機械可読なオープンデータにしてもらう japa...</description>
 </item>
 <item>
-<title>【Qiita】 NVIDIA NOCA LiteがPC・Docker再起動後にSTATE=errorになる原因と復旧手順（OpenShell bootstrap.json消失＆所有権ラベルドリフト対策）</title>
-<link>https://qiita.com/cerezohack/items/573913ce37a1c32c06ee</link>
-<guid>b5d8e979d140e13517383a892fb342fa6f9fc01081a5bb71ded8826ed399b0e6</guid>
-<pubDate>2026-12-28T08:45:12+09:00</pubDate>
-<description>はじめに：起きる症状と30秒でわかる結論 Windows 11 ＋ WSL2（Ubuntu-24.04）＋ Docker Desktop 環境で NVIDIA Open Computer Agent（NOCA v0.0.1）Lite モード を導入したあと、PC や Do...</description>
+<title>【Qiita】 Pythonのjson.loadsで重複キーを見逃さない：AI報告の項目別金額を照合する</title>
+<link>https://qiita.com/riselabdigital/items/a7a25002c9ceae3d57d4</link>
+<guid>cad5484d491b95f37b8b51e55c45dedc247a7644144c7f13bc79458800b7b31d</guid>
+<pubDate>2026-12-28T15:21:45+09:00</pubDate>
+<description>AIエージェントに構造化された金額の報告を作らせて、Pythonで元資料と照合するとき、JSONの読み込みに成功しただけで安心していませんか。 同じキーが2回現れるJSONを通常の json.loads() で読み込むと、後ろの値だけが残る場合があります。比較する時点では、...</description>
 </item>
 <item>
-<title>【Qiita】 テキストを掘るだけではない：知識グラフ上で推論する「DeepEvidence」</title>
-<link>https://qiita.com/keiji_ai_japan/items/ae08e7c8449359dfd04a</link>
-<guid>33cc0d1deaae774f4749a34e192c2b9356ba753cdf2497053196cc8ef570209f</guid>
-<pubDate>2026-12-28T08:28:42+09:00</pubDate>
-<description>研究ツールの空白を埋める DeepEvidence は、AIの研究ツールにあった現実の空白に取り組む研究です。テキストをマイニングするだけではありません。遺伝子、薬剤、パスウェイ、臨床試験といった生物医学の知識グラフの上で推論し、実際にたどることのできる透明なエビデンスの...</description>
+<title>【Qiita】 【Muse】Museに自分自身のGA4コネクターを作ってもらった話</title>
+<link>https://qiita.com/keikyufun/items/a4d845d2dae15f3d4f52</link>
+<guid>3b4b84bae41f3071b018cd41b46017d7629c42ebd63e1bac13bc1dd46f8df249</guid>
+<pubDate>2026-12-28T14:31:11+09:00</pubDate>
+<description>0. はじめに 注釈：この記事はすべてMuseが書きました。 人間がやったのは、やりたいことを伝えて、画面に出てくる承認ボタンを押して、2段階認証を有効にしたことくらいです。 私はとあるサイトを運営しています。Google サイトで作ったサイトで、Google Ana...</description>
 </item>
 <item>
-<title>【Qiita】 Strands Agents入門：PythonでBedrock＋自作ツール＋MCPをつなぐAIエージェントの作り方</title>
-<link>https://qiita.com/IT-love-pug/items/0a583de2eb830427c976</link>
-<guid>f10e0a21bdb8e6b741f4d095dba2eeac58720745eda1257bb2a55772a21a2892</guid>
-<pubDate>2026-12-28T08:20:22+09:00</pubDate>
-<description>Amazon Bedrockのモデルを呼ぶだけならboto3でも書けます。ただ「モデルが道具を選んで実行し、結果を見て次を判断する」ループまで自前で組むと、会話履歴やツール結果の受け渡しでコードが膨らみがちです。そこで使えるのが、AWSが公開するオープンソースSDK Str...</description>
+<title>【Qiita】 MCP・Agent比較：Claude Agent SDK / OpenAI Agents SDK / LangGraph（2026年版）</title>
+<link>https://qiita.com/aiboss88/items/3e3ba822518cea91170a</link>
+<guid>e0be5714ee04f44b58d67d444b4be94b25449cf642cac314d589ddf998c14918</guid>
+<pubDate>2026-12-28T12:31:06+09:00</pubDate>
+<description>もしあなたのチームが2026年にAgent Engineeringを導入し、MCP（Model Context Protocol）を使って外部データソースやツールをAgentに接続したいとお考えなら、選択は非常にシンプルです。Claude Codeと同じツールチェーン、権限...</description>
 </item>
 <item>
-<title>【Qiita】 本番運用ステートフルAIエージェントの設計解剖：Durable Objects・Prompt Caching・Holdout評価</title>
-<link>https://qiita.com/evertonresende/items/eea6e5443d70aa54cf57</link>
-<guid>47ed655ef4df42d0106e29df92ddfc7a11896bdadbf56c136be2aeda2ee978f4</guid>
-<pubDate>2026-12-28T08:19:44+09:00</pubDate>
-<description>50行のプロトタイプでもAIエージェントは動きますが、本番トラフィックでは「同時実行の競合」「キャッシュ無効化」「メモリ汚染（Memory Poisoning）」「過学習した評価セット」で壊れます。 ユーザーがWhatsAppで3件のメッセージを連続送信し、推論の途中で人間...</description>
-</item>
-<item>
-<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>941c2218da173049ddbecb3cea9efde38704f1371e11df22309a21b251c2534c</guid>
-<pubDate>Mon, 28 Dec 2026 00:25:27 GMT</pubDate>
-<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+<title>【Qiita】 6/10。新しい記事ネタを探して直近のAI業界ニュースを10件調べたら、この数字はすでに自分の過去記事と重なっていた本数だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/c331c849d44c2baadd9a</link>
+<guid>04702bf9ea9ccda4a32553f023bcfcbf15efa22cc7d97e1d639bebce5b5afa0d</guid>
+<pubDate>2026-12-28T15:25:13+09:00</pubDate>
+<description>はじめに 6/10。 これが今回の数字です。何の6/10かというと、今日の記事ネタを探すために「直近のAI業界ニュースで、まだ自分が記事にしていないもの」を探そうとして候補を10件調べたら、そのうち6件はすでに過去の自分の記事でネタとして使っていた、その割合です。 自分(...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
 <link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
-<guid>f15c75beb5a0a5d44b30bfe24abf8b0674961a9db142ceddfe1ff46de3bab9b8</guid>
-<pubDate>Mon, 28 Dec 2026 00:25:33 GMT</pubDate>
+<guid>1df76a3b67ba9dbdc8f27bb9a01f1ee918b1f7ba8cc83bb94ae5bfffb484971f</guid>
+<pubDate>Mon, 28 Dec 2026 07:06:59 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>6719fe5717308dd517d3a1219f4e3757562a3f74f8bb73cfec1b42f5be5485c1</guid>
-<pubDate>Mon, 28 Dec 2026 00:25:48 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
