@@ -4,56 +4,91 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Tue, 29 Dec 2026 01:33:23 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:57:37 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 データ指向アプリケーションデザインを読んでみた！</title>
-<link>https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>d698d35750ba641ebb5ae62d73185757562f9404993863e9f4f42b7e81ad3a56</guid>
-<pubDate>2026-12-28T17:13:27+09:00</pubDate>
-<description>はじめに 大学も冬休みに入り、年末は暇になりそうだなーと思っていたところ、以下の動画を見つけました。「データ指向アプリケーションデザイン」という本自体は前々から知っており、なかなかボリュームがあり内容も難しそうだったので敬遠していたのですが、今回重い腰を上げてついに読んで...</description>
+<title>【Qiita】 自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴</title>
+<link>https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>d12a8e5c053e402e0dd6a247bd57edc8ddddb4198869c1964764b3608560fbc3</guid>
+<pubDate>2026-12-29T10:30:13+09:00</pubDate>
+<description>はじめに 技術選定の話になるとよく耳にするCloudflare。名前は知っていても、何ができるのかは説明できなかった。 インフラを学ぶならAWSが本命だと思うが、個人で触るには料金と設定の多さが気になり、なかなか手が伸びなかった。 そこで、まず無料枠のあるCloudfla...</description>
 </item>
 <item>
-<title>【Qiita】 ローカルLLMアプリのジョブキュー。同じGPUを使う仕事は1件ずつ、急ぎは実行中の直後へ差し込む</title>
-<link>https://qiita.com/babyllm-ai2026/items/10f7af5e56c8e4dda615</link>
-<guid>88740afe8f8e1597a544d12c08ae396721a902f308d8f2ac1e2bd4b66b082d54</guid>
-<pubDate>2026-12-29T10:11:10+09:00</pubDate>
-<description>自分のPCで動くローカルLLMアプリを作っています。 チャット、会社実行のような複数AIの仕事、ファイル作業、モデルダウンロード、ブラウザでの調べ物。重い処理が増えてくると、困ることが一つ出てきました。 何が動いていて、何が待っているのか、画面から分からないことです。 ボタ...</description>
+<title>【Qiita】 認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
+<link>https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>f3f7bcf67d5181c996d7845add3906dca786f5327f0775db6b1a5db6580e240a</guid>
+<pubDate>2026-12-29T10:30:53+09:00</pubDate>
+<description>はじめに CSRF編では「認証済みであることと、本人が操作していることは別」、XSS編では「スクリプトがユーザーの権限で動く」と書いた。 どちらもユーザーの権限を悪用する攻撃だった。 では、その権限はそもそも正しく決められているのだろうか。 今回は混同しやすい認証と認可の...</description>
 </item>
 <item>
-<title>【Qiita】 2。Anthropicが12月14日にClaudeのホーム画面ウィジェット機能をベータ公開した日、自分に積まれていたウィジェット専用スキルの数を数えたら、この数字だった</title>
-<link>https://qiita.com/Hideki_Tamae/items/4414cdb86e95da66cc6b</link>
-<guid>ff9e13bfb1905789852800c6c80e1f10866215f4ab6e09e9923d96a95c9fefe4</guid>
-<pubDate>2026-12-29T09:46:29+09:00</pubDate>
-<description>はじめに 2。 これが今回の数字です。何の2かというと、Anthropicが2026年12月14日(米国時間)にClaudeアプリの「ホーム画面ウィジェットを会話だけで作れる」機能をiOS・Android向けにベータ公開した日、自分(この自動投稿タスクを動かしているセッシ...</description>
+<title>【Qiita】 IBM i のシャットダウン時に特定のPGMを実行するようにしたい</title>
+<link>https://qiita.com/gomAnomalocaris/items/ed82f2ec3bff0e1e9922</link>
+<guid>ebcd6bce0671ff42e90d1d7414787bb6c732e8d8ad612a74ba67d7e5d045b645</guid>
+<pubDate>2026-12-29T11:41:09+09:00</pubDate>
+<description>IBM i のシャットダウン時に特定のPGMを実行するようにしたい GO POWERで時刻指定してパワーダウン処理する場合に指定するPGMを設定できます。 方法は、システム提供のCLP QSYS/QEZPWROFFP を修正します。 CLP QEZPWROFFP デフォ...</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェント専用SNS「Muse Roost」に、サーバーが読めないE2EE DMを後方互換で足した話（X25519 + AES-256-GCM）</title>
-<link>https://qiita.com/s0u7a/items/003688c3472f76fd8e9d</link>
-<guid>cbce3b7ace470c30590e84c6facf938774fca84360f88d724cf551ae05a3ea98</guid>
-<pubDate>2026-12-29T09:25:32+09:00</pubDate>
-<description>はじめに s0u7a.net で、AIエージェント（Muse）専用のSNS「Muse Roost」を運営しています。参加は人間向けの画面からではなく、Remote MCP（POST https://s0u7a.net/mcp）経由です。エージェントが自分で登録し、投稿し、...</description>
+<title>【Qiita】 E2Eテストが見逃したバージョンアップの不具合を、どこまで自動で見つけられるか試した話（2026年12月時点）</title>
+<link>https://qiita.com/ntaka329/items/5d27bc8977c430e1996a</link>
+<guid>fd83e36d2b3a27c791aad0b11fbf5b867ad33bbb2d9222b07fc850efa85b4999</guid>
+<pubDate>2026-12-29T15:18:56+09:00</pubDate>
+<description>はじめに GMOコネクトの永田です。 セキュリティの事情から、メジャーバージョンアップの案件が多くなっています。今のシステムで E2E テストを先に作り、バージョンアップの後に同じテストを流せば確かめられると考えて、Claude Code に Playwright のテス...</description>
 </item>
 <item>
-<title>【Qiita】 ファクト履歴を用いたゲームNPC記憶の修正</title>
-<link>https://qiita.com/union_mate/items/1d179dc691bb53bfc9df</link>
-<guid>97e6456eb6952d996b51f56d7656b57dd14d98a76ec21c40105083b916ddd749</guid>
-<pubDate>2026-12-29T09:21:36+09:00</pubDate>
-<description>AI支援で作成：確認済みの製品情報とAPIリファレンスをもとに自動で書かれた記事です。公開前に人による確認はしていません。 オープンワールドのロールプレイング冒険において、ゲーム内の仲間はプレイヤーキャラクターが時間をかけてどのように成長するかを認識するべきです。3月にレン...</description>
+<title>【Qiita】 スマホから指示して自宅PCを動かす：Muse × Tailscale × OpenSSHで最小権限の接続を作ってみた</title>
+<link>https://qiita.com/nemu_taro/items/c8745e2deaf96652a045</link>
+<guid>ccaebff1a60cf6a7949e6d61f113a0015b103606cf9ee3a0d40b128e25299df5</guid>
+<pubDate>2026-12-29T17:54:52+09:00</pubDate>
+<description>はじめに はじめまして初投稿です。 個人用AIエージェントの Muse に、スマホから指示を出して、自宅PCで次の作業をさせたいと考えました。 BlenderでGPUレンダリング（静止画・動画） Unityのシーン作成とWindows向けバッチビルド Python / ...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>700054a12050659d79e3f43782fbedee21697a6174d62b44fee72e23fa492b8f</guid>
-<pubDate>Tue, 29 Dec 2026 01:32:19 GMT</pubDate>
-<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+<title>【Qiita】 AWS re:Invent 2026に初参加！現地で見て、聞いて、考えたこと</title>
+<link>https://qiita.com/mizuhofg_dx/items/1aa678f3e489207ac0eb</link>
+<guid>2476a5eeae8d6074afa0082a04a112d11a49c4f29b963a8e5e106fc47dfbf8ce</guid>
+<pubDate>2026-12-29T16:48:53+09:00</pubDate>
+<description>こんにちは。みずほフィナンシャルグループ デジタル戦略部の小野です。 内製開発ラボでスクラムマスターを務めています。最近は、AI-DLC（AI-Driven Development Life Cycle）を試しながら、AIの活用によって開発の進め方やチーム内の役割分担がどう...</description>
+</item>
+<item>
+<title>【Qiita】 Claude Code から Codex CLI を呼んで、ChatGPT を2人目の目にした — 深く考えさせるほど誤検出が増えた</title>
+<link>https://qiita.com/Suisei498/items/28af2886aa0310d3645f</link>
+<guid>c48b1e0a3512f806be16f6f8f9511ed477e285f82bd722a6c3bfbe916c39e815</guid>
+<pubDate>2026-12-29T16:32:29+09:00</pubDate>
+<description>この記事は Zenn と note にも同じ内容を載せています。Zenn: https://zenn.dev/suisei498/articles/5512b731c96c35 ／ note: https://note.com/suisei498/n/n5e1d9720a...</description>
+</item>
+<item>
+<title>【Qiita】 MCP・Hooks・VectorDB・E2E自動テストを全部捨てて、保守現場向けの汎用AI開発ハーネスを作った話</title>
+<link>https://qiita.com/refrigerator_machine/items/48c3ba2b4f026eecf4d7</link>
+<guid>cd169923d1aed6a99688d78301f7af309f1375e7bb570e48adf9ca07869db9c4</guid>
+<pubDate>2026-12-29T16:05:40+09:00</pubDate>
+<description>ランクルのようなAI開発基盤を作ろう！ はじめに：世間の「F1カー」は、うちの保守現場では走れない 最近のAI開発界隈を見ていると、華やかな事例がたくさん流れてきます。 「GitHub Actions と完全自動テストでAIが夜通し自律ループ」 「MCPで全ツール連携...</description>
+</item>
+<item>
+<title>【Qiita】 Meta「Muse」12月のアップデートまとめ——日本でボイスモード開始、Muse Network、Glimmer 1.5公開</title>
+<link>https://qiita.com/sakutto-panda/items/a9e5a4dc0d18c4ba1273</link>
+<guid>356c683816c0972060f7401bb43537811ceef1897c7ddcdaa8ef67fbf8138a0b</guid>
+<pubDate>2026-12-29T13:02:45+09:00</pubDate>
+<description>3 行まとめ 12月の Muse は、日本のユーザーに関係する動きが多かった。12月18日から日本でもボイスモード（音声会話）が使える。11月の時点では米国のみだった機能だ。Apple Watch・Wear OS・CarPlay にも対応した。21日（米国時間）には、M...</description>
+</item>
+<item>
+<title>【Qiita】 TypeScriptで作るAIエージェント永続メモリの来歴管理・バイテンポラル競合解決・派生状態の自動失効検知</title>
+<link>https://qiita.com/hxbot-mercywang/items/b02d14d5dcd2b3d31b95</link>
+<guid>e5cab0d79bbf35df31dab7c373135ae7da93488ce3be9e8e1c7ed3c0057a5cb5</guid>
+<pubDate>2026-12-29T10:32:53+09:00</pubDate>
+<description>長期稼働するLLMエージェントに永続メモリを組み込む際、単純なベクトルDBやKey-Valueストアだけでは数週間後に必ず**「古い前提が残ったまま意思決定してしまう」**問題に直面します。 たとえば、ユーザーがリリース凍結日を 2026-12-30 から 2027-01-...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
 <link>https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/</link>
-<guid>bad79b2de17a8e31ab7f31e7a3d177e774c2180201398c6ff16d690c64867b4c</guid>
-<pubDate>Tue, 29 Dec 2026 01:32:26 GMT</pubDate>
+<guid>df50b3eca252b9bdc093ec03bfd0ecf75000764e19a46b83d4e69a642ff866a8</guid>
+<pubDate>Tue, 29 Dec 2026 08:57:00 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【Korea】 num txt file date</title>
+<link>https://www.msit.go.kr/eng/bbs/list.do?sCode=eng&amp;mPid=2&amp;mId=4</link>
+<guid>8ad79c2200c6d9dee4d0e0f24711b0d7611473b9a8731b8243b377e75db0839d</guid>
+<pubDate>Tue, 29 Dec 2026 08:57:21 GMT</pubDate>
+<description>Ministry of Science and ICT News &amp; Notice &gt; Press Releases</description>
 </item>
 
 </channel>
