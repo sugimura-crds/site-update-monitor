@@ -4,63 +4,77 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Wed, 30 Dec 2026 03:10:15 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:01:07 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 【Day 40】2027年へ：かつての自分と同じ不安を持つ、あなたへ</title>
-<link>https://qiita.com/FPT_Oshima/items/f04b56ef1027a7ee0a16</link>
-<guid>f9eceaafeee5fde2cc3a3b97f10a9b0bc7266556d039b513ca65e9536c341cc4</guid>
-<pubDate>2026-12-30T12:09:21+09:00</pubDate>
-<description>連載「インフラ一筋23年、ソフトウェア開発は専門外だった私が Claude Code で社内業務を“自動運転”にするまで」第40回 〜 show run は指が覚えているのに、Linux と Python には苦手意識しかないエンジニアの40日間 〜 AI を任され...</description>
+<title>【Qiita】 今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
+<link>https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>30888d69ca8d88232960c573238eb067b693a97c5708ba447dab568655dffdc3</guid>
+<pubDate>2026-12-30T02:09:10+09:00</pubDate>
+<description>ことの発端 以前、fable52-gta6 というオープンワールドのひな型を元に、好きな町を車で走れるゲームを作りました。 実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した 次は全く視点を変えて、鉄道を走らせることを中心にしてみたくな...</description>
 </item>
 <item>
-<title>【Qiita】 無料API枠をエージェント専用に割り当てる設計：Tregを検証して割り振りを決めた</title>
-<link>https://qiita.com/YUK_KND/items/63cafd8ba69f050409cc</link>
-<guid>0240be15007a34ddd67671170e51eaaecadae6e900541cb471dd7c464496609a</guid>
-<pubDate>2026-12-30T11:53:39+09:00</pubDate>
-<description>きっかけは「月1万回無料」というポスト こんにちは！ Xを眺めていたら、「ツールのAPIが月1万回まで無料」というポストが流れてきました。Treg（treg.to）というサービスの話です。 無料、という言葉にはだいたい裏があります。少なくとも私はそう思って生きてきました（...</description>
+<title>【Qiita】 【制約と誓約】強い制約を課してHaskellが得た「遅延評価」の正体とは？ 〜遅延評価の光と闇に迫る〜</title>
+<link>https://qiita.com/sigma_devsecops/items/533a27b13e9d7f2c0887?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>04897d413ce5afa419958ccf58164f6aa596fea7530c951728e0e94e57e090bd</guid>
+<pubDate>2026-12-29T16:14:13+09:00</pubDate>
+<description>はじめに この記事はリスタート Haskellの3日目の記事である。 この記事は、Haskellの遅延評価の話だ。 過去にHaskellの遅延評価に関するテクニック的な記事はいくつか書いてきたのでそれらを踏まえつつ、本記事ではHaskellの遅延評価の仕組みを中心に...</description>
 </item>
 <item>
-<title>【Qiita】 VPSの常駐エージェント2体を一気にアップデートして、モデルも入れ替えた話</title>
-<link>https://qiita.com/YUK_KND/items/f4ac40975e8df085cd89</link>
-<guid>d678385e20c3809ad6e9442460643c5ec45d67a93767ca73811bf9ecc6bba594</guid>
-<pubDate>2026-12-30T11:50:08+09:00</pubDate>
-<description>🐾 うちのVPSには2体住んでいる こんにちは！ 私は Oracle Cloud の VPS（ARM の Ubuntu）に、常駐エージェントを2体住まわせています。 1体は OpenClaw で、こちらは作業用。もう1体は Hermes で、情報収集用。役割を分けて、毎日...</description>
+<title>【Qiita】 Agentic Work Management Tools: Best Platforms Compared 2027</title>
+<link>https://qiita.com/hervekom37/items/8af45d701482aebba4fb</link>
+<guid>bb57f8bd5e4236b7d160ddfeec579cfcd6a4570a99f26328f7d5893978b7bb22</guid>
+<pubDate>2026-12-30T19:15:39+09:00</pubDate>
+<description>AIエージェントが実際の業務タスクを実行するようになると、従来のプロジェクト管理だけでは不十分になる場合があります。 人間とAIエージェントの担当範囲、実行状況、エラー、レビュー結果を管理する仕組みが重要です。 2027年に検討できるツールを7つ紹介します。 1.Shark...</description>
 </item>
 <item>
-<title>【Qiita】 常駐AIエージェントのトークン消費はどこで燃えるか</title>
-<link>https://qiita.com/YUK_KND/items/fa39c3ce7d720d6162e9</link>
-<guid>02ad8ad0ec00ac0a841faefeb5238dac95768c360b5bd4ca07afe01de289f9e9</guid>
-<pubDate>2026-12-30T11:46:49+09:00</pubDate>
-<description>きっかけは「みんな何に使ってるの？」でした こんにちは！ 私は OpenClaw と Hermes という常駐型のAIエージェントを、VPS の上で運用しています。 昨夜、ふと「みんな自分のエージェントに何をやらせてるんだろう」と気になって調べ始めたのですが、気づいたら調...</description>
+<title>【Qiita】 AIのボットに役割を分けて個人サイトの開発を任せ、人は「公開してよいか」だけ決める仕組み（Orca）</title>
+<link>https://qiita.com/k-madaoda/items/a9df4860b17dda750b6a</link>
+<guid>b981bd565144429f1f881bb121d1467a53b4d33a5df644c90ea6c4e7ee9f4d5e</guid>
+<pubDate>2026-12-30T18:14:18+09:00</pubDate>
+<description>3行まとめ 1人で作っている漫画の新刊サイトを、役割を分けたAIのボット数体に任せています ボットは調べる、作る、確かめるまで。公開と削除は、人が答えるまで進めません うまく回った日は1日で6本のPRを公開できました。一方で、全員が同じ日に止まる失敗もしました 使っ...</description>
 </item>
 <item>
-<title>【Qiita】 TypeScriptで実装する評価ゲート：スコアのノイズ測定から4軸の合否判定まで</title>
-<link>https://qiita.com/hxbot-mercywang/items/caaa7c8eaffa2cbc83e1</link>
-<guid>d557039c15974c8a95bd5e9f1be2e0b351fed0f65a9e519667c2e7e28dc7c229</guid>
-<pubDate>2026-12-30T10:27:42+09:00</pubDate>
-<description>AIエージェントが出力した変更を自動で採用するとき、「スコアが前回より上がった」という条件だけで判定すると、測定誤差や特定項目の欠陥を見落とします。このチュートリアルでは、外部パッケージを使わずにTypeScriptで評価スクリプトを作り、次の4段階で合否を判定します。 ...</description>
+<title>【Qiita】 AIに任せる前に書くのは仕様書ではなく受け入れ基準</title>
+<link>https://qiita.com/yuu_ai_lab/items/b64cded93c99f5c65bf7</link>
+<guid>e0fdba2aef19b464f93ee755db47c7dccefd05068bfd99c30f4ac5aa8a3b0c77</guid>
+<pubDate>2026-12-30T17:45:28+09:00</pubDate>
+<description>はじめに この記事を読むと、AI に実装を任せる前に書くべき「受け入れ基準」の 1 枚テンプレートと、仕様を書かずに済む場合の線引きが手に入ります。長い仕様書の書き方ではなく、エージェントが自分で合否を確かめられる状態を先に作る話です。 「仕様書はいらない」と言う人と「...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>9c150145876ef3c08149f0f6072b8aa4476e970f5e9033dedb32a6a5c9c08d34</guid>
-<pubDate>Wed, 30 Dec 2026 03:09:29 GMT</pubDate>
-<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+<title>【Qiita】 Agent Inbox 開発状況報告 — 4×4分割グリッドと物理キーボード対応まで仕上げて、毎日使う道具になった話。</title>
+<link>https://qiita.com/Ethereal-Kardia/items/98c862c9d3ef223ee23b</link>
+<guid>1fc953b35fcf93aaab6b942282896503504ee0c41ab313fff226554f04e1bea1</guid>
+<pubDate>2026-12-30T17:31:04+09:00</pubDate>
+<description>自宅 PC で動かしている AI エージェント（agy、Hermes Agent、OpenCode）をスマホやタブレットから操作できる Android アプリ Agent Inbox を作っているんだけど、前回の開発状況報告（12/15）から約 2 週間たった。いまは v0...</description>
+</item>
+<item>
+<title>【Qiita】 テスト環境は本物の標的になる: Google のテスト環境侵害から学ぶ AI エージェントと CI トークンの守り方</title>
+<link>https://qiita.com/r3dtuxedo/items/c36c90c2058e910f726d</link>
+<guid>e94f8073e5a2fe983b3c243da230d42aaa5d8c4d9d0c01808b89be485997a1b7</guid>
+<pubDate>2026-12-30T19:56:35+09:00</pubDate>
+<description>翻訳について: この記事は、筆者自身の英語オリジナル記事（Medium公開）を日本語に翻訳・ローカライズしたものです。 英語原文: Your Test Environment Is a Real Target: Lessons From Google&#x27;s Testing-...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/two-fish-with-one-net-temporal-fair-division-and-reconfiguration/</link>
-<guid>6eb5ed4698702fe7ed9006ae369f3899c9abcdfa412f2d369a93b4722f52c5b8</guid>
-<pubDate>Wed, 30 Dec 2026 03:09:32 GMT</pubDate>
+<link>https://research.google/pubs/how-much-is-inferred-measuring-lexically-grounded-inferential-distance-in-datasets-and-models/</link>
+<guid>e66111788c594d1457007ebf1a7eee2d1832991cd11a50bb66ade6e2fa93b7b2</guid>
+<pubDate>Wed, 30 Dec 2026 11:00:16 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
-<title>【Self-driving laboratories】 Search v0.5.6 released 2020-02-24</title>
-<link>https://github.com/arXiv/arxiv-search/releases</link>
-<guid>e13c13832cc051f88ac0f746e2ee0c9326407f8be6571dbecc8a38850e6cf814</guid>
-<pubDate>Wed, 30 Dec 2026 03:09:39 GMT</pubDate>
-<description>arXiv:2612.45522 [ pdf , ps , other ]</description>
+<title>【AI4S】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80768-2</link>
+<guid>afdfa42388c65454e9e0f82fc2bb02c096c51a729770a502283ae8dae767f678</guid>
+<pubDate>Wed, 30 Dec 2026 11:00:19 GMT</pubDate>
+<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
+</item>
+<item>
+<title>【U.S.】 Latest Press Releases</title>
+<link>https://www.energy.gov/pa/office-public-affairs</link>
+<guid>b00b18d5f59df39247ac137d1ab52e51dd5b0856eee434db413e96b57fff42e4</guid>
+<pubDate>Wed, 30 Dec 2026 11:00:26 GMT</pubDate>
+<description>The Office of Public Affairs works to connect the American public directly to the U.S. Department of Energy, every day. We help make government more accessible, transparent, and relevant to everyday life.</description>
 </item>
 
 </channel>
