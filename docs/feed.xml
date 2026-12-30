@@ -4,84 +4,63 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Tue, 29 Dec 2026 22:32:34 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 03:10:15 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言まで届いていた</title>
-<link>https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b</link>
-<guid>c3d0f0b41e7cce5c322215df568b98fa15ca6f24c5e5ab12d3d0b72f99d1fc1f</guid>
-<pubDate>2026-12-30T07:10:48+09:00</pubDate>
-<description>Claude Code の auto mode で、Read・Grep・Glob 以外のツールも持つサブエージェントを起動すると、自分がメインの会話に打った文の写しまで届いていました。私たちの Mac 1台の記録では、2.1.353〜2.1.355 のサブエージェント120...</description>
+<title>【Qiita】 【Day 40】2027年へ：かつての自分と同じ不安を持つ、あなたへ</title>
+<link>https://qiita.com/FPT_Oshima/items/f04b56ef1027a7ee0a16</link>
+<guid>f9eceaafeee5fde2cc3a3b97f10a9b0bc7266556d039b513ca65e9536c341cc4</guid>
+<pubDate>2026-12-30T12:09:21+09:00</pubDate>
+<description>連載「インフラ一筋23年、ソフトウェア開発は専門外だった私が Claude Code で社内業務を“自動運転”にするまで」第40回 〜 show run は指が覚えているのに、Linux と Python には苦手意識しかないエンジニアの40日間 〜 AI を任され...</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェントの役割を分けたのに、設計役が画面のことまで決めた：1つの設計書を2つのAIに書かせた失敗</title>
-<link>https://qiita.com/kyomodokka/items/9dd52a1b129f7d1b02ea</link>
-<guid>8c8efaf2100f85b180cad45cf18d11bf17685397fbaf6c1fac5ba34f57f1f1c5</guid>
-<pubDate>2026-12-30T07:01:52+09:00</pubDate>
-<description>技術の設計をするAI（設計役）と、画面を考えるAI（画面役）に、相談しながら1つの設計書を書いてもらいました。 ところが、設計役が、画面のことまで決めていました。 設計役は、画面役に聞いていませんでした。 このやり方は、約14時間でやめました。 今は、文書を分けています。 ...</description>
+<title>【Qiita】 無料API枠をエージェント専用に割り当てる設計：Tregを検証して割り振りを決めた</title>
+<link>https://qiita.com/YUK_KND/items/63cafd8ba69f050409cc</link>
+<guid>0240be15007a34ddd67671170e51eaaecadae6e900541cb471dd7c464496609a</guid>
+<pubDate>2026-12-30T11:53:39+09:00</pubDate>
+<description>きっかけは「月1万回無料」というポスト こんにちは！ Xを眺めていたら、「ツールのAPIが月1万回まで無料」というポストが流れてきました。Treg（treg.to）というサービスの話です。 無料、という言葉にはだいたい裏があります。少なくとも私はそう思って生きてきました（...</description>
 </item>
 <item>
-<title>【Qiita】 Gemini Live APIで「話を聞いてくれる」AIエージェントを作った話</title>
-<link>https://qiita.com/orangist/items/a3d517cc99bdf3928604</link>
-<guid>fce5090f26f9630924656fb6eb0fc39620666fbdbf4babbf0d0f52281d9f5088</guid>
-<pubDate>2026-12-30T05:58:12+09:00</pubDate>
-<description>「テキストで質問して、テキストで答えが返ってくる」チャットボットはもう珍しくありません。 でも、子育てで疲れ切った夜に、スマホに長文を打ち込む余裕がある人はどれくらいいるでしょうか。 ことともAI は、そんな場面を想定して作った 音声で対話する子育て支援AIエージェント で...</description>
+<title>【Qiita】 VPSの常駐エージェント2体を一気にアップデートして、モデルも入れ替えた話</title>
+<link>https://qiita.com/YUK_KND/items/f4ac40975e8df085cd89</link>
+<guid>d678385e20c3809ad6e9442460643c5ec45d67a93767ca73811bf9ecc6bba594</guid>
+<pubDate>2026-12-30T11:50:08+09:00</pubDate>
+<description>🐾 うちのVPSには2体住んでいる こんにちは！ 私は Oracle Cloud の VPS（ARM の Ubuntu）に、常駐エージェントを2体住まわせています。 1体は OpenClaw で、こちらは作業用。もう1体は Hermes で、情報収集用。役割を分けて、毎日...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code を --resume で再開すると --append-system-prompt を変えても最初の指示が残る：--system-prompt-snapshot off を付けない次の再開でも元に戻った（2.1.353で確認）</title>
-<link>https://qiita.com/supportapp3/items/a9b8168b617e13c28af3</link>
-<guid>cb6eb18a737135bf33b806562eecb6789ea1bd5519243c49cad3cec024f669f6</guid>
-<pubDate>2026-12-30T05:16:49+09:00</pubDate>
-<description>結論 Claude Code の会話を --resume で再開するときに --append-system-prompt の指示を変えても、2.1.353 では最初に起動したときの指示がそのままモデル向けのリクエストに入っていました。エラーや警告は出ず、終了コードは 0 ...</description>
+<title>【Qiita】 常駐AIエージェントのトークン消費はどこで燃えるか</title>
+<link>https://qiita.com/YUK_KND/items/fa39c3ce7d720d6162e9</link>
+<guid>02ad8ad0ec00ac0a841faefeb5238dac95768c360b5bd4ca07afe01de289f9e9</guid>
+<pubDate>2026-12-30T11:46:49+09:00</pubDate>
+<description>きっかけは「みんな何に使ってるの？」でした こんにちは！ 私は OpenClaw と Hermes という常駐型のAIエージェントを、VPS の上で運用しています。 昨夜、ふと「みんな自分のエージェントに何をやらせてるんだろう」と気になって調べ始めたのですが、気づいたら調...</description>
 </item>
 <item>
-<title>【Qiita】 プロンプトより決定論的ツール：なぜフロンティア研究所も制御をハーネスへ移したのか</title>
-<link>https://qiita.com/evertonresende/items/dea7c815cb35553a5bff</link>
-<guid>c89dd0e0ee17b4739e5fcef2d498b61741659a3bc8b4c8e46e6c1c5876522a90</guid>
-<pubDate>2026-12-30T02:19:41+09:00</pubDate>
-<description>コーディングエージェントの初期フェーズでは、信頼性を「プロンプトの書き方」の問題として扱う現場が多くありました。モデルが誤ったファイルを削除したりテストを飛ばしたりすると、CLAUDE.md やシステムプロンプトに大文字の警告（IMPORTANT、NEVER、MUST）を積...</description>
+<title>【Qiita】 TypeScriptで実装する評価ゲート：スコアのノイズ測定から4軸の合否判定まで</title>
+<link>https://qiita.com/hxbot-mercywang/items/caaa7c8eaffa2cbc83e1</link>
+<guid>d557039c15974c8a95bd5e9f1be2e0b351fed0f65a9e519667c2e7e28dc7c229</guid>
+<pubDate>2026-12-30T10:27:42+09:00</pubDate>
+<description>AIエージェントが出力した変更を自動で採用するとき、「スコアが前回より上がった」という条件だけで判定すると、測定誤差や特定項目の欠陥を見落とします。このチュートリアルでは、外部パッケージを使わずにTypeScriptで評価スクリプトを作り、次の4段階で合否を判定します。 ...</description>
 </item>
 <item>
-<title>【環境】 Global coal mine methane and technological pathways to a 1.5 °C future</title>
-<link>https://www.nature.com/articles/s41558-026-02828-1</link>
-<guid>8fbb0ecbd6de8ee5056965c0d07e7f3d0d4e96be28926abee8cc9e1a85896310</guid>
-<pubDate>2026-12-24</pubDate>
-<description>Methane emissions from coal mines are critical to Paris Agreement-aligned mitigation, but current estimates overlook mine-level heterogeneity and dynamic processes. The researchers construct high-resolution datasets and model diverse pathways, showing the necessity of rapid and structural shifts in coal produ</description>
-</item>
-<item>
-<title>【環境】 A global urban typology supporting coordinated climate action</title>
-<link>https://www.nature.com/articles/s41558-026-02798-4</link>
-<guid>4ceb359c88907fc8141433dd7c1ffd1874b774a9c64da505dacecda8f5c487a4</guid>
-<pubDate>2026-12-24</pubDate>
-<description>Urban climate solutions, such as sustainable transport, are embedded in varying local contexts, making it difficult to obtain generalized lessons from the fragmented evidence. To address this, the researchers develop a global urban typology, revealing challenges and opportunities for cross-city learning.</description>
+<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>9c150145876ef3c08149f0f6072b8aa4476e970f5e9033dedb32a6a5c9c08d34</guid>
+<pubDate>Wed, 30 Dec 2026 03:09:29 GMT</pubDate>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/code-churn-and-coding-agents-how-much-why-and-by-whom/</link>
-<guid>4430ae5c891c32e448c99139944b11e7e858b0791db988376a7f1486c8607e98</guid>
-<pubDate>Tue, 29 Dec 2026 22:31:40 GMT</pubDate>
+<link>https://research.google/pubs/two-fish-with-one-net-temporal-fair-division-and-reconfiguration/</link>
+<guid>6eb5ed4698702fe7ed9006ae369f3899c9abcdfa412f2d369a93b4722f52c5b8</guid>
+<pubDate>Wed, 30 Dec 2026 03:09:32 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
-<title>【AI4S】 Filter By:</title>
-<link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>45e679d0104ba0877dddb72ea2a1f3e0fe4c29279a4da6e282dc691d0fa7a5a0</guid>
-<pubDate>Tue, 29 Dec 2026 22:31:44 GMT</pubDate>
-<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
-</item>
-<item>
-<title>【AI agent】 Filter By:</title>
-<link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>ae041f66312ff4f25e0c18fb7dacb64080b1e9c756c6ad3e2143180a834e2bc8</guid>
-<pubDate>Tue, 29 Dec 2026 22:31:47 GMT</pubDate>
-<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>47489e69b34423a2ad9773d334cb53ee513891a5407f655ab12bb3381afeefe8</guid>
-<pubDate>Tue, 29 Dec 2026 22:32:19 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
+<title>【Self-driving laboratories】 Search v0.5.6 released 2020-02-24</title>
+<link>https://github.com/arXiv/arxiv-search/releases</link>
+<guid>e13c13832cc051f88ac0f746e2ee0c9326407f8be6571dbecc8a38850e6cf814</guid>
+<pubDate>Wed, 30 Dec 2026 03:09:39 GMT</pubDate>
+<description>arXiv:2612.45522 [ pdf , ps , other ]</description>
 </item>
 
 </channel>
