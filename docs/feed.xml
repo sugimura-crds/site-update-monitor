@@ -4,63 +4,63 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Wed, 30 Dec 2026 23:52:03 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 04:21:46 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 私の AGENTS.md を紹介します</title>
-<link>https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>f41f5aceae407ddd14beed90abe5a4c5a326c6bf7098d766a101b303b5f39f93</guid>
-<pubDate>2026-12-30T16:04:37+09:00</pubDate>
-<description>レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介し...</description>
+<title>【Qiita】 Grok・Grok Imagine・Grok Botで「開発と制作をちょっと楽にした」実践Tips ― サイト制作・毎日の自動更新・AI動画づくりの工夫</title>
+<link>https://qiita.com/BESTMUSIC/items/63257c5972675e936dfb</link>
+<guid>bfaf833b4b903ec3e5f61e45c0d9cbe0b3a7887ca669f3bb0a08546cb3ffa56d</guid>
+<pubDate>2026-12-31T12:54:33+09:00</pubDate>
+<description>この記事は、Qiita Advent Calendar 2026「開発をちょっと楽にしたTipsを投稿しよう！by DoctorNet」向けの記事です。 こんにちは、AI映像クリエイターの進藤孝純（BestMusic2016）です。 私はエンジニア専業ではなく、AIで映像や...</description>
 </item>
 <item>
-<title>【Qiita】 IBM Cloud(主にインフラ寄り) 2026年 新機能まとめ</title>
-<link>https://qiita.com/y_tama/items/21cc6262fa0f1a2ddcda</link>
-<guid>43df7c0e4c5756c40c2d57af3cc0907ce856ab80d9475c7fe85d7c2124b21fbb</guid>
-<pubDate>2026-12-31T07:45:18+09:00</pubDate>
-<description>IBM Cloud(主にインフラ寄り)に関して、2026年に発表された主要な新機能についての情報です。 クラウドベンダーは、膨大な投資をクラウド事業に対して継続して行っていますから、必然的に多くの進歩・改善が起こります。去年は実現していなかった数々の事が今年実現しましたし、...</description>
+<title>【Qiita】 Doris×Paimon 2.0：AIエージェントのデータループを閉じる</title>
+<link>https://qiita.com/VeloDB_IO/items/8eabe85ec0961ca0d3e3</link>
+<guid>351f2b6710b7bcac0cd0117ddc9455e2598810e98cc885961526fa44ecf3069a</guid>
+<pubDate>2026-12-31T12:53:49+09:00</pubDate>
+<description>本記事は「Apache Doris x Paimon 2.0: Closing the Agentic AI Data Loop」（https://doris.apache.org/blog/apache-doris-paimon-agentic-ai-data-loo...</description>
 </item>
 <item>
-<title>【Qiita】 『オセロー』を4つのAIと読み直したら、イアーゴの動機は「弱点」ではなく「設計」だった</title>
-<link>https://qiita.com/mii2026/items/0fb142d77110770fb8da</link>
-<guid>f86a1eb02adb3654a5511b3386284cf3c0d3b3e47ba29b9b64e1fa634ecf6b4c</guid>
-<pubDate>2026-12-31T07:44:11+09:00</pubDate>
-<description>要約 AI読書会の第3弾として、4つのAIモデルにシェイクスピア『オセロー』の書評を書いてもらい、その書評と論点を読み合わせる座談会を開きました。 最大の論点「イアーゴの動機が定まらないのは弱点か、設計か」では、4席すべてが「設計」という読みに揃いました。書評で「弱点」...</description>
+<title>【Qiita】 AIエージェントにAPIキーを渡さない：AWS AgentCoreで学ぶ、無人Claude Codeの認証設計</title>
+<link>https://qiita.com/Takuya__/items/bf5c5029d5f2fc5b78b8</link>
+<guid>943f1371dbdd6935b30abe94315ea62d6ac84859f1cc7880a54222acc6008cbe</guid>
+<pubDate>2026-12-31T12:26:52+09:00</pubDate>
+<description>はじめに 夜中にテストが落ちた。脆弱性の情報が公開された。そんなとき、人の代わりにコーディングエージェントが起きて、修正案を作っておいてくれる。こうした無人の運用が現実的になってきました。 そこで困るのが認証です。普段の Claude Code なら、人がブラウザでログ...</description>
 </item>
 <item>
-<title>【Qiita】 第3話｜AIエージェントがルールの文書を読まずに答えていた：7つのAIに同じ質問をして見つけた</title>
-<link>https://qiita.com/kyomodokka/items/a94a84e5b185d42e5489</link>
-<guid>46a291f596dfe9f978f2b920626af3499edb956736472521e01096ac1d59f2e5</guid>
-<pubDate>2026-12-31T07:01:52+09:00</pubDate>
-<description>私は、7つのAIに別々の役割を持たせて、開発を手伝ってもらっています。 AIに守ってほしいルールは、1つの文書にまとめてあります。 AIがこの文書を読んでいるかを確かめるために、私は7つのAIに、ルールについて同じ質問をしました。 すると、3つのAIが間違えました。 その3...</description>
+<title>【Qiita】 AIに記事を全自動で書かせるときの落とし穴。AIの採点で合格しても、読みたい記事になっていない場合がある</title>
+<link>https://qiita.com/Haradasn/items/9ee18a65ed23594d4032</link>
+<guid>0bfec9b6def37d81b7e93aa26855281bb004722df1dffd65895fbecbd300b39e</guid>
+<pubDate>2026-12-31T12:22:55+09:00</pubDate>
+<description>AIに記事を書かせ、別のAIに採点させ、良くなければ書き直させる。これを自動でくり返せば、人が読まなくても良い記事が仕上がりそうに思えます。 製品紹介の記事で試すと、そうならない場合がありました。 採点役のAIには、仕上がった記事と、AIに1回で書かせただけの記事を並べて見...</description>
 </item>
 <item>
-<title>【Qiita】 AI エージェントを「眠らせて起こす」Agent Substrate を EKS Auto Mode で試してみた</title>
-<link>https://qiita.com/daitak/items/3c4ca3286b0e97fbb137</link>
-<guid>6dccd2d1ee571fe655de4259641ce448aa7fa38a97537d5a91f97b6f3828e974</guid>
-<pubDate>2026-12-31T06:26:06+09:00</pubDate>
-<description>こんにちは、タカサオです！ 2026年11月に、Google が開発した Agent Substrate が CNCF Sandbox プロジェクトになりました。Agent Substrate は、Kubernetes の上で AI エージェントを動かすための OSS で、...</description>
+<title>【Qiita】 TypeScriptで作る永続タスクキュー：冪等な引き継ぎと承認状態の保存</title>
+<link>https://qiita.com/hxbot-mercywang/items/6de608ef07760ccd0161</link>
+<guid>790920ccc699eab70657be17aba1fb67a496600d76022cb15baf796194dfaa69</guid>
+<pubDate>2026-12-31T10:33:17+09:00</pubDate>
+<description>複数のローカルエージェントが作業を分担するとき、プロセスの再起動後に残すべきなのは会話履歴だけではありません。「どのエージェントが担当するか」「引き継ぎが完了したか」「利用者が実行を拒否したか」も保存する必要があります。 この記事では、Node.js の組み込みモジュールだ...</description>
 </item>
 <item>
-<title>【Qiita】 「AIに対抗できるのはAIのみ」だけでは足りない。防御用AIを多層防御に入れる前の設計</title>
-<link>https://qiita.com/mhamadajp/items/6c52696a58f66cbf1b7b</link>
-<guid>8d4b63e0c14784f9a1e97341ee8c21ff606953081e5646abc261bc399bc585e7</guid>
-<pubDate>2026-12-31T06:06:24+09:00</pubDate>
-<description>SOCの画面に、端末の異常を示すアラートが並びます。担当者が1件ずつログを開き、影響を調べ、上司の承認を待っているあいだに、同じ端末から別の通信が出ることがあります。攻撃側の調査や実行がAIで速くなると、この待ち時間のあいだに被害が広がります。 この状況について、パロアルト...</description>
+<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>a68d39d157af90f32ff222ad0db1fe0029f27918181b79466e993f6856c8e491</guid>
+<pubDate>Thu, 31 Dec 2026 04:20:49 GMT</pubDate>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/code-churn-and-coding-agents-how-much-why-and-by-whom/</link>
-<guid>29b35e2c9036f2bad2a497129431086f262271dba70a5a6eb3439d652f67a0ce</guid>
-<pubDate>Wed, 30 Dec 2026 23:51:21 GMT</pubDate>
+<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
+<guid>300a6b812ae7b86ea873ea8d8632e0fd38cc576f4e0b843932f47892398b2770</guid>
+<pubDate>Thu, 31 Dec 2026 04:21:00 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
 </item>
 <item>
-<title>【U.S.】 Latest Press Releases</title>
-<link>https://www.energy.gov/pa/office-public-affairs</link>
-<guid>7c287ab9d324b5d55cd55b929bb9d708c26d81ab2545421825f911b3dad4cf5e</guid>
-<pubDate>Wed, 30 Dec 2026 23:51:29 GMT</pubDate>
-<description>The Office of Public Affairs works to connect the American public directly to the U.S. Department of Energy, every day. We help make government more accessible, transparent, and relevant to everyday life.</description>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80768-2</link>
+<guid>2ca7b182626d66281a6a5d2bf7ccf6abb9ff599b5d9e0b2771d0eeb8635dfcac</guid>
+<pubDate>Thu, 31 Dec 2026 04:21:05 GMT</pubDate>
+<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
 </item>
 
 </channel>
