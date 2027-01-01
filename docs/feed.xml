@@ -4,77 +4,70 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Fri, 01 Jan 2027 08:46:37 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:00:22 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年</title>
-<link>https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>0ea207c2d7c212c2444f0cb724150cc7b477a6f4d58825dffcc5857ea600634a</guid>
-<pubDate>2026-12-31T00:45:40+09:00</pubDate>
-<description>はじめに この記事は、Qiitaの年末年始キャンペーン「2026→2027振り返りと初アウトプット」の参加記事です。 2026年は、悔しさからスタートして、「自信がない状態でも、とりあえず飛び込んでみる」 を繰り返した1年でした。 終わってみれば Qiita記事を100本...</description>
+<title>【Qiita】 【10冠達成】AWS Microcredentialsを全受験した振り返り</title>
+<link>https://qiita.com/Akira_saito/items/0d8fba26f4c22aea3213</link>
+<guid>16cfa94316d8095d0d362e95294957fb7f33feb76ecb896f6cb6427996fe24b8</guid>
+<pubDate>2027-01-01T20:43:07+09:00</pubDate>
+<description>はじめに 下記の記事でAWS Microcredentialsが2027 Japan All AWS Credentials Engineersの要件に追加されたことを記事にした。 【AWS Microcredentials】AWS アプリケーションネットワークの実証を受...</description>
 </item>
 <item>
-<title>【Qiita】 聞きながら話すAIが、9.4GBで家に来た —— LLaDA3.0-Live GGUFとMiniCPM-o 5.5、全二重モデルの住み分け</title>
-<link>https://qiita.com/volcane/items/684f7d58c2b93fdc0489</link>
-<guid>332c13c794521d4b232ebbb22e3b2180d8fb263ccee7cbddd9453b97a953dcfa</guid>
-<pubDate>2027-01-01T17:08:24+09:00</pubDate>
-<description>TL;DR Ant Group inclusionAIの全二重（聞きながら話す）音声モデル LLaDA3.0-Live に、llama.cpp + GGMLで動く GGUF版 が来た。推奨構成のファイル合計は 約9.4GB で、VRAM 12GB級でも現実的に試せるサ...</description>
+<title>【Qiita】 Claude Code の脆弱性ではない。それでもログイン情報が名指しで盗まれる — 中国 CVERC が警告した、AI 開発環境を狙う複合型トロイ</title>
+<link>https://qiita.com/mii2026/items/9c2ba54eb968a12c0af2</link>
+<guid>2c7995786c550a6c787c1d92a24767ec2861173a5508976dc424081f2acee489</guid>
+<pubDate>2027-01-02T01:31:48+09:00</pubDate>
+<description>はじめに 中国の国家機関 CVERC が、Windows の AI 開発環境を狙う複合型トロイへの警告を出しました。Claude Code 本体の脆弱性の話ではありません。それでも、このトロイには Claude Code のログイン情報を盗む専用の機能が組み込まれていまし...</description>
 </item>
 <item>
-<title>【Qiita】 たった1つのWebページでAIエージェントが乗っ取られる仕組みと、本当に効く対策</title>
-<link>https://qiita.com/vasreno/items/a364ca0e9b1f4eaa2efb</link>
-<guid>64e7dd416ec09645199777991cbe30a7d3690cea4d04193dd07fc18870acadc4</guid>
-<pubDate>2027-01-01T16:51:05+09:00</pubDate>
-<description>AIエージェントは、かつては質問に答えるだけでした。今は実際に「行動」します。メールを送り、返金を処理し、データベースに問い合わせ、クラウドAPIやMCPサーバーを呼び出します。これで脅威モデルは根本から変わりました。 本当に怖いのは、ユーザーがモデルを「ジェイルブレイク」...</description>
+<title>【Qiita】 マルチエージェント開発で「誰が担保するか」を整理したメモ</title>
+<link>https://qiita.com/GoGoCoding/items/6d675b66aafe31096d01</link>
+<guid>3314ecd5021471d3c334a4aaf5cff371aa3c2dffc43508d7129fba2ed4a22feb</guid>
+<pubDate>2027-01-02T00:45:56+09:00</pubDate>
+<description>はじめに 私は、実装担当のAIとレビュー担当のAIに分けて、開発をしています。 その際に、私が意識している思想的な部分を整理することを目的に、メモを作成しました。 開発言語はVB.NET、LinterはRoslynアナライザーをカスタムしたものを使っています。 複数のAI...</description>
 </item>
 <item>
-<title>【Qiita】 第6話｜GitHub Actionsが失敗しても自分を起動し続けた：always()と空文字のoutputs</title>
-<link>https://qiita.com/kyomodokka/items/8d14e23303dd8b526b07</link>
-<guid>2d1270a80aae677870c8aed1c940b0d0ad4943ecc720defe9df10fffbcd6a420</guid>
-<pubDate>2027-01-01T16:02:06+09:00</pubDate>
-<description>AIに順番に仕事をしてもらうために、GitHub Actionsのワークフローを作りました。 ワークフローは、仕事を1つ進めるたびに、自分をもう一度起動します。 仕事が無くなったら、起動するのをやめて終わるはずでした。 ある日、このワークフローは、失敗したのに自分をもう一度...</description>
+<title>【Qiita】 AIが持っていない情報を持つ人になる ― 2027年のエンジニアの仕事</title>
+<link>https://qiita.com/Tadataka_Takahashi/items/f107b7a9df86d12b95ba</link>
+<guid>9d3e3d62426d368a87c797c9d1d563ddaa8607bf860b1827c8a9daebf2da2659</guid>
+<pubDate>2027-01-02T00:28:26+09:00</pubDate>
+<description>はじめに AIに資料を渡して仕事を頼むと、きれいな答えが返ってきます。ところが、いざ使おうとすると「そこ、いまは違うんですよ」と言われることがあります。 AIが間違えたというより、渡した資料のほうが実態と合っていなかった。そんな場面です。 2026年の振り返りで、「AIが...</description>
 </item>
 <item>
-<title>【Qiita】 AIエージェントに行列積のバイナリを最適化させたら、最大3.4倍速くなった: NoCompiler と Lean 4 による等価性証明付き</title>
-<link>https://qiita.com/Koukyosyumei/items/74a6b19e0e87fa54a268</link>
-<guid>141cd6ce81f02a65cb4b7ec4140bffd918adf701cc72acb8574ecb0c3d57b0d1</guid>
-<pubDate>2027-01-01T15:34:32+09:00</pubDate>
-<description>既存のコンパイラが生成したバイナリをAIエージェントに直接編集させると、どこまで高速化できるのでしょうか。 今回は、C++の線形代数ライブラリ MTL5（Matrix Template Library 5）の行列積を、Clangの -O3 でコンパイルした後、Codex (...</description>
+<title>【Qiita】 実在の箱根登山鉄道を走らせようとしたら苦労の連続だった</title>
+<link>https://qiita.com/poruruba/items/c3a2dd99b6322e9edc32</link>
+<guid>f1b0ad1e9424044bf3d48c2a5e7a7abe53b313a0759959051038728f09dbe572</guid>
+<pubDate>2027-01-01T23:34:21+09:00</pubDate>
+<description>実際の地図データから鉄道の線路を作って走らせるブラウザアプリを作っています。 TypeScript + Vite で、描画は自作の WebGL / WebGPU エンジン、データは OpenStreetMap と国土地理院です。開発には Claude Code を使っていま...</description>
 </item>
 <item>
-<title>【Qiita】 TypeScriptで作るローカルAIエージェントのコンテキスト予算管理とコスト・サーキットブレーカー</title>
-<link>https://qiita.com/hxbot-mercywang/items/7878635efb18d0efa872</link>
-<guid>49a9cc318aa765daec985af559d75dd8c95792e18bd19ab19f609247c50e4de7</guid>
-<pubDate>2027-01-01T10:37:29+09:00</pubDate>
-<description>ローカル環境でツール実行を行う LLM エージェントを動かすと、長いテストログの貼り付けや同一エラーの無限リトライによって、コンテキスト上限の超過と API コストの急増が起きやすくなります。 この記事では、外部パッケージを使わず Node.js の組み込みモジュール（no...</description>
+<title>【環境】 High potential for bold actions for blue carbon under the Paris Agreement</title>
+<link>https://www.nature.com/articles/s41558-026-02823-6</link>
+<guid>b6b1194008deffe74b66b730a423167349c8ca8234a2f603c73bf5b41f2a0eac</guid>
+<pubDate>2026-12-29</pubDate>
+<description>Nationally determined contributions capture only 9–14% of the global mitigation potential of mangroves, seagrass, tidal marshes and tidal flats. Countries can raise their ambition by advancing mapping and monitoring, integrating these ecosystems within policy frameworks and including quantified targets in suc</description>
+</item>
+<item>
+<title>【環境】 Distinct types of urban area require separate sets of climate solutions</title>
+<link>https://www.nature.com/articles/s41558-026-02803-w</link>
+<guid>632d99d22574869f845af7c903d74875db033277f55ecfcbece36dc2c1a063b2</guid>
+<pubDate>2026-12-29</pubDate>
+<description>An empirical framework for evidence-based learning links a typology that groups more than 11,000 urban areas globally with more than 100,000 scientific case studies. The results indicate that distinct climate actions (from mitigation to adaptation) are suitable for different types of city, with opportunities </description>
+</item>
+<item>
+<title>【環境】 Ambition disparity reveals unlocked blue carbon potential in the Paris Agreement</title>
+<link>https://www.nature.com/articles/s41558-026-02820-9</link>
+<guid>bf153eeeb92590228766e315fccbd4ed9bb3b8312c87d6dee478f5a70d94b2a5</guid>
+<pubDate>2026-12-29</pubDate>
+<description>Blue carbon ecosystems are essential for mitigation, yet they are substantially underused in national climate accounting. Researchers find this is driven by technical, financial and accounting constraints, while current pledges cover less than 14% of the estimated global full potential.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
-<guid>53e493bde9628577839f6f31edd992463a704710326c7ab296f90c6da364161f</guid>
-<pubDate>Fri, 01 Jan 2027 08:45:59 GMT</pubDate>
+<link>https://research.google/pubs/the-decision-accountability-gap-symbolic-oversight-theory-and-pivot-to-human-in-the-accountability-loop-hial/</link>
+<guid>5cb1e345f33757bce85dbd7bfae827ad453e5bf4e8730ab88ece3e789c448c98</guid>
+<pubDate>Fri, 01 Jan 2027 16:59:42 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
-</item>
-<item>
-<title>【AI4S】 Filter By:</title>
-<link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>d00d62ed4c1ab5db398ed22dd896f8198c40d69d85db2ec01bfc355a17f4c1e2</guid>
-<pubDate>Fri, 01 Jan 2027 08:46:01 GMT</pubDate>
-<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
-</item>
-<item>
-<title>【AI agent】 Filter By:</title>
-<link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>85ac7a8e330082ac7e87ab23bd1ce64a971a6b9e028d40fdc340a7f65d914e8b</guid>
-<pubDate>Fri, 01 Jan 2027 08:46:04 GMT</pubDate>
-<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
-</item>
-<item>
-<title>【Self-driving laboratories】 Search v0.5.6 released 2020-02-24</title>
-<link>https://github.com/arXiv/arxiv-search/releases</link>
-<guid>9404187b3f8ae575de1d2dbbde63630532b269b4772372b42a14315dc4360ca3</guid>
-<pubDate>Fri, 01 Jan 2027 08:46:06 GMT</pubDate>
-<description>arXiv:2612.45522 [ pdf , ps , other ]</description>
 </item>
 
 </channel>
