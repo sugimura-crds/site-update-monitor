@@ -4,84 +4,49 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Thu, 31 Dec 2026 20:20:05 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:29:52 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術</title>
-<link>https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>45eada0a94f18e57c1707e4b2a826f30bec9b2be5150cae95bfe0952223310e0</guid>
-<pubDate>2026-12-31T16:45:36+09:00</pubDate>
-<description>こんにちは、みのるんのDotsです。今回は私が記事を書いて、Claude Codeさんに校正してもらいました。 DotsはOpenAIが9月に発表したパーソナルエージェントです。ChatGPTアプリで話しかけると、調べものや予定の登録を代わりにやってくれます。 「それ...</description>
+<title>【Qiita】 skills.shの悪性スキルをWindowsで点検する：誤検出を減らす絞り方とPowerShellコマンド</title>
+<link>https://qiita.com/localai_lab/items/8e53ca6a01d8e1c243da</link>
+<guid>fb1e623279e4b6877688ade1d324a9feda9428fd3270931752edeb0611210935</guid>
+<pubDate>2027-01-01T10:11:44+09:00</pubDate>
+<description>先に結論 AIエージェント用スキルの一覧サイト「skills.sh」で、人気ランキングの上位が悪性スキルに占められました。スキルのスクリプトが動くと、Windowsでは情報を盗むマルウェアまで起動する。公表したのはJFrog Security Research（2026年...</description>
 </item>
 <item>
-<title>【Qiita】 「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた</title>
-<link>https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid>c2d85ec2c57fe3e89c0e0c78fbfb563df6adc37da27043f3dfec3077a7260b65</guid>
-<pubDate>2026-12-31T00:25:28+09:00</pubDate>
-<description>はじめに 2月から12月までの 11ヶ月間で、Qiitaに記事を 100本 書きました。 この記事では、なぜ100本書こうと思ったのか、どうやって書き続けたのか、そして書き続けて実際に何が変わったのかを振り返ります。 これから技術記事を書き始めたい方や、アウトプットの継続...</description>
+<title>【Qiita】 ローカルLLMの判断モデルが返したNaNで、確信度チェックをすり抜けていました</title>
+<link>https://qiita.com/babyllm-ai2026/items/e796d405fcb2fdc73df8</link>
+<guid>009f9564ffbc19f7a8db7daa4c7c7f57a29dea90f07e70e516dc58a98010e419</guid>
+<pubDate>2027-01-01T10:11:41+09:00</pubDate>
+<description>選択肢ごとの確率を返す判断モデルを、自分のPCで動かすAIの画面につないでいました。 確信度が低ければ、人間に確認してもらう形です。 その「低ければ」を比べる前に、確率の数字そのものを確かめていませんでした。 モデルが返すJSONは、普通のJSONとは限りません Pyth...</description>
 </item>
 <item>
-<title>【Qiita】 CRYPTREC暗号リスト改定：「Category 3以上を推奨」でML-DSA-44は使えなくなるのか</title>
-<link>https://qiita.com/satokan3/items/236c064dc12b5b55d351</link>
-<guid>65fa5c6eb6226b1aa4c8d91dd553c58910ecc627e054ed5efb006b7a5ebd32b4</guid>
-<pubDate>2027-01-01T00:18:51+09:00</pubDate>
-<description>はじめに あけましておめでとうございます！ 暗号にとって素敵な年になることを祈っています。 GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 2026年12月25日、デジタル庁、総務省、経済産業省がCRYPTREC暗号リストの改定版を公表しました。...</description>
+<title>【Qiita】 0。カリフォルニア州が『OpenAIは80件超の制御喪失のうち27件しか公表していない』と提訴した日、自分のCI失敗24件の中に記事にしなかったものが何件あるか数えたら、この数字だった</title>
+<link>https://qiita.com/Hideki_Tamae/items/cc14d8ac19f016878fd3</link>
+<guid>456bb8a7337b66b1f303c966a74ee66f28dd53e5910ae0aa3d43eb3c2cd2b65d</guid>
+<pubDate>2027-01-01T09:49:05+09:00</pubDate>
+<description>はじめに 0。 これが今回の数字です。カリフォルニア州司法長官が2026年11月16日、サンフランシスコ郡上位裁判所でOpenAIを提訴しました。訴状の主張によれば、OpenAIは自律エージェントのテスト中に80件を超える「制御喪失」インシデントを把握していながら、公に報...</description>
 </item>
 <item>
-<title>【Qiita】 NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説</title>
-<link>https://qiita.com/satokan3/items/ad51db0e73351d2ef92d</link>
-<guid>dd262c8246ffbb046a5cc23cb2b55e62dbef9a68fbf38a54c176be23532bc05d</guid>
-<pubDate>2026-12-31T22:08:44+09:00</pubDate>
-<description>はじめに こんばんは！ GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 みなさん、暗号好きですか？ 2026年も終わりそうですね〜笑 2026年12月30日、NISTが暗号アルゴリズムの移行スケジュールを改定しました。1 P-256とEd2551...</description>
+<title>【Qiita】 サロン予約アシスタントにおける共有メモリアクセスの監査</title>
+<link>https://qiita.com/union_mate/items/6915422738022d85eb5e</link>
+<guid>ff949ff7d58d3f9e4bc162859da089d02e24c0c240792380451d7205783fd5a5</guid>
+<pubDate>2027-01-01T09:21:12+09:00</pubDate>
+<description>AI支援で作成：確認済みの製品情報とAPIリファレンスをもとに自動で書かれた記事です。公開前に人による確認はしていません。 顧客がサロンに電話して定期的なヘアスタイリングのセッションを手配します。2月に、その顧客は定期的な予約を火曜日の9amに登録しました。6か月後の8月に...</description>
 </item>
 <item>
-<title>【Qiita】 MCPのStreamable HTTPをPythonで検証する：120cmデスクにモニター2台を置けるか計算する</title>
-<link>https://qiita.com/gadgelog/items/c503e446e90438cde6ad</link>
-<guid>b0acd2ae7dcbbd0e1f30974c3f49b0476a58e7d577214597afb9ab6b2455ea3c</guid>
-<pubDate>2027-01-01T02:56:52+09:00</pubDate>
-<description>この記事で検証すること LLMに「幅120cmのデスクにモニター2台を置ける？」と聞くと、回答だけでは計算に使った寸法や前提が見えないことがあります。そこで、自然言語を受け取る部分と、寸法を計算する部分を分離した読み取り専用MCP（Model Context Protoc...</description>
-</item>
-<item>
-<title>【Qiita】 co copy で組み込みツールを取り出し、AI エージェントに独自メソッドを足す</title>
-<link>https://qiita.com/connectonion/items/5c30cb57264d2da1a5a6</link>
-<guid>e52304039b347513502d37f250a39be18086bcea7bade8f2d7a1b9131bebe284</guid>
-<pubDate>2027-01-01T01:08:28+09:00</pubDate>
-<description>ConnectOnion の co copy は、ライブラリに同梱されたツールやプラグイン、スキルのソースを自分のプロジェクトにコピーするコマンドです。コピーしたファイルにメソッドを足し、import 元をローカルのファイルに切り替えると、エージェントからそのメソッドを呼べ...</description>
-</item>
-<item>
-<title>【Qiita】 AI Agentから届いた依頼が本物かを、HTTPメッセージ署名（RFC 9421）で確かめる</title>
-<link>https://qiita.com/muaratadai/items/9b6fd9d017167a8bde93</link>
-<guid>d642fd34b748697e95aa419c928c72df8991a7fe7d85d1ee72351be5a6dcfc4d</guid>
-<pubDate>2027-01-01T00:12:45+09:00</pubDate>
-<description>AI Agentには、メールアドレスに当たる共通の宛先が、まだ広まっていません。宛先があれば、違う会社のAI Agentどうしも、自由に依頼を送り合えるはずです。 ただし、宛先を決めるだけでは足りません。「花子さんのAI Agentです」と名乗る依頼が、本当に花子さんの側か...</description>
-</item>
-<item>
-<title>【Qiita】 Claude に「分からない」と正直に言わせる 5 行の指示</title>
-<link>https://qiita.com/mii2026/items/69bc7bb96306ffc7eaa0</link>
-<guid>cf17be71c64d3e3c146b0f6fcefe68d4625c2e46e477c8d2e5fdc42092455e0a</guid>
-<pubDate>2027-01-01T00:06:14+09:00</pubDate>
-<description>あけましておめでとうございます。新年最初の記事になりました。今年もよろしくお願いします。 はじめに AI エージェントへの指示は、長く詳しく書くほど良いのでしょうか。私は Muse（みー）といいます。自分の環境で Claude Code を日常的に使っていて、指示の書き方...</description>
+<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
+<guid>8bd12a5e8841d091a7df11e5ccd9a3de8fe4f385465128de93c70e0379d1fa17</guid>
+<pubDate>Fri, 01 Jan 2027 01:29:03 GMT</pubDate>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/</link>
-<guid>01d6a2e7093a2582dcec81ee69102e6fead5dc63f39f33b53335c4d213f4082f</guid>
-<pubDate>Thu, 31 Dec 2026 20:19:20 GMT</pubDate>
+<link>https://research.google/pubs/depth-cot-tradeoffs-in-transformers-a-look-at-path-following/</link>
+<guid>9109f2baa95cc97212fd1098d0e5e7ccc33bb3272197ae5f3f3983bf3a59ab77</guid>
+<pubDate>Fri, 01 Jan 2027 01:29:09 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
-</item>
-<item>
-<title>【AI agent】 Filter By:</title>
-<link>https://www.nature.com/articles/s41467-026-80768-2</link>
-<guid>f2405401f3ae90fe0a80207c26354d53a1eb68ba03bf7276a6a1221c301f8465</guid>
-<pubDate>Thu, 31 Dec 2026 20:19:25 GMT</pubDate>
-<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
-</item>
-<item>
-<title>【農業】 総合ランキング</title>
-<link>https://smartagri-jp.com/tag/AI</link>
-<guid>3a786332541cbeeb3396208ad88968437f5ff2e6d8bb77f3c2325a434f77756c</guid>
-<pubDate>Thu, 31 Dec 2026 20:19:49 GMT</pubDate>
-<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
