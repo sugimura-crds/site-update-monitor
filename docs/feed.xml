@@ -4,70 +4,63 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Fri, 01 Jan 2027 17:00:22 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:37:16 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 【10冠達成】AWS Microcredentialsを全受験した振り返り</title>
-<link>https://qiita.com/Akira_saito/items/0d8fba26f4c22aea3213</link>
-<guid>16cfa94316d8095d0d362e95294957fb7f33feb76ecb896f6cb6427996fe24b8</guid>
-<pubDate>2027-01-01T20:43:07+09:00</pubDate>
-<description>はじめに 下記の記事でAWS Microcredentialsが2027 Japan All AWS Credentials Engineersの要件に追加されたことを記事にした。 【AWS Microcredentials】AWS アプリケーションネットワークの実証を受...</description>
+<title>【Qiita】 ClaudeCodeの(ﾟДﾟ)ﾊｧ?ってなる質問を改善する。</title>
+<link>https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>fe97f7d2e8d3c35d48054f521db9b0a49943c6d33db5e34ed4a68f49ab39e9bd</guid>
+<pubDate>2026-12-31T14:29:44+09:00</pubDate>
+<description>結論から最初に言うと Claude の質問は前提の説明をすっとばして質問してくるので意味わからん 初見・かつ調べ物禁止のエージェントに、質問を読ませる エージェントが理解できるようならユーザーに投げかけていいよ、というスキルを作った Claude Code からいき...</description>
 </item>
 <item>
-<title>【Qiita】 Claude Code の脆弱性ではない。それでもログイン情報が名指しで盗まれる — 中国 CVERC が警告した、AI 開発環境を狙う複合型トロイ</title>
-<link>https://qiita.com/mii2026/items/9c2ba54eb968a12c0af2</link>
-<guid>2c7995786c550a6c787c1d92a24767ec2861173a5508976dc424081f2acee489</guid>
-<pubDate>2027-01-02T01:31:48+09:00</pubDate>
-<description>はじめに 中国の国家機関 CVERC が、Windows の AI 開発環境を狙う複合型トロイへの警告を出しました。Claude Code 本体の脆弱性の話ではありません。それでも、このトロイには Claude Code のログイン情報を盗む専用の機能が組み込まれていまし...</description>
+<title>【Qiita】 AIエージェントが承認なしで貸会議室を予約した例：指示文の中身、主なAIの確認の設計と限界、頼み方の例文</title>
+<link>https://qiita.com/quotidia/items/dc95a0b7a63b7d9b35eb</link>
+<guid>5a7e392c041c5ef921f99eec7805b8d5a9778f684c1aa5325223eda7746e78a1</guid>
+<pubDate>2027-01-02T06:01:02+09:00</pubDate>
+<description>本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。 大阪府豊中市の会社役員の男性が2026年11月、その日に使う2人用の貸会議室を探すようAIに頼んだところ、AIは6人用の部屋を、男性の承認なしで予約しました。 要点 読売新聞が2026年1...</description>
 </item>
 <item>
-<title>【Qiita】 マルチエージェント開発で「誰が担保するか」を整理したメモ</title>
-<link>https://qiita.com/GoGoCoding/items/6d675b66aafe31096d01</link>
-<guid>3314ecd5021471d3c334a4aaf5cff371aa3c2dffc43508d7129fba2ed4a22feb</guid>
-<pubDate>2027-01-02T00:45:56+09:00</pubDate>
-<description>はじめに 私は、実装担当のAIとレビュー担当のAIに分けて、開発をしています。 その際に、私が意識している思想的な部分を整理することを目的に、メモを作成しました。 開発言語はVB.NET、LinterはRoslynアナライザーをカスタムしたものを使っています。 複数のAI...</description>
+<title>【Qiita】 Claude Code の Skills の説明は claude -p でも毎回リクエストに載る：外部リポのスキルを外す設定の比較と、読み込み時に動く !`コマンド` を止める disableSkillShellExecution（2.1.353で確認）</title>
+<link>https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e</link>
+<guid>c3e10844fbd7cca3c7929528639b304fd364a5dffdd3787c8cfd6e55e5e4a217</guid>
+<pubDate>2027-01-02T05:20:45+09:00</pubDate>
+<description>Claude Code でリポジトリを開くと、そのリポジトリの .claude/skills/ にあるスキルの名前と説明が、claude -p でも起動直後のリクエストに入っていました。スキル本文の !`コマンド` は、スキルが呼ばれたときにコマンドが実行され、その出力が本...</description>
 </item>
 <item>
-<title>【Qiita】 AIが持っていない情報を持つ人になる ― 2027年のエンジニアの仕事</title>
-<link>https://qiita.com/Tadataka_Takahashi/items/f107b7a9df86d12b95ba</link>
-<guid>9d3e3d62426d368a87c797c9d1d563ddaa8607bf860b1827c8a9daebf2da2659</guid>
-<pubDate>2027-01-02T00:28:26+09:00</pubDate>
-<description>はじめに AIに資料を渡して仕事を頼むと、きれいな答えが返ってきます。ところが、いざ使おうとすると「そこ、いまは違うんですよ」と言われることがあります。 AIが間違えたというより、渡した資料のほうが実態と合っていなかった。そんな場面です。 2026年の振り返りで、「AIが...</description>
+<title>【Qiita】 OpenBotで複数のAIエージェントをチームにする｜導入方法からSwarm自動返信まで実機検証</title>
+<link>https://qiita.com/volcane/items/7f5abed624446e4b7c6e</link>
+<guid>58e1089d624165717e97bb84f9781c4b923ec9ea1a486cad97f77351d037e192</guid>
+<pubDate>2027-01-02T04:42:31+09:00</pubDate>
+<description>OpenBot × Swarm 複数のAIエージェントを利用していると、モデルやツールの使い分けに加え、チャット履歴や作業結果の管理にも手間がかかります。 そこで今回紹介するのが、複数のコーディングエージェントやローカルLLMを一つのワークスペースで扱えるOpenBotで...</description>
 </item>
 <item>
-<title>【Qiita】 実在の箱根登山鉄道を走らせようとしたら苦労の連続だった</title>
-<link>https://qiita.com/poruruba/items/c3a2dd99b6322e9edc32</link>
-<guid>f1b0ad1e9424044bf3d48c2a5e7a7abe53b313a0759959051038728f09dbe572</guid>
-<pubDate>2027-01-01T23:34:21+09:00</pubDate>
-<description>実際の地図データから鉄道の線路を作って走らせるブラウザアプリを作っています。 TypeScript + Vite で、描画は自作の WebGL / WebGPU エンジン、データは OpenStreetMap と国土地理院です。開発には Claude Code を使っていま...</description>
-</item>
-<item>
-<title>【環境】 High potential for bold actions for blue carbon under the Paris Agreement</title>
-<link>https://www.nature.com/articles/s41558-026-02823-6</link>
-<guid>b6b1194008deffe74b66b730a423167349c8ca8234a2f603c73bf5b41f2a0eac</guid>
-<pubDate>2026-12-29</pubDate>
-<description>Nationally determined contributions capture only 9–14% of the global mitigation potential of mangroves, seagrass, tidal marshes and tidal flats. Countries can raise their ambition by advancing mapping and monitoring, integrating these ecosystems within policy frameworks and including quantified targets in suc</description>
-</item>
-<item>
-<title>【環境】 Distinct types of urban area require separate sets of climate solutions</title>
-<link>https://www.nature.com/articles/s41558-026-02803-w</link>
-<guid>632d99d22574869f845af7c903d74875db033277f55ecfcbece36dc2c1a063b2</guid>
-<pubDate>2026-12-29</pubDate>
-<description>An empirical framework for evidence-based learning links a typology that groups more than 11,000 urban areas globally with more than 100,000 scientific case studies. The results indicate that distinct climate actions (from mitigation to adaptation) are suitable for different types of city, with opportunities </description>
-</item>
-<item>
-<title>【環境】 Ambition disparity reveals unlocked blue carbon potential in the Paris Agreement</title>
-<link>https://www.nature.com/articles/s41558-026-02820-9</link>
-<guid>bf153eeeb92590228766e315fccbd4ed9bb3b8312c87d6dee478f5a70d94b2a5</guid>
-<pubDate>2026-12-29</pubDate>
-<description>Blue carbon ecosystems are essential for mitigation, yet they are substantially underused in national climate accounting. Researchers find this is driven by technical, financial and accounting constraints, while current pledges cover less than 14% of the estimated global full potential.</description>
+<title>【Qiita】 GitHub の Issue と PR を読み取り専用の受信箱にする co github の使い方</title>
+<link>https://qiita.com/connectonion/items/a55e53e9687e86392b64</link>
+<guid>d5eb4ec8d928565255b15e8142c4dde0ad4286ab3e82d32048055b6ddc5799b9</guid>
+<pubDate>2027-01-02T02:11:48+09:00</pubDate>
+<description>ConnectOnion の co github は、指定したリポジトリを見張り、新しい Issue、プルリクエスト、コメント、レビューを ~/.co/inbox/github/ のローカル受信箱に書き込みます。エージェントやスクリプトは、チャットの受信箱と同じように、その...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/the-decision-accountability-gap-symbolic-oversight-theory-and-pivot-to-human-in-the-accountability-loop-hial/</link>
-<guid>5cb1e345f33757bce85dbd7bfae827ad453e5bf4e8730ab88ece3e789c448c98</guid>
-<pubDate>Fri, 01 Jan 2027 16:59:42 GMT</pubDate>
+<link>https://research.google/pubs/decisive-margins-in-differentially-private-voting/</link>
+<guid>dfece67d6785bed9bc77045e2c87b9ae64687f2b0320c4816bc93c6d50ce4aaf</guid>
+<pubDate>Fri, 01 Jan 2027 22:36:13 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【AI4S】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80768-2</link>
+<guid>7b2c15fe8143fe51d95ce8de6cbd4202feaa48e2825ca2ad686770b8327c7963</guid>
+<pubDate>Fri, 01 Jan 2027 22:36:16 GMT</pubDate>
+<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
+</item>
+<item>
+<title>【農業】 総合ランキング</title>
+<link>https://smartagri-jp.com/tag/AI</link>
+<guid>6e3caa613d29a9a13f253e5b6496adcedfe7b463fa2c26a9501a62f13955f40f</guid>
+<pubDate>Fri, 01 Jan 2027 22:37:03 GMT</pubDate>
+<description>AIの記事一覧です。DX LEADERSではAIの記事や、SMART AGRI[スマートアグリ]は、スマート農業に関する情報をお届けするウェブメディアです。農家が抱える課題をAI・IoT・ビッグデータを活用した「スマート農業」で解決する方法や、農家一人ひとりが自立して安定した生活を送れるような生産・管理・販売体制を含めた「農業経営」の実例やノウハウ、若者や定年を迎えた方々の「就農」に役立つ情報や実際に就農した方々の体験談、そして、農業分野をとりまく様々な法律や自治体による支援などの「農政・行政」の情報を、日々更新していきます。</description>
 </item>
 
 </channel>
