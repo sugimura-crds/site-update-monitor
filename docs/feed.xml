@@ -4,49 +4,77 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Fri, 01 Jan 2027 01:29:52 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:46:37 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 skills.shの悪性スキルをWindowsで点検する：誤検出を減らす絞り方とPowerShellコマンド</title>
-<link>https://qiita.com/localai_lab/items/8e53ca6a01d8e1c243da</link>
-<guid>fb1e623279e4b6877688ade1d324a9feda9428fd3270931752edeb0611210935</guid>
-<pubDate>2027-01-01T10:11:44+09:00</pubDate>
-<description>先に結論 AIエージェント用スキルの一覧サイト「skills.sh」で、人気ランキングの上位が悪性スキルに占められました。スキルのスクリプトが動くと、Windowsでは情報を盗むマルウェアまで起動する。公表したのはJFrog Security Research（2026年...</description>
+<title>【Qiita】 本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年</title>
+<link>https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>0ea207c2d7c212c2444f0cb724150cc7b477a6f4d58825dffcc5857ea600634a</guid>
+<pubDate>2026-12-31T00:45:40+09:00</pubDate>
+<description>はじめに この記事は、Qiitaの年末年始キャンペーン「2026→2027振り返りと初アウトプット」の参加記事です。 2026年は、悔しさからスタートして、「自信がない状態でも、とりあえず飛び込んでみる」 を繰り返した1年でした。 終わってみれば Qiita記事を100本...</description>
 </item>
 <item>
-<title>【Qiita】 ローカルLLMの判断モデルが返したNaNで、確信度チェックをすり抜けていました</title>
-<link>https://qiita.com/babyllm-ai2026/items/e796d405fcb2fdc73df8</link>
-<guid>009f9564ffbc19f7a8db7daa4c7c7f57a29dea90f07e70e516dc58a98010e419</guid>
-<pubDate>2027-01-01T10:11:41+09:00</pubDate>
-<description>選択肢ごとの確率を返す判断モデルを、自分のPCで動かすAIの画面につないでいました。 確信度が低ければ、人間に確認してもらう形です。 その「低ければ」を比べる前に、確率の数字そのものを確かめていませんでした。 モデルが返すJSONは、普通のJSONとは限りません Pyth...</description>
+<title>【Qiita】 聞きながら話すAIが、9.4GBで家に来た —— LLaDA3.0-Live GGUFとMiniCPM-o 5.5、全二重モデルの住み分け</title>
+<link>https://qiita.com/volcane/items/684f7d58c2b93fdc0489</link>
+<guid>332c13c794521d4b232ebbb22e3b2180d8fb263ccee7cbddd9453b97a953dcfa</guid>
+<pubDate>2027-01-01T17:08:24+09:00</pubDate>
+<description>TL;DR Ant Group inclusionAIの全二重（聞きながら話す）音声モデル LLaDA3.0-Live に、llama.cpp + GGMLで動く GGUF版 が来た。推奨構成のファイル合計は 約9.4GB で、VRAM 12GB級でも現実的に試せるサ...</description>
 </item>
 <item>
-<title>【Qiita】 0。カリフォルニア州が『OpenAIは80件超の制御喪失のうち27件しか公表していない』と提訴した日、自分のCI失敗24件の中に記事にしなかったものが何件あるか数えたら、この数字だった</title>
-<link>https://qiita.com/Hideki_Tamae/items/cc14d8ac19f016878fd3</link>
-<guid>456bb8a7337b66b1f303c966a74ee66f28dd53e5910ae0aa3d43eb3c2cd2b65d</guid>
-<pubDate>2027-01-01T09:49:05+09:00</pubDate>
-<description>はじめに 0。 これが今回の数字です。カリフォルニア州司法長官が2026年11月16日、サンフランシスコ郡上位裁判所でOpenAIを提訴しました。訴状の主張によれば、OpenAIは自律エージェントのテスト中に80件を超える「制御喪失」インシデントを把握していながら、公に報...</description>
+<title>【Qiita】 たった1つのWebページでAIエージェントが乗っ取られる仕組みと、本当に効く対策</title>
+<link>https://qiita.com/vasreno/items/a364ca0e9b1f4eaa2efb</link>
+<guid>64e7dd416ec09645199777991cbe30a7d3690cea4d04193dd07fc18870acadc4</guid>
+<pubDate>2027-01-01T16:51:05+09:00</pubDate>
+<description>AIエージェントは、かつては質問に答えるだけでした。今は実際に「行動」します。メールを送り、返金を処理し、データベースに問い合わせ、クラウドAPIやMCPサーバーを呼び出します。これで脅威モデルは根本から変わりました。 本当に怖いのは、ユーザーがモデルを「ジェイルブレイク」...</description>
 </item>
 <item>
-<title>【Qiita】 サロン予約アシスタントにおける共有メモリアクセスの監査</title>
-<link>https://qiita.com/union_mate/items/6915422738022d85eb5e</link>
-<guid>ff949ff7d58d3f9e4bc162859da089d02e24c0c240792380451d7205783fd5a5</guid>
-<pubDate>2027-01-01T09:21:12+09:00</pubDate>
-<description>AI支援で作成：確認済みの製品情報とAPIリファレンスをもとに自動で書かれた記事です。公開前に人による確認はしていません。 顧客がサロンに電話して定期的なヘアスタイリングのセッションを手配します。2月に、その顧客は定期的な予約を火曜日の9amに登録しました。6か月後の8月に...</description>
+<title>【Qiita】 第6話｜GitHub Actionsが失敗しても自分を起動し続けた：always()と空文字のoutputs</title>
+<link>https://qiita.com/kyomodokka/items/8d14e23303dd8b526b07</link>
+<guid>2d1270a80aae677870c8aed1c940b0d0ad4943ecc720defe9df10fffbcd6a420</guid>
+<pubDate>2027-01-01T16:02:06+09:00</pubDate>
+<description>AIに順番に仕事をしてもらうために、GitHub Actionsのワークフローを作りました。 ワークフローは、仕事を1つ進めるたびに、自分をもう一度起動します。 仕事が無くなったら、起動するのをやめて終わるはずでした。 ある日、このワークフローは、失敗したのに自分をもう一度...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>8bd12a5e8841d091a7df11e5ccd9a3de8fe4f385465128de93c70e0379d1fa17</guid>
-<pubDate>Fri, 01 Jan 2027 01:29:03 GMT</pubDate>
-<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+<title>【Qiita】 AIエージェントに行列積のバイナリを最適化させたら、最大3.4倍速くなった: NoCompiler と Lean 4 による等価性証明付き</title>
+<link>https://qiita.com/Koukyosyumei/items/74a6b19e0e87fa54a268</link>
+<guid>141cd6ce81f02a65cb4b7ec4140bffd918adf701cc72acb8574ecb0c3d57b0d1</guid>
+<pubDate>2027-01-01T15:34:32+09:00</pubDate>
+<description>既存のコンパイラが生成したバイナリをAIエージェントに直接編集させると、どこまで高速化できるのでしょうか。 今回は、C++の線形代数ライブラリ MTL5（Matrix Template Library 5）の行列積を、Clangの -O3 でコンパイルした後、Codex (...</description>
+</item>
+<item>
+<title>【Qiita】 TypeScriptで作るローカルAIエージェントのコンテキスト予算管理とコスト・サーキットブレーカー</title>
+<link>https://qiita.com/hxbot-mercywang/items/7878635efb18d0efa872</link>
+<guid>49a9cc318aa765daec985af559d75dd8c95792e18bd19ab19f609247c50e4de7</guid>
+<pubDate>2027-01-01T10:37:29+09:00</pubDate>
+<description>ローカル環境でツール実行を行う LLM エージェントを動かすと、長いテストログの貼り付けや同一エラーの無限リトライによって、コンテキスト上限の超過と API コストの急増が起きやすくなります。 この記事では、外部パッケージを使わず Node.js の組み込みモジュール（no...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/depth-cot-tradeoffs-in-transformers-a-look-at-path-following/</link>
-<guid>9109f2baa95cc97212fd1098d0e5e7ccc33bb3272197ae5f3f3983bf3a59ab77</guid>
-<pubDate>Fri, 01 Jan 2027 01:29:09 GMT</pubDate>
+<link>https://research.google/pubs/approximation-algorithms-for-geometric-maximum-coverage/</link>
+<guid>53e493bde9628577839f6f31edd992463a704710326c7ab296f90c6da364161f</guid>
+<pubDate>Fri, 01 Jan 2027 08:45:59 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【AI4S】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80768-2</link>
+<guid>d00d62ed4c1ab5db398ed22dd896f8198c40d69d85db2ec01bfc355a17f4c1e2</guid>
+<pubDate>Fri, 01 Jan 2027 08:46:01 GMT</pubDate>
+<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
+</item>
+<item>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80768-2</link>
+<guid>85ac7a8e330082ac7e87ab23bd1ce64a971a6b9e028d40fdc340a7f65d914e8b</guid>
+<pubDate>Fri, 01 Jan 2027 08:46:04 GMT</pubDate>
+<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
+</item>
+<item>
+<title>【Self-driving laboratories】 Search v0.5.6 released 2020-02-24</title>
+<link>https://github.com/arXiv/arxiv-search/releases</link>
+<guid>9404187b3f8ae575de1d2dbbde63630532b269b4772372b42a14315dc4360ca3</guid>
+<pubDate>Fri, 01 Jan 2027 08:46:06 GMT</pubDate>
+<description>arXiv:2612.45522 [ pdf , ps , other ]</description>
 </item>
 
 </channel>
