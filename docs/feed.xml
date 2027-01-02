@@ -4,56 +4,84 @@
 <title>Site Update Monitor</title>
 <link>https://github.com/</link>
 <description>Site monitoring feed</description>
-<lastBuildDate>Sat, 02 Jan 2027 03:00:19 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 10:00:33 GMT</lastBuildDate>
 
 <item>
-<title>【Qiita】 [Python 3.12] PydanticAI のツールにリアルタイム Google 検索を組み込む（4 社仕様比較・タイムアウト対策・単体テスト付き）</title>
-<link>https://qiita.com/aggiodaabrekkibahr/items/c99e0d50be6c7395b570</link>
-<guid>ce718290d73d139a889a32c914a4fff9d5db52b2f7c9732e5b0bb4de24cc13af</guid>
-<pubDate>2027-01-02T11:39:39+09:00</pubDate>
-<description>型安全な Python エージェントフレームワークとして利用が広がっている PydanticAI でリアルタイム検索ツールを実装すると、プロトタイプは数分で動きますが、実運用へ乗せた直後に次の 3 点でつまずくことがよくあります。 検索ツールが上流の生 JSON（数十 K...</description>
+<title>【Qiita】 【2026年振り返り】アマコネ芸人の1年振り返り</title>
+<link>https://qiita.com/yosuke-suzuki/items/77592796b831651cf624?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>d5415212a9ba67c7e9268b554054482c6f0e43e9891857492159b631896f505d</guid>
+<pubDate>2027-01-01T23:59:11+09:00</pubDate>
+<description>はじめに こんにちは！アマコネ芸人です。 2026年は登壇、記事、資格、個人開発、re:Inventと、とにかくいろいろあった1年でした。 12月27日の「JAWS-UG 茨城 #20」では3つのターニングポイントに絞って話したので、本記事ではLTに入りきらなかった話も含...</description>
 </item>
 <item>
-<title>【Qiita】 1つのエージェントに役割を詰め込んで限界が来た人へ。マルチエージェントを設計から運用まで組む本</title>
-<link>https://qiita.com/yasu1109/items/d38490f5caaf670da483</link>
-<guid>22e918faa742876782276ade856b2364cf8378210e142c8d879c29b638b2d84f</guid>
-<pubDate>2027-01-02T11:21:44+09:00</pubDate>
-<description>1つのエージェントに何でもやらせていると、役割が膨らみ、渡すコンテキストも増えていく。『実践 マルチエージェントシステム ―Google ADKで実現するAIチームの設計地図』は、その限界をマルチエージェントの設計で超えるための本だ。技術評論社から2026年12月28日に出...</description>
+<title>【Qiita】 セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した</title>
+<link>https://qiita.com/01rabbit/items/7c7e48b517f43945182a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid>0bb1f9b21c428029b6d41be155731f6e464f2dd13fb561d9a5fbb4e1dbd49e87</guid>
+<pubDate>2027-01-01T13:51:12+09:00</pubDate>
+<description>Xのタイムラインを眺めていると、セキュリティ向けのAIスキルを大量にまとめた無料の本を紹介する投稿を、ちらほら見かけるようになりました。気になって調べてみると、同じ著者（ecapridev氏）の一覧本が2冊ありました。1冊目のThe Hacking Skills Book...</description>
 </item>
 <item>
-<title>【Qiita】 200GBを1枚のGPUで回す：小さな道具を100個作れる時代に残る設計課題</title>
-<link>https://qiita.com/aitoolboxlab/items/2f2d97a90b4243ec23bb</link>
-<guid>fb8e20aae6fe0385118a70a21bdb9731b7c3daae6522e0bc0497427d7d24cfcd</guid>
-<pubDate>2027-01-02T10:59:20+09:00</pubDate>
-<description>TL;DR：AIで小さな道具を量産できるようになった今、難しいのは生成速度ではなく、長い実務ワークロードを止まらずに最後まで回すことです。私の環境では、約200GBの財務・税務データがA6000 48GB 1枚で処理中で、記録時点で69%、約2日で終わる見込みでした。もと...</description>
+<title>【Qiita】 禁止事項が2つだけのAIレッドチームは、なぜ公式リリースまで出したのか：Nucleiの事件を手元で試し、交戦規定で読み直す</title>
+<link>https://qiita.com/01rabbit/items/56ace6f4f3dc387d0a2f</link>
+<guid>53d0c03a97a8b638b9e20281e7748a4484302452028e284beee63c741d88fda5</guid>
+<pubDate>2027-01-02T18:10:02+09:00</pubDate>
+<description>Nucleiを使っている人へ Nucleiを普段どおり動かしていただけなら、影響はありません。問題のテンプレートは、既定で無効の-codeを付けたときだけ動きます1。それでも、Nucleiは3.12.0以降、テンプレートは10.5.7以降に更新してください。3.11....</description>
 </item>
 <item>
-<title>【Qiita】 Claude CodeのosFoundry完了通知が届かないときの確認ポイントまとめ</title>
-<link>https://qiita.com/bestai/items/4a9ed26e9fae41ab3f4f</link>
-<guid>8c2f778a850f0d10d59fb6fc36d74955a09ac59e9b34bfc4ad18a970ee448047</guid>
-<pubDate>2027-01-02T10:54:56+09:00</pubDate>
-<description>この記事でやること Claude Codeの Stop / StopFailure フックから、osFoundryのMCPツール send_channel_message を呼んで完了通知を送る構成で、「通知が来ない」「来たけど中身がおかしい」ときに順に確認する項目をまと...</description>
+<title>【Qiita】 Kaggleへの参入障壁が上がってる？下がってる？</title>
+<link>https://qiita.com/T3pp31/items/654f5f8d0a329622db8e</link>
+<guid>72f85a866b42b627e64dcdd7f8af0bb277b1c8181f7492111b9272b1f873ae16</guid>
+<pubDate>2027-01-02T18:06:35+09:00</pubDate>
+<description>1. はじめに：AIとほぼ無縁だった自分が2025年夏にKaggleへ復帰した話 私がKaggleを始めたのは2025年の夏頃です（学生時代に授業で少し触れたことがあるので、正確には「復帰」かもしれません）。 最初に触れた2021年頃は、「深層学習がどうやらすごいらしい...</description>
 </item>
 <item>
-<title>【Qiita】 Node.jsとTypeScriptで作るブラウザ操作エージェントのガード：Cookie分離・要素の失効・承認チェック</title>
-<link>https://qiita.com/hxbot-mercywang/items/c94160eddf663ae39840</link>
-<guid>50f27f06b79a600a17cfe4586086552e16ed56ce26a1cf1b3869998ddd05ff4b</guid>
-<pubDate>2027-01-02T10:40:34+09:00</pubDate>
-<description>複数のAIエージェントにブラウザを操作させるとき、別タブを開くだけではログイン状態を分離できません。同じブラウザプロファイルのタブは、一般に同じサイトのCookieを共有するからです。 この記事では、外部パッケージを使わず、Node.js 24で動くTypeScriptの小...</description>
+<title>【Qiita】 AIとの約束は、要約させずにノートに書く。製缶工がMuseに「ルールノート」を作った話</title>
+<link>https://qiita.com/yomine/items/d2a436f9a2bff312fc4b</link>
+<guid>e81f1dc28157b0c3f6afd3824857fbf67d92096bdee6e1bd4dd48b47210387db</guid>
+<pubDate>2027-01-02T15:38:07+09:00</pubDate>
+<description>AIとの約束は、要約させずにノートに書く。 製缶工がMuseに「ルールノート」を作った話 僕は製缶工です。普段は鉄工所で働きながら、現場や事務の困りごとを減らすための小さなツールを作っています。 最近、MetaのAIエージェント「Muse」を使っています。僕のMuseに...</description>
 </item>
 <item>
-<title>【Anthropic】 Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
-<link>https://support.claude.com/en/articles/9015913-how-to-get-support</link>
-<guid>f9332d04a87ee60de4fba5ae46c046c14891e77758f469079c0cef3d620f0429</guid>
-<pubDate>Sat, 02 Jan 2027 02:59:33 GMT</pubDate>
-<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+<title>【Qiita】 Claudeのモデル構成を3通り試して、同じKintoneプラグインを作り比べた</title>
+<link>https://qiita.com/kaorinak/items/d719005c0daec25cc721</link>
+<guid>dc59283f750fba52eb7603ab8a8f2bad30c5b2ea11e3aa6e89da35fee84b18b5</guid>
+<pubDate>2027-01-02T14:50:59+09:00</pubDate>
+<description>お正月休みに、使っていなかった2011年のMacBook ProにOmarchyを入れました。何をしてみようかと考えて、ずっと気になっていた「AIモデルの使い分けによる効果の比較」をやってみることにしました。 私がClaude Codeにお願いしたのは、「入力バリデーション...</description>
+</item>
+<item>
+<title>【Qiita】 Gemini API CLI入門、終了コード4種と dry-run で CI に組み込む</title>
+<link>https://qiita.com/kai_kou/items/c36b0fc0da2f7bf48744</link>
+<guid>378b83bc90e8224da1b00fcb894a4a11ca3779c88af4d797ae7f3523ebc9c715</guid>
+<pubDate>2027-01-02T12:09:23+09:00</pubDate>
+<description>はじめに CI のジョブやコーディングエージェントから LLM を呼ぶとき、HTTP クライアントを書いて API キーを渡し、レスポンスの JSON を解析し、失敗の種類ごとに分岐を作る、という作業が毎回発生します。この「呼び出しの外側」の処理こそ、パイプラインが壊れ...</description>
 </item>
 <item>
 <title>【Google Research】 Filter by:</title>
-<link>https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/</link>
-<guid>772c8e9439e6b7f04219b9df388b13bf0f1a54a032182a8013390ed0985685ff</guid>
-<pubDate>Sat, 02 Jan 2027 02:59:37 GMT</pubDate>
+<link>https://research.google/pubs/the-decision-accountability-gap-symbolic-oversight-theory-and-pivot-to-human-in-the-accountability-loop-hial/</link>
+<guid>5067b21a14fc7605a9099107a3c9b87cfbf2d9e6cc42c41ef50634e811befb95</guid>
+<pubDate>Sat, 02 Jan 2027 09:58:58 GMT</pubDate>
 <description>Our teams aspire to make discoveries that impact everyone, and core to our approach is sharing our research and tools to fuel progress in the field.</description>
+</item>
+<item>
+<title>【AI4S】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80768-2</link>
+<guid>bfa2fd49f691bed21b531ba53e8e5510e4a4e8b88af94f38d47e83c47660c54f</guid>
+<pubDate>Sat, 02 Jan 2027 09:59:01 GMT</pubDate>
+<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
+</item>
+<item>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41467-026-80768-2</link>
+<guid>17bad5ebac77109bb0cf1b088910980403797d077c1e99f3e9d1b332b0d06dc6</guid>
+<pubDate>Sat, 02 Jan 2027 09:59:03 GMT</pubDate>
+<description>Metal-organic frameworks (MOFs) offer a vast design space, and as such, computational simulations play a critical role in predicting their structural and physicochemical properties. However, MOF simulations remain difficult to access because reliable analyses require expert decisions for workflow construction, parameter selection, tool interoperability, and the preparation of computation-ready structures. Here, we introduce SimMOF, a large language model-based multi-agent framework that automates end-to-end MOF simulation workflows from natural-language queries. SimMOF translates user requests into dependency-aware plans, generates runnable inputs, orchestrates multiple agents to execute simulations, and summarizes results with analysis aligned to the user query. Through representative case studies, we show that SimMOF enables adaptive and cognitively autonomous workflows that reflect the iterative and decision-driven behavior of human researchers and as such provides a scalable foundation for data-driven MOF research. This study introduces SimMOF, a large language model (LLM)-based multi-agent framework that automates simulations of metal-organic frameworks, making computational m</description>
+</item>
+<item>
+<title>【AI agent】 Filter By:</title>
+<link>https://www.nature.com/articles/s41598-026-82871-2</link>
+<guid>0f288e72e18bfedf6c6cb2de9d7a28baa4f0a516603a2a199b5d0563ff8d5885</guid>
+<pubDate>Sat, 02 Jan 2027 09:59:06 GMT</pubDate>
+<description>Artificial intelligence has significantly advanced recommender systems, particularly in supporting personalized item ranking and conversational interaction. However, most existing approaches focus on prediction and ranking while relying on users for final decision making and task execution, limiting their effectiveness in complex, multi-constraint shopping scenarios. This paper presents DealAgent, an agentic AI framework for deal optimization within recommender systems, designed to bridge the gap between recommendation and actionable decision support. We formulate deal-oriented recommendation as a constrained sequential decision problem and propose a layered architecture integrating semantic task understanding, hybrid planning, multi-attribute deal optimization, and dynamic preference learning, with an explicit human payment boundary. The framework evaluates candidate items using a multi-attribute utility model that considers price structure, seller reliability, delivery conditions, and user preferences, including group-buy, subsidy, and coupon dependencies. We evaluated DealAgent in a 100-task field study on the Pinduoduo marketplace, where it brought 91.0% of the tasks to a check</description>
 </item>
 
 </channel>
